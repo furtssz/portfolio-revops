@@ -25,7 +25,7 @@ com integrações por API e agentes de IA no que é repetitivo.
 
 ## Stack
 
-RevOps · CRM (UpTeam, Kommo, Pipedrive) · APIs REST e webhooks · Node.js · Python · Google Sheets API ·
+RevOps · CRM (HubSpot, RD Station, Exact Spotter, UpTeam, Kommo, Pipedrive) · APIs REST e webhooks · Node.js · Python · Google Sheets API ·
 Agentes de IA (Claude, GPT, Gemini) · Engenharia de prompt · Automação de navegador (Playwright) ·
 Linux, systemd e VPS · Looker Studio
 
