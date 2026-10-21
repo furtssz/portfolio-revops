@@ -3,6 +3,7 @@
 Pré-vendas e RevOps no B2B. Cuido do que faz a pré-venda funcionar: processo, CRM e dados de funil,
 com integrações por API e agentes de IA no que é repetitivo.
 
+- GitHub: https://github.com/furtssz/portfolio-revops
 - LinkedIn: https://www.linkedin.com/in/gabriel-furtado-guarnieri/
 - Dashboard de funil (peça principal deste portfólio): https://claude.ai/artifact/Ch6ZJ188ZNRcz6tG3ocwuL
 
@@ -10,9 +11,9 @@ com integrações por API e agentes de IA no que é repetitivo.
 
 | Pasta | O que é |
 |---|---|
-| [`dashboard/`](dashboard/) | O painel de funil de pré-vendas: código da página (d3), roteiro equivalente no Looker Studio |
-| [`dados/`](dados/) | Gerador em Python do conjunto de dados fictício (640 leads, jul–set/2026) e o CSV gerado |
-| [`casos/`](casos/) | Estudos de caso do que construí em operações reais, sem dado de cliente |
+| [`dashboard/`](https://github.com/furtssz/portfolio-revops/tree/main/dashboard) | O painel de funil de pré-vendas: código da página (d3), roteiro equivalente no Looker Studio |
+| [`dados/`](https://github.com/furtssz/portfolio-revops/tree/main/dados) | Gerador em Python do conjunto de dados fictício (640 leads, jul–set/2026) e o CSV gerado |
+| [`casos/`](https://github.com/furtssz/portfolio-revops/tree/main/casos) | Estudos de caso do que construí em operações reais, sem dado de cliente |
 
 ## Estudos de caso
 
