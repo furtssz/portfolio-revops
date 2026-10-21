@@ -3,6 +3,7 @@
 Pré-vendas e RevOps no B2B. Cuido do que faz a pré-venda funcionar: processo, CRM e dados de funil,
 com integrações por API e agentes de IA no que é repetitivo.
 
+- LinkedIn: https://www.linkedin.com/in/gabriel-furtado-guarnieri/
 - Dashboard de funil (peça principal deste portfólio): https://claude.ai/artifact/Ch6ZJ188ZNRcz6tG3ocwuL
 
 ## O que tem aqui
