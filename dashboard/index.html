@@ -1,0 +1,467 @@
+<style>
+  .pv { font-family: var(--font-anthropic-sans); font-variant-numeric: tabular-nums; display: grid; gap: var(--cds-gap-md); }
+  .pv-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--cds-gap-sm); }
+  .pv-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .pv-head p { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-body); max-width: 60ch; }
+  .pv-filter { display: flex; align-items: center; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pv-filter select { font: inherit; color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); }
+  .pv-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: var(--cds-gap-sm); }
+  .pv-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: grid; gap: 2px; min-width: 0; }
+  .pv-tile .l { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pv-tile .v { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.15; min-height: 1.15em; }
+  .pv-tile .s { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+  .pv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); align-content: start; min-width: 0; position: relative; }
+  .pv-card.wide { grid-column: 1 / -1; }
+  .pv-card h2 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+  .pv-card .note { margin: 0; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pv-chart { width: 100%; }
+  .pv-chart svg { display: block; width: 100%; height: auto; }
+  .pv-chart text { font-family: var(--font-anthropic-sans); font-size: 12px; fill: var(--color-fg-muted); }
+  .pv-chart text.strong { fill: var(--color-fg); }
+  .pv-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .pv-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .pv-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+  .pv-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+  .pv-table th, .pv-table td { text-align: right; padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .pv-table th:first-child, .pv-table td:first-child { text-align: left; }
+  .pv-table th { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .pv-table tbody tr:last-child td { border-bottom: 0; }
+  .pv-table .bar { position: relative; }
+  .pv-table .bar > b { position: absolute; left: 0; top: 50%; height: 60%; transform: translateY(-50%); border-radius: 3px; opacity: .18; }
+  .pv-scroll { overflow-x: auto; }
+  .pv-tip { position: absolute; display: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); pointer-events: none; z-index: 2; white-space: nowrap; }
+  .pv-tip .t { color: var(--cds-text-secondary); margin-bottom: 2px; }
+  .pv-tip i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; margin-right: 6px; }
+  [data-dash-source-state=empty] { color: transparent; }
+  [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+  .pv-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+</style>
+
+<div class="pv" id="pv">
+  <header class="pv-head" id="topo">
+    <div>
+      <h1>Funil de pré-vendas · jul a set/2026</h1>
+      <p id="pv-takeaway" class="dash-skeleton" data-source="kpis">—</p>
+    </div>
+    <label class="pv-filter">Fase do processo
+      <select id="pv-fase" aria-label="Fase do processo">
+        <option value="Todas">Todas (jul a set)</option>
+        <option value="Manual">Manual (julho)</option>
+        <option value="Automatizado">Automatizado (ago e set)</option>
+      </select>
+    </label>
+  </header>
+
+  <section class="pv-tiles" id="numeros">
+    <div class="pv-tile"><span class="l">Leads</span><span class="v dash-skeleton" data-source="kpis" data-field="leads" data-where="fase=Todas">—</span><span class="s">entraram no funil</span></div>
+    <div class="pv-tile"><span class="l">Agendamentos</span><span class="v dash-skeleton" data-source="kpis" data-field="agendou" data-where="fase=Todas">—</span><span class="s">reunião marcada com closer</span></div>
+    <div class="pv-tile"><span class="l">Reuniões realizadas</span><span class="v dash-skeleton" data-source="kpis" data-field="compareceu" data-where="fase=Todas">—</span><span class="s">lead compareceu</span></div>
+    <div class="pv-tile"><span class="l">Vendas</span><span class="v dash-skeleton" data-source="kpis" data-field="vendas" data-where="fase=Todas">—</span><span class="s">fechadas pelo closer</span></div>
+    <div class="pv-tile"><span class="l">Receita</span><span class="v dash-skeleton" data-source="kpis" data-field="receita" data-where="fase=Todas">—</span><span class="s">soma das vendas</span></div>
+    <div class="pv-tile"><span class="l">Lead → venda</span><span class="v dash-skeleton" data-source="kpis" data-field="conv_pct" data-where="fase=Todas">—</span><span class="s">vendas ÷ leads</span></div>
+  </section>
+
+  <section class="pv-grid">
+    <div class="pv-card wide" id="funil">
+      <h2>Funil por fase do processo: manual × automatizado</h2>
+      <p class="note">Barra = parcela dos leads da fase que chegou à etapa. Julho foi operado à mão; a partir de agosto, com cadência, qualificação e agendamento automatizados.</p>
+      <div class="pv-legend" id="pv-funil-legend"></div>
+      <div class="pv-chart dash-skeleton" id="pv-funil" data-source="funil_fases" style="min-height: 330px"></div>
+      <div class="pv-tip" id="pv-funil-tip"></div>
+    </div>
+
+    <div class="pv-card" id="semanas">
+      <h2>Leads e agendamentos por semana</h2>
+      <p class="note">Semanas começando na segunda-feira.</p>
+      <div class="pv-legend" id="pv-sem-legend"></div>
+      <div class="pv-chart dash-skeleton" id="pv-semanas" data-source="por_semana" style="min-height: 240px"></div>
+      <div class="pv-tip" id="pv-sem-tip"></div>
+    </div>
+
+    <div class="pv-card" id="motivos">
+      <h2>Por que os leads param</h2>
+      <p class="note">Motivo registrado no CRM para cada lead que não virou venda.</p>
+      <div class="pv-chart dash-skeleton" id="pv-motivos" data-source="motivos" style="min-height: 240px"></div>
+      <div class="pv-tip" id="pv-mot-tip"></div>
+    </div>
+
+    <div class="pv-card" id="origem">
+      <h2>Por origem do lead</h2>
+      <p class="note">Conversão = vendas ÷ leads. Ticket = receita ÷ vendas.</p>
+      <div class="pv-scroll">
+        <table class="pv-table" id="pv-origem" data-source="por_origem" data-row-key="fase,origem">
+          <thead><tr>
+            <th data-field="origem">Origem</th><th data-field="leads">Leads</th><th data-field="respondeu">Responderam</th>
+            <th data-field="agendou">Agendaram</th><th data-field="vendas">Vendas</th><th data-field="conv_pct">Conversão</th><th data-field="ticket">Ticket</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pv-card" id="icp">
+      <h2>Regra de qualificação (perfil de cliente ideal)</h2>
+      <p class="note">Dentro do perfil = 4+ pessoas na equipe e faturamento acima de R$ 1 mi/ano. A regra decide quem recebe oferta de reunião.</p>
+      <div class="pv-scroll">
+        <table class="pv-table" id="pv-icp" data-source="por_icp" data-row-key="fase,icp">
+          <thead><tr>
+            <th data-field="perfil">Perfil</th><th data-field="leads">Leads</th><th data-field="qualificado">Qualificados</th>
+            <th data-field="agendou">Agendaram</th><th data-field="vendas">Vendas</th><th data-field="conv_pct">Conversão</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="pv-card" id="operacao">
+      <h2>O que mudou com a automação</h2>
+      <p class="note">Comparação fixa entre as duas fases, independente do filtro acima.</p>
+      <div class="pv-scroll">
+        <table class="pv-table" id="pv-fases" data-source="kpis" data-row-key="fase">
+          <thead><tr>
+            <th data-field="fase">Fase</th><th data-field="tempo_min">1º contato</th><th data-field="resposta_pct">Taxa de resposta</th>
+            <th data-field="noshow_pct">No-show</th><th data-field="conv_pct">Lead → venda</th><th data-field="ticket">Ticket</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <p class="pv-foot">Dados fictícios gerados no formato real de uma operação de pré-vendas B2B: 640 leads, origem, segmento, porte, etapas do funil, closer e motivo de perda. Nenhum dado de cliente real.</p>
+</div>
+
+<script>
+  dash.calc('kpis', {
+    title: 'Indicadores por fase',
+    description: 'Totais e taxas do funil para o período todo, só julho (manual) e só agosto a setembro (automatizado).',
+    inputs: ['funil'],
+    fn: (funil) => {
+      const num = (x) => Number(x) || 0;
+      const faseDe = (data) => (data < '2026-08-01' ? 'Manual' : 'Automatizado');
+      const FASES = ['Todas', 'Manual', 'Automatizado'];
+      const ETAPAS = [['leads', 'Leads'], ['contatado', 'Contatados'], ['respondeu', 'Responderam'], ['qualificado', 'Qualificados'], ['agendou', 'Agendaram'], ['compareceu', 'Compareceram'], ['venda', 'Venderam']];
+      const pct1 = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
+      const somar = (rows) => {
+        const s = { leads: rows.length, contatado: 0, respondeu: 0, qualificado: 0, agendou: 0, compareceu: 0, vendas: 0, receita: 0, min: 0 };
+        for (const r of rows) { s.contatado += num(r.contatado); s.respondeu += num(r.respondeu); s.qualificado += num(r.qualificado); s.agendou += num(r.agendou); s.compareceu += num(r.compareceu); s.vendas += num(r.venda); s.receita += num(r.valor_venda); s.min += num(r.min_1o_contato); }
+        return s;
+      };
+      const doFase = (funil, fase) => (fase === 'Todas' ? funil : funil.filter((r) => faseDe(r.data) === fase));
+      return FASES.map((fase) => {
+      const rows = doFase(funil, fase);
+      const s = somar(rows);
+      return {
+        fase, leads: s.leads, contatado: s.contatado, respondeu: s.respondeu, qualificado: s.qualificado,
+        agendou: s.agendou, compareceu: s.compareceu, vendas: s.vendas, receita: s.receita,
+        conv_pct: pct1(s.vendas, s.leads), resposta_pct: pct1(s.respondeu, s.contatado),
+        noshow_pct: pct1(s.agendou - s.compareceu, s.agendou), ticket: s.vendas ? Math.round(s.receita / s.vendas) : 0,
+        tempo_min: s.leads ? Math.round(s.min / s.leads) : 0,
+      };
+      });
+    },
+  });
+
+  dash.calc('funil_fases', {
+    title: 'Etapas do funil por fase',
+    description: 'Quantos leads de cada fase chegaram a cada etapa, e a parcela sobre os leads da fase.',
+    inputs: ['funil'],
+    fn: (funil) => {
+      const num = (x) => Number(x) || 0;
+      const faseDe = (data) => (data < '2026-08-01' ? 'Manual' : 'Automatizado');
+      const FASES = ['Todas', 'Manual', 'Automatizado'];
+      const ETAPAS = [['leads', 'Leads'], ['contatado', 'Contatados'], ['respondeu', 'Responderam'], ['qualificado', 'Qualificados'], ['agendou', 'Agendaram'], ['compareceu', 'Compareceram'], ['venda', 'Venderam']];
+      const pct1 = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
+      const somar = (rows) => {
+        const s = { leads: rows.length, contatado: 0, respondeu: 0, qualificado: 0, agendou: 0, compareceu: 0, vendas: 0, receita: 0, min: 0 };
+        for (const r of rows) { s.contatado += num(r.contatado); s.respondeu += num(r.respondeu); s.qualificado += num(r.qualificado); s.agendou += num(r.agendou); s.compareceu += num(r.compareceu); s.vendas += num(r.venda); s.receita += num(r.valor_venda); s.min += num(r.min_1o_contato); }
+        return s;
+      };
+      const doFase = (funil, fase) => (fase === 'Todas' ? funil : funil.filter((r) => faseDe(r.data) === fase));
+      const out = [];
+      for (const fase of ['Manual', 'Automatizado']) {
+        const rows = doFase(funil, fase);
+        const s = somar(rows);
+        const n = { leads: s.leads, contatado: s.contatado, respondeu: s.respondeu, qualificado: s.qualificado, agendou: s.agendou, compareceu: s.compareceu, venda: s.vendas };
+        ETAPAS.forEach(([k, etapa], i) => out.push({ fase, etapa, ordem: i, n: n[k], share_pct: pct1(n[k], s.leads) }));
+      }
+      return out;
+    },
+  });
+
+  dash.calc('por_origem', {
+    title: 'Funil por origem',
+    description: 'Leads, respostas, agendamentos, vendas, conversão e ticket médio por origem, em cada fase.',
+    inputs: ['funil'],
+    fn: (funil) => {
+      const num = (x) => Number(x) || 0;
+      const faseDe = (data) => (data < '2026-08-01' ? 'Manual' : 'Automatizado');
+      const FASES = ['Todas', 'Manual', 'Automatizado'];
+      const ETAPAS = [['leads', 'Leads'], ['contatado', 'Contatados'], ['respondeu', 'Responderam'], ['qualificado', 'Qualificados'], ['agendou', 'Agendaram'], ['compareceu', 'Compareceram'], ['venda', 'Venderam']];
+      const pct1 = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
+      const somar = (rows) => {
+        const s = { leads: rows.length, contatado: 0, respondeu: 0, qualificado: 0, agendou: 0, compareceu: 0, vendas: 0, receita: 0, min: 0 };
+        for (const r of rows) { s.contatado += num(r.contatado); s.respondeu += num(r.respondeu); s.qualificado += num(r.qualificado); s.agendou += num(r.agendou); s.compareceu += num(r.compareceu); s.vendas += num(r.venda); s.receita += num(r.valor_venda); s.min += num(r.min_1o_contato); }
+        return s;
+      };
+      const doFase = (funil, fase) => (fase === 'Todas' ? funil : funil.filter((r) => faseDe(r.data) === fase));
+      const out = [];
+      for (const fase of FASES) {
+        const rows = doFase(funil, fase);
+        const origens = [...new Set(rows.map((r) => r.origem))].sort();
+        for (const origem of origens) {
+          const s = somar(rows.filter((r) => r.origem === origem));
+          out.push({ fase, origem, leads: s.leads, respondeu: s.respondeu, agendou: s.agendou, vendas: s.vendas, conv_pct: pct1(s.vendas, s.leads), ticket: s.vendas ? Math.round(s.receita / s.vendas) : 0 });
+        }
+      }
+      return out.sort((a, b) => (a.fase === b.fase ? b.leads - a.leads : 0));
+    },
+  });
+
+  dash.calc('por_icp', {
+    title: 'Funil por perfil de cliente',
+    description: 'Dentro ou fora do perfil de cliente ideal: leads, qualificados, agendamentos, vendas e conversão, em cada fase.',
+    inputs: ['funil'],
+    fn: (funil) => {
+      const num = (x) => Number(x) || 0;
+      const faseDe = (data) => (data < '2026-08-01' ? 'Manual' : 'Automatizado');
+      const FASES = ['Todas', 'Manual', 'Automatizado'];
+      const ETAPAS = [['leads', 'Leads'], ['contatado', 'Contatados'], ['respondeu', 'Responderam'], ['qualificado', 'Qualificados'], ['agendou', 'Agendaram'], ['compareceu', 'Compareceram'], ['venda', 'Venderam']];
+      const pct1 = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
+      const somar = (rows) => {
+        const s = { leads: rows.length, contatado: 0, respondeu: 0, qualificado: 0, agendou: 0, compareceu: 0, vendas: 0, receita: 0, min: 0 };
+        for (const r of rows) { s.contatado += num(r.contatado); s.respondeu += num(r.respondeu); s.qualificado += num(r.qualificado); s.agendou += num(r.agendou); s.compareceu += num(r.compareceu); s.vendas += num(r.venda); s.receita += num(r.valor_venda); s.min += num(r.min_1o_contato); }
+        return s;
+      };
+      const doFase = (funil, fase) => (fase === 'Todas' ? funil : funil.filter((r) => faseDe(r.data) === fase));
+      const out = [];
+      for (const fase of FASES) {
+        const rows = doFase(funil, fase);
+        for (const icp of ['Sim', 'Não']) {
+          const s = somar(rows.filter((r) => r.icp === icp));
+          out.push({ fase, icp, perfil: icp === 'Sim' ? 'Dentro do perfil' : 'Fora do perfil', leads: s.leads, qualificado: s.qualificado, agendou: s.agendou, vendas: s.vendas, conv_pct: pct1(s.vendas, s.leads) });
+        }
+      }
+      return out;
+    },
+  });
+
+  dash.calc('por_semana', {
+    title: 'Leads e agendamentos por semana',
+    description: 'Leads que entraram e reuniões agendadas em cada semana (segunda a domingo), em cada fase.',
+    inputs: ['funil'],
+    fn: (funil) => {
+      const num = (x) => Number(x) || 0;
+      const faseDe = (data) => (data < '2026-08-01' ? 'Manual' : 'Automatizado');
+      const FASES = ['Todas', 'Manual', 'Automatizado'];
+      const ETAPAS = [['leads', 'Leads'], ['contatado', 'Contatados'], ['respondeu', 'Responderam'], ['qualificado', 'Qualificados'], ['agendou', 'Agendaram'], ['compareceu', 'Compareceram'], ['venda', 'Venderam']];
+      const pct1 = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
+      const somar = (rows) => {
+        const s = { leads: rows.length, contatado: 0, respondeu: 0, qualificado: 0, agendou: 0, compareceu: 0, vendas: 0, receita: 0, min: 0 };
+        for (const r of rows) { s.contatado += num(r.contatado); s.respondeu += num(r.respondeu); s.qualificado += num(r.qualificado); s.agendou += num(r.agendou); s.compareceu += num(r.compareceu); s.vendas += num(r.venda); s.receita += num(r.valor_venda); s.min += num(r.min_1o_contato); }
+        return s;
+      };
+      const doFase = (funil, fase) => (fase === 'Todas' ? funil : funil.filter((r) => faseDe(r.data) === fase));
+      const segunda = (data) => {
+        const d = new Date(data + 'T00:00:00Z');
+        const dia = (d.getUTCDay() + 6) % 7;
+        return new Date(d.getTime() - dia * 86400000).toISOString().slice(0, 10);
+      };
+      const out = [];
+      for (const fase of FASES) {
+        const m = new Map();
+        for (const r of doFase(funil, fase)) {
+          const k = segunda(r.data);
+          const s = m.get(k) || { fase, semana: k, leads: 0, agendou: 0 };
+          s.leads += 1; s.agendou += num(r.agendou); m.set(k, s);
+        }
+        out.push(...[...m.values()].sort((a, b) => (a.semana < b.semana ? -1 : 1)));
+      }
+      return out;
+    },
+  });
+
+  dash.calc('motivos', {
+    title: 'Motivos de perda',
+    description: 'Quantos leads pararam por cada motivo e a parcela sobre os leads perdidos, em cada fase.',
+    inputs: ['funil'],
+    fn: (funil) => {
+      const num = (x) => Number(x) || 0;
+      const faseDe = (data) => (data < '2026-08-01' ? 'Manual' : 'Automatizado');
+      const FASES = ['Todas', 'Manual', 'Automatizado'];
+      const ETAPAS = [['leads', 'Leads'], ['contatado', 'Contatados'], ['respondeu', 'Responderam'], ['qualificado', 'Qualificados'], ['agendou', 'Agendaram'], ['compareceu', 'Compareceram'], ['venda', 'Venderam']];
+      const pct1 = (a, b) => (b ? Math.round((a / b) * 1000) / 10 : 0);
+      const somar = (rows) => {
+        const s = { leads: rows.length, contatado: 0, respondeu: 0, qualificado: 0, agendou: 0, compareceu: 0, vendas: 0, receita: 0, min: 0 };
+        for (const r of rows) { s.contatado += num(r.contatado); s.respondeu += num(r.respondeu); s.qualificado += num(r.qualificado); s.agendou += num(r.agendou); s.compareceu += num(r.compareceu); s.vendas += num(r.venda); s.receita += num(r.valor_venda); s.min += num(r.min_1o_contato); }
+        return s;
+      };
+      const doFase = (funil, fase) => (fase === 'Todas' ? funil : funil.filter((r) => faseDe(r.data) === fase));
+      const out = [];
+      for (const fase of FASES) {
+        const perdidos = doFase(funil, fase).filter((r) => num(r.venda) === 0 && r.motivo_perda);
+        const m = new Map();
+        for (const r of perdidos) m.set(r.motivo_perda, (m.get(r.motivo_perda) || 0) + 1);
+        for (const [motivo, n] of m) out.push({ fase, motivo, n, share_pct: pct1(n, perdidos.length) });
+      }
+      return out.sort((a, b) => (a.fase === b.fase ? b.n - a.n : 0));
+    },
+  });
+</script>
+
+<script>
+  const ETAPAS = [['leads', 'Leads'], ['contatado', 'Contatados'], ['respondeu', 'Responderam'], ['qualificado', 'Qualificados'], ['agendou', 'Agendaram'], ['compareceu', 'Compareceram'], ['venda', 'Venderam']];
+  const fmtN = new Intl.NumberFormat('pt-BR');
+  const fmtBRL = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+  const fmtPct = (p) => fmtN.format(p) + '%';
+  const fmtMin = (m) => (m >= 60 ? Math.floor(m / 60) + ' h ' + String(m % 60).padStart(2, '0') + ' min' : m + ' min');
+  const fmtSemana = (iso) => { const d = new Date(iso + 'T00:00:00Z'); return d.getUTCDate() + '/' + String(d.getUTCMonth() + 1).padStart(2, '0'); };
+  const C = dash.colors;
+  const COR = { Automatizado: C[0], Manual: C[1], leads: C[0], agendou: C[2] };
+  const el = (id) => document.getElementById(id);
+  const sel = el('pv-fase');
+  const faseAtual = () => dash.params().fase || 'Todas';
+  sel.addEventListener('change', () => dash.setParams({ fase: sel.value }));
+
+  const ok = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; };
+  const skel = (node, on) => node.classList.toggle('dash-skeleton', on);
+  const tip = (box, html, x, y) => {
+    if (!html) { box.style.display = 'none'; return; }
+    box.innerHTML = html; box.style.display = 'block';
+    const card = box.parentElement, w = box.offsetWidth, cw = card.clientWidth;
+    box.style.left = Math.max(0, Math.min(x + 12, cw - w)) + 'px';
+    box.style.top = (y - box.offsetHeight - 10) + 'px';
+  };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const legenda = (node, itens) => {
+    node.replaceChildren(...itens.map(([nome, cor]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = cor; s.append(i, nome); return s; }));
+  };
+
+  function tiles(kpis, fase) {
+    const row = kpis && kpis.find((r) => r.fase === fase);
+    document.querySelectorAll('#numeros .v').forEach((n) => {
+      n.dataset.where = 'fase=' + fase;
+      skel(n, !row);
+      if (!row) { n.textContent = '—'; return; }
+      const f = n.dataset.field, v = row[f];
+      n.textContent = f === 'receita' ? fmtBRL.format(v) : f === 'conv_pct' ? fmtPct(v) : fmtN.format(v);
+    });
+    const t = el('pv-takeaway');
+    skel(t, !kpis);
+    if (!kpis) { t.textContent = '—'; return; }
+    const m = kpis.find((r) => r.fase === 'Manual'), a = kpis.find((r) => r.fase === 'Automatizado');
+    t.textContent = 'Com a automação da pré-venda, o primeiro contato caiu de ' + fmtMin(m.tempo_min) + ' para ' + fmtMin(a.tempo_min) +
+      ', a taxa de resposta foi de ' + fmtPct(m.resposta_pct) + ' para ' + fmtPct(a.resposta_pct) +
+      ' e a conversão lead → venda de ' + fmtPct(m.conv_pct) + ' para ' + fmtPct(a.conv_pct) + '.';
+  }
+
+  function funil(rows) {
+    const box = el('pv-funil'), tb = el('pv-funil-tip');
+    skel(box, !rows);
+    legenda(el('pv-funil-legend'), [['Automatizado (ago e set)', COR.Automatizado], ['Manual (julho)', COR.Manual]]);
+    if (!rows) { box.replaceChildren(); return; }
+    const W = Math.max(320, box.clientWidth), ml = Math.min(120, Math.round(W * 0.28)), mr = 110, rowH = 44, H = ETAPAS.length * rowH + 16;
+    const x = d3.scaleLinear([0, 100], [ml, W - mr]);
+    const svg = d3.create('svg').attr('viewBox', [0, 0, W, H]).attr('width', '100%');
+    const por = (fase) => rows.filter((r) => r.fase === fase).sort((a, b) => a.ordem - b.ordem);
+    const A = por('Automatizado'), M = por('Manual');
+    ETAPAS.forEach(([k, etapa], i) => {
+      const y = 8 + i * rowH, a = A[i], m = M[i];
+      svg.append('text').attr('x', ml - 10).attr('y', y + 18).attr('text-anchor', 'end').attr('class', 'strong').text(etapa);
+      if (a) svg.append('rect').attr('x', x(0)).attr('y', y + 4).attr('width', Math.max(2, x(a.share_pct) - x(0))).attr('height', 16).attr('rx', 4).style('fill', COR.Automatizado)
+        .on('mousemove', (e) => tip(tb, '<div class="t">' + etapa + '</div><i style="background:' + COR.Automatizado + '"></i>Automatizado: ' + fmtN.format(a.n) + ' (' + fmtPct(a.share_pct) + ')', e.offsetX, e.offsetY + box.offsetTop))
+        .on('mouseleave', () => tip(tb));
+      if (m) svg.append('rect').attr('x', x(0)).attr('y', y + 24).attr('width', Math.max(2, x(m.share_pct) - x(0))).attr('height', 7).attr('rx', 3).style('fill', COR.Manual)
+        .on('mousemove', (e) => tip(tb, '<div class="t">' + etapa + '</div><i style="background:' + COR.Manual + '"></i>Manual: ' + fmtN.format(m.n) + ' (' + fmtPct(m.share_pct) + ')', e.offsetX, e.offsetY + box.offsetTop))
+        .on('mouseleave', () => tip(tb));
+      if (a) svg.append('text').attr('x', x(a.share_pct) + 8).attr('y', y + 16).attr('class', 'strong').text(fmtN.format(a.n) + ' · ' + fmtPct(a.share_pct));
+      if (m) svg.append('text').attr('x', x(m.share_pct) + 8).attr('y', y + 31).text(fmtN.format(m.n) + ' · ' + fmtPct(m.share_pct));
+    });
+    box.replaceChildren(svg.node());
+  }
+
+  function semanas(rows, fase) {
+    const box = el('pv-semanas'), tb = el('pv-sem-tip');
+    const data = rows && rows.filter((r) => r.fase === fase);
+    skel(box, !data);
+    legenda(el('pv-sem-legend'), [['Leads', COR.leads], ['Agendamentos', COR.agendou]]);
+    if (!data) { box.replaceChildren(); return; }
+    const W = Math.max(320, box.clientWidth), H = 240, ml = 36, mr = 24, mt = 8, mb = 28;
+    const x0 = d3.scaleBand(data.map((d) => d.semana), [ml, W - mr]).paddingInner(0.25).paddingOuter(0.1);
+    const x1 = d3.scaleBand(['leads', 'agendou'], [0, x0.bandwidth()]).padding(0.08);
+    const y = d3.scaleLinear([0, d3.max(data, (d) => d.leads) || 1], [H - mb, mt]).nice();
+    const svg = d3.create('svg').attr('viewBox', [0, 0, W, H]).attr('width', '100%');
+    const g = svg.append('g');
+    y.ticks(4).forEach((t) => {
+      g.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y(t)).attr('y2', y(t)).style('stroke', 'var(--cds-chart-grid)');
+      g.append('text').attr('x', ml - 6).attr('y', y(t) + 4).attr('text-anchor', 'end').text(fmtN.format(t));
+    });
+    const passo = Math.ceil(data.length / Math.floor((W - ml - mr) / 44));
+    data.forEach((d, i) => {
+      for (const k of ['leads', 'agendou']) {
+        svg.append('rect').attr('x', x0(d.semana) + x1(k)).attr('y', y(d[k])).attr('width', x1.bandwidth()).attr('height', Math.max(0, y(0) - y(d[k]))).attr('rx', 3).style('fill', COR[k])
+          .on('mousemove', (e) => tip(tb, '<div class="t">Semana de ' + fmtSemana(d.semana) + '</div><div><i style="background:' + COR.leads + '"></i>Leads: ' + fmtN.format(d.leads) + '</div><div><i style="background:' + COR.agendou + '"></i>Agendamentos: ' + fmtN.format(d.agendou) + '</div>', e.offsetX, e.offsetY + box.offsetTop))
+          .on('mouseleave', () => tip(tb));
+      }
+      if (i % passo === 0) svg.append('text').attr('x', x0(d.semana) + x0.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text(fmtSemana(d.semana));
+    });
+    box.replaceChildren(svg.node());
+  }
+
+  function motivos(rows, fase) {
+    const box = el('pv-motivos'), tb = el('pv-mot-tip');
+    const data = rows && rows.filter((r) => r.fase === fase);
+    skel(box, !data);
+    if (!data) { box.replaceChildren(); return; }
+    const W = Math.max(320, box.clientWidth), ml = Math.min(150, Math.round(W * 0.38)), mr = 100, rowH = 26, H = data.length * rowH + 8;
+    const x = d3.scaleLinear([0, d3.max(data, (d) => d.n) || 1], [ml, W - mr]);
+    const svg = d3.create('svg').attr('viewBox', [0, 0, W, H]).attr('width', '100%');
+    data.forEach((d, i) => {
+      const y = 4 + i * rowH;
+      svg.append('text').attr('x', ml - 10).attr('y', y + 14).attr('text-anchor', 'end').attr('class', 'strong').text(d.motivo);
+      svg.append('rect').attr('x', x(0)).attr('y', y + 3).attr('width', Math.max(2, x(d.n) - x(0))).attr('height', 14).attr('rx', 4).style('fill', i === 0 ? C[0] : 'var(--cds-chart-muted)')
+        .on('mousemove', (e) => tip(tb, '<div class="t">' + esc(d.motivo) + '</div>' + fmtN.format(d.n) + ' leads · ' + fmtPct(d.share_pct) + ' dos perdidos', e.offsetX, e.offsetY + box.offsetTop))
+        .on('mouseleave', () => tip(tb));
+      svg.append('text').attr('x', x(d.n) + 8).attr('y', y + 14).text(fmtN.format(d.n) + ' · ' + fmtPct(d.share_pct));
+    });
+    box.replaceChildren(svg.node());
+  }
+
+  const celula = (v, f) => (f === 'ticket' ? (v ? fmtBRL.format(v) : '—') : f.endsWith('_pct') ? fmtPct(v) : f === 'tempo_min' ? fmtMin(v) : typeof v === 'number' ? fmtN.format(v) : v);
+  function tabela(id, rows, chaves, fields) {
+    const table = el(id), tbody = table.querySelector('tbody');
+    skel(tbody, !rows);
+    if (!rows) { tbody.replaceChildren(); return; }
+    const max = d3.max(rows, (r) => r.leads) || 1;
+    tbody.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = chaves.map((k) => encodeURIComponent(r[k])).join(',');
+      fields.forEach((f) => {
+        const td = document.createElement('td');
+        td.textContent = celula(r[f], f);
+        if (f === 'leads') { td.className = 'bar'; const b = document.createElement('b'); b.style.width = Math.round((r.leads / max) * 100) + '%'; b.style.background = C[0]; td.prepend(b); }
+        tr.append(td);
+      });
+      return tr;
+    }));
+  }
+
+  dash.onData(() => {
+    const fase = faseAtual();
+    sel.value = fase;
+    const kpis = ok('kpis');
+    tiles(kpis, fase);
+    funil(ok('funil_fases'));
+    semanas(ok('por_semana'), fase);
+    motivos(ok('motivos'), fase);
+    const po = ok('por_origem');
+    tabela('pv-origem', po && po.filter((r) => r.fase === fase), ['fase', 'origem'], ['origem', 'leads', 'respondeu', 'agendou', 'vendas', 'conv_pct', 'ticket']);
+    const pi = ok('por_icp');
+    tabela('pv-icp', pi && pi.filter((r) => r.fase === fase), ['fase', 'icp'], ['perfil', 'leads', 'qualificado', 'agendou', 'vendas', 'conv_pct']);
+    tabela('pv-fases', kpis && kpis.filter((r) => r.fase !== 'Todas'), ['fase'], ['fase', 'tempo_min', 'resposta_pct', 'noshow_pct', 'conv_pct', 'ticket']);
+  });
+
+  const named = document.getElementById(location.hash.slice(1));
+  if (named) named.scrollIntoView();
+</script>
