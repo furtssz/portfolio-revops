@@ -1,4 +1,7 @@
-# Dashboard de funil de pré-vendas
+# Dashboard de funil de pré-vendas (primeira versão)
+
+A versão atual do painel está no site: https://furtssz.github.io/portfolio-revops/#painel
+(código em `../assets/site.js`). Esta pasta guarda a primeira versão e o roteiro do Looker Studio.
 
 Painel publicado: https://claude.ai/artifact/Ch6ZJ188ZNRcz6tG3ocwuL
 
@@ -8,4 +11,4 @@ Painel publicado: https://claude.ai/artifact/Ch6ZJ188ZNRcz6tG3ocwuL
 - `looker_studio.md`: o mesmo painel desenhado para o Looker Studio a partir da planilha Google, com os
   campos calculados e o layout.
 
-Fonte de dados: `../dados/funil_ficticio.csv`.
+Fonte de dados: `../dados/funil_planilha.csv`.

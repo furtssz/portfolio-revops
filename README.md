@@ -1,19 +1,30 @@
 # Gabriel Guarnieri · Revenue Operations
 
+**Site: https://furtssz.github.io/portfolio-revops/**
+
 Pré-vendas e RevOps no B2B. Cuido do que faz a pré-venda funcionar: processo, CRM e dados de funil,
 com integrações por API e agentes de IA no que é repetitivo.
 
-- GitHub: https://github.com/furtssz/portfolio-revops
-- LinkedIn: https://www.linkedin.com/in/gabriel-furtado-guarnieri/
-- Dashboard de funil (peça principal deste portfólio): https://claude.ai/artifact/Ch6ZJ188ZNRcz6tG3ocwuL
+[LinkedIn](https://www.linkedin.com/in/gabriel-furtado-guarnieri/) · [Site do portfólio](https://furtssz.github.io/portfolio-revops/)
 
-## O que tem aqui
+## O que tem no site
 
-| Pasta | O que é |
+- **O sistema.** As sete etapas que eu opero, do lead que entra até a call com o closer, e o que impede
+  cada uma de errar.
+- **Painel de funil.** Antes e depois da automação, calculado no navegador em cima do CSV deste
+  repositório. Filtro por fase e por origem.
+- **Estudos de caso.** Seis casos de operação real, sem dado de cliente.
+- **AI Closer.** Projeto em sociedade: inteligência comercial a partir da call de venda.
+
+## Como o repositório está organizado
+
+| Caminho | O que é |
 |---|---|
-| [`dashboard/`](https://github.com/furtssz/portfolio-revops/tree/main/dashboard) | O painel de funil de pré-vendas: código da página (d3), roteiro equivalente no Looker Studio |
-| [`dados/`](https://github.com/furtssz/portfolio-revops/tree/main/dados) | Gerador em Python do conjunto de dados fictício (640 leads, jul–set/2026) e o CSV gerado |
-| [`casos/`](https://github.com/furtssz/portfolio-revops/tree/main/casos) | Estudos de caso do que construí em operações reais, sem dado de cliente |
+| [`index.html`](index.html) | A página do site |
+| [`assets/`](assets/) | Estilo (`site.css`), textos (`conteudo.js`) e o código do painel (`site.js`), sem biblioteca externa |
+| [`casos/`](casos/) | Os estudos de caso em texto |
+| [`dados/`](dados/) | Gerador em Python do conjunto fictício (640 leads, jul a set/2026) e os CSVs |
+| [`dashboard/`](dashboard/) | A primeira versão do painel (d3) e o roteiro do mesmo painel no Looker Studio |
 
 ## Estudos de caso
 
@@ -22,12 +33,22 @@ com integrações por API e agentes de IA no que é repetitivo.
 3. [Passagem SDR → closer automatizada](casos/03-passagem-sdr-closer.md)
 4. [Pipeline de dados comerciais e relatórios que se conferem](casos/04-pipeline-de-dados-e-relatorios.md)
 5. [Agentes de IA na conversa com o lead](casos/05-agentes-de-ia-na-pre-venda.md)
+6. [AI Closer: inteligência comercial a partir da call](casos/06-ai-closer.md)
 
 ## Stack
 
-RevOps · CRM (HubSpot, RD Station, Exact Spotter, UpTeam, Kommo, Pipedrive) · APIs REST e webhooks · Node.js · Python · Google Sheets API ·
-Agentes de IA (Claude, GPT, Gemini) · Engenharia de prompt · Automação de navegador (Playwright) ·
-Linux, systemd e VPS · Looker Studio
+RevOps · CRM (HubSpot, RD Station, Exact Spotter, UpTeam, Kommo, Pipedrive) · APIs REST e webhooks ·
+Node.js · Python · Google Sheets API · Agentes de IA (Claude, GPT, Gemini) · Engenharia de prompt ·
+Automação de navegador (Playwright) · Linux, systemd e VPS · Looker Studio
+
+## Rodar na sua máquina
+
+```
+python3 -m http.server 8000
+```
+
+Depois abra http://localhost:8000. O painel lê `dados/funil_ficticio.csv`, por isso precisa de um servidor
+local. Abrir o arquivo direto no navegador não carrega os dados.
 
 ## Sobre os dados
 

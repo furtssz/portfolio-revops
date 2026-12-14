@@ -1,8 +1,0 @@
-title: Gabriel Guarnieri · Revenue Operations
-description: Pré-vendas e RevOps no B2B. Processo, CRM, dados de funil, integrações por API e agentes de IA.
-theme: jekyll-theme-minimal
-lang: pt-BR
-exclude:
-  - dashboard/index.html
-  - LICENSE
-  - .gitignore
