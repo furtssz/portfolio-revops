@@ -1,641 +1,641 @@
-data,origem,segmento,funcionarios,faturamento,icp,min_1o_contato,contatado,respondeu,qualificado,agendou,compareceu,venda,valor_venda,closer,motivo_perda
-2026-07-01,Site,Cana,51+,1 a 5 mi,Sim,478,1,0,0,0,0,0,0,,Sem resposta
-2026-07-01,WhatsApp,Café,11 a 50,5 a 20 mi,Sim,167,1,0,0,0,0,0,0,,Sem resposta
-2026-07-01,Site,Hortifruti,4 a 10,até 1 mi,Não,293,1,0,0,0,0,0,0,,Sem resposta
-2026-07-01,WhatsApp,Leite,4 a 10,20 mi+,Sim,120,1,0,0,0,0,0,0,,Sem resposta
-2026-07-01,WhatsApp,Café,1 a 3,1 a 5 mi,Não,146,1,0,0,0,0,0,0,,Sem resposta
-2026-07-01,Evento,Leite,4 a 10,5 a 20 mi,Sim,204,1,0,0,0,0,0,0,,Sem resposta
-2026-07-01,WhatsApp,Cana,4 a 10,1 a 5 mi,Sim,346,0,0,0,0,0,0,0,,Não contatado
-2026-07-02,Instagram,Café,4 a 10,1 a 5 mi,Sim,335,1,0,0,0,0,0,0,,Sem resposta
-2026-07-02,WhatsApp,Hortifruti,11 a 50,5 a 20 mi,Sim,382,1,0,0,0,0,0,0,,Sem resposta
-2026-07-02,WhatsApp,Pecuária,4 a 10,até 1 mi,Não,206,1,0,0,0,0,0,0,,Sem resposta
-2026-07-02,WhatsApp,Hortifruti,51+,20 mi+,Sim,92,0,0,0,0,0,0,0,,Não contatado
-2026-07-02,WhatsApp,Café,11 a 50,5 a 20 mi,Sim,196,1,0,0,0,0,0,0,,Sem resposta
-2026-07-02,Site,Cana,1 a 3,1 a 5 mi,Não,131,0,0,0,0,0,0,0,,Não contatado
-2026-07-02,WhatsApp,Café,1 a 3,5 a 20 mi,Não,163,1,0,0,0,0,0,0,,Sem resposta
-2026-07-02,Instagram,Pecuária,4 a 10,20 mi+,Sim,291,1,0,0,0,0,0,0,,Sem resposta
-2026-07-02,Indicação,Grãos,4 a 10,20 mi+,Sim,148,0,0,0,0,0,0,0,,Não contatado
-2026-07-02,Instagram,Pecuária,4 a 10,até 1 mi,Não,225,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,WhatsApp,Cana,1 a 3,até 1 mi,Não,380,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,WhatsApp,Leite,1 a 3,até 1 mi,Não,384,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,Site,Café,4 a 10,1 a 5 mi,Sim,281,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,WhatsApp,Leite,4 a 10,até 1 mi,Não,89,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,Indicação,Leite,11 a 50,20 mi+,Sim,133,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,Site,Pecuária,11 a 50,1 a 5 mi,Sim,355,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,WhatsApp,Cana,11 a 50,até 1 mi,Não,209,1,0,0,0,0,0,0,,Sem resposta
-2026-07-03,WhatsApp,Grãos,51+,1 a 5 mi,Sim,77,1,0,0,0,0,0,0,,Sem resposta
-2026-07-04,WhatsApp,Hortifruti,4 a 10,até 1 mi,Não,274,1,0,0,0,0,0,0,,Sem resposta
-2026-07-04,Site,Café,51+,até 1 mi,Não,20,0,0,0,0,0,0,0,,Não contatado
-2026-07-05,Site,Grãos,11 a 50,5 a 20 mi,Sim,176,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-05,Instagram,Cana,1 a 3,1 a 5 mi,Não,277,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-05,Site,Café,4 a 10,1 a 5 mi,Sim,328,1,1,1,1,0,0,0,C,Não compareceu
-2026-07-06,Instagram,Hortifruti,11 a 50,até 1 mi,Não,476,1,0,0,0,0,0,0,,Sem resposta
-2026-07-06,Instagram,Pecuária,11 a 50,até 1 mi,Não,169,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-06,WhatsApp,Cana,4 a 10,até 1 mi,Não,207,1,0,0,0,0,0,0,,Sem resposta
-2026-07-06,WhatsApp,Leite,11 a 50,até 1 mi,Não,90,1,0,0,0,0,0,0,,Sem resposta
-2026-07-06,Site,Pecuária,1 a 3,1 a 5 mi,Não,295,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-06,Site,Pecuária,4 a 10,1 a 5 mi,Sim,76,1,0,0,0,0,0,0,,Sem resposta
-2026-07-06,Instagram,Leite,4 a 10,20 mi+,Sim,322,1,0,0,0,0,0,0,,Sem resposta
-2026-07-06,WhatsApp,Café,51+,1 a 5 mi,Sim,270,1,0,0,0,0,0,0,,Sem resposta
-2026-07-06,WhatsApp,Hortifruti,51+,1 a 5 mi,Sim,268,0,0,0,0,0,0,0,,Não contatado
-2026-07-07,Instagram,Café,11 a 50,20 mi+,Sim,370,1,0,0,0,0,0,0,,Sem resposta
-2026-07-07,Site,Hortifruti,11 a 50,5 a 20 mi,Sim,218,0,0,0,0,0,0,0,,Não contatado
-2026-07-07,Evento,Leite,1 a 3,5 a 20 mi,Não,345,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-07,Site,Pecuária,1 a 3,20 mi+,Não,272,1,0,0,0,0,0,0,,Sem resposta
-2026-07-07,WhatsApp,Cana,11 a 50,até 1 mi,Não,292,1,0,0,0,0,0,0,,Sem resposta
-2026-07-07,WhatsApp,Pecuária,11 a 50,1 a 5 mi,Sim,251,1,0,0,0,0,0,0,,Sem resposta
-2026-07-07,Evento,Grãos,4 a 10,até 1 mi,Não,164,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-07,WhatsApp,Grãos,51+,até 1 mi,Não,203,1,0,0,0,0,0,0,,Sem resposta
-2026-07-07,Indicação,Hortifruti,4 a 10,1 a 5 mi,Sim,202,1,0,0,0,0,0,0,,Sem resposta
-2026-07-08,Evento,Hortifruti,1 a 3,20 mi+,Não,20,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-08,Instagram,Grãos,11 a 50,1 a 5 mi,Sim,298,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-08,WhatsApp,Hortifruti,4 a 10,1 a 5 mi,Sim,336,1,1,1,1,0,0,0,A,Não compareceu
-2026-07-08,Instagram,Pecuária,11 a 50,5 a 20 mi,Sim,20,1,1,1,0,0,0,0,,Sem interesse
-2026-07-08,Evento,Hortifruti,1 a 3,20 mi+,Não,20,1,0,0,0,0,0,0,,Sem resposta
-2026-07-08,Indicação,Cana,4 a 10,20 mi+,Sim,191,1,0,0,0,0,0,0,,Sem resposta
-2026-07-08,Indicação,Leite,1 a 3,até 1 mi,Não,124,1,0,0,0,0,0,0,,Sem resposta
-2026-07-09,Site,Leite,4 a 10,1 a 5 mi,Sim,336,1,0,0,0,0,0,0,,Sem resposta
-2026-07-09,Indicação,Leite,4 a 10,5 a 20 mi,Sim,69,1,0,0,0,0,0,0,,Sem resposta
-2026-07-09,Indicação,Cana,51+,até 1 mi,Não,20,1,0,0,0,0,0,0,,Sem resposta
-2026-07-09,Site,Pecuária,1 a 3,até 1 mi,Não,147,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-09,WhatsApp,Pecuária,4 a 10,até 1 mi,Não,77,0,0,0,0,0,0,0,,Não contatado
-2026-07-09,WhatsApp,Hortifruti,11 a 50,5 a 20 mi,Sim,117,1,0,0,0,0,0,0,,Sem resposta
-2026-07-09,WhatsApp,Leite,4 a 10,até 1 mi,Não,352,1,0,0,0,0,0,0,,Sem resposta
-2026-07-09,WhatsApp,Leite,1 a 3,5 a 20 mi,Não,359,1,0,0,0,0,0,0,,Sem resposta
-2026-07-10,Site,Hortifruti,4 a 10,1 a 5 mi,Sim,313,1,0,0,0,0,0,0,,Sem resposta
-2026-07-10,Site,Leite,1 a 3,1 a 5 mi,Não,418,1,0,0,0,0,0,0,,Sem resposta
-2026-07-10,WhatsApp,Hortifruti,1 a 3,5 a 20 mi,Não,38,1,0,0,0,0,0,0,,Sem resposta
-2026-07-10,Site,Cana,1 a 3,1 a 5 mi,Não,302,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-10,WhatsApp,Café,1 a 3,1 a 5 mi,Não,170,1,0,0,0,0,0,0,,Sem resposta
-2026-07-10,WhatsApp,Café,4 a 10,1 a 5 mi,Sim,409,0,0,0,0,0,0,0,,Não contatado
-2026-07-10,Instagram,Cana,51+,1 a 5 mi,Sim,355,1,0,0,0,0,0,0,,Sem resposta
-2026-07-10,WhatsApp,Hortifruti,1 a 3,1 a 5 mi,Não,284,1,0,0,0,0,0,0,,Sem resposta
-2026-07-11,WhatsApp,Café,11 a 50,5 a 20 mi,Sim,323,1,1,1,1,1,0,0,B,Timing
-2026-07-11,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,167,0,0,0,0,0,0,0,,Não contatado
-2026-07-11,Site,Grãos,51+,20 mi+,Sim,213,1,1,1,0,0,0,0,,Sem interesse
-2026-07-12,Site,Grãos,51+,até 1 mi,Não,103,0,0,0,0,0,0,0,,Não contatado
-2026-07-13,Evento,Cana,4 a 10,1 a 5 mi,Sim,195,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,Site,Leite,4 a 10,1 a 5 mi,Sim,331,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,Site,Café,4 a 10,5 a 20 mi,Sim,342,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,Instagram,Cana,11 a 50,5 a 20 mi,Sim,152,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,WhatsApp,Cana,1 a 3,1 a 5 mi,Não,126,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,Evento,Leite,4 a 10,até 1 mi,Não,41,0,0,0,0,0,0,0,,Não contatado
-2026-07-13,Indicação,Hortifruti,4 a 10,5 a 20 mi,Sim,158,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,Site,Cana,4 a 10,até 1 mi,Não,93,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,Evento,Hortifruti,11 a 50,até 1 mi,Não,232,1,0,0,0,0,0,0,,Sem resposta
-2026-07-13,Indicação,Cana,4 a 10,1 a 5 mi,Sim,173,1,1,1,0,0,0,0,,Sem interesse
-2026-07-14,Site,Grãos,4 a 10,5 a 20 mi,Sim,223,1,0,0,0,0,0,0,,Sem resposta
-2026-07-14,WhatsApp,Grãos,4 a 10,até 1 mi,Não,312,1,0,0,0,0,0,0,,Sem resposta
-2026-07-14,Instagram,Cana,51+,1 a 5 mi,Sim,265,1,0,0,0,0,0,0,,Sem resposta
-2026-07-14,WhatsApp,Pecuária,11 a 50,até 1 mi,Não,154,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-14,Instagram,Leite,11 a 50,5 a 20 mi,Sim,409,1,1,1,0,0,0,0,,Sem agenda
-2026-07-14,Evento,Café,1 a 3,5 a 20 mi,Não,249,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-14,WhatsApp,Hortifruti,4 a 10,5 a 20 mi,Sim,416,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,Indicação,Grãos,4 a 10,1 a 5 mi,Sim,299,1,1,1,0,0,0,0,,Sem interesse
-2026-07-15,Site,Café,1 a 3,1 a 5 mi,Não,182,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,WhatsApp,Pecuária,51+,5 a 20 mi,Sim,213,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,Site,Pecuária,4 a 10,20 mi+,Sim,351,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,Indicação,Hortifruti,4 a 10,1 a 5 mi,Sim,20,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,Indicação,Cana,1 a 3,1 a 5 mi,Não,86,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,WhatsApp,Pecuária,1 a 3,1 a 5 mi,Não,395,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,Site,Café,11 a 50,5 a 20 mi,Sim,277,1,0,0,0,0,0,0,,Sem resposta
-2026-07-15,Site,Leite,4 a 10,até 1 mi,Não,183,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-15,Evento,Leite,4 a 10,5 a 20 mi,Sim,285,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,Site,Leite,11 a 50,1 a 5 mi,Sim,244,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,WhatsApp,Cana,4 a 10,5 a 20 mi,Sim,328,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,WhatsApp,Grãos,4 a 10,até 1 mi,Não,221,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,Site,Cana,11 a 50,5 a 20 mi,Sim,93,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,WhatsApp,Pecuária,51+,até 1 mi,Não,183,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,Instagram,Café,11 a 50,5 a 20 mi,Sim,301,1,1,1,1,1,0,0,A,Preço
-2026-07-16,Site,Hortifruti,51+,até 1 mi,Não,194,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,WhatsApp,Hortifruti,1 a 3,20 mi+,Não,76,1,0,0,0,0,0,0,,Sem resposta
-2026-07-16,WhatsApp,Hortifruti,1 a 3,20 mi+,Não,289,0,0,0,0,0,0,0,,Não contatado
-2026-07-16,Site,Leite,1 a 3,1 a 5 mi,Não,179,1,0,0,0,0,0,0,,Sem resposta
-2026-07-17,WhatsApp,Hortifruti,4 a 10,5 a 20 mi,Sim,229,1,0,0,0,0,0,0,,Sem resposta
-2026-07-17,WhatsApp,Cana,1 a 3,1 a 5 mi,Não,168,1,1,1,1,1,0,0,C,Preço
-2026-07-17,Site,Hortifruti,1 a 3,até 1 mi,Não,244,1,0,0,0,0,0,0,,Sem resposta
-2026-07-17,Site,Cana,1 a 3,5 a 20 mi,Não,118,0,0,0,0,0,0,0,,Não contatado
-2026-07-17,Evento,Leite,11 a 50,1 a 5 mi,Sim,176,1,0,0,0,0,0,0,,Sem resposta
-2026-07-17,Site,Hortifruti,11 a 50,até 1 mi,Não,68,1,0,0,0,0,0,0,,Sem resposta
-2026-07-17,WhatsApp,Hortifruti,4 a 10,1 a 5 mi,Sim,232,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-18,WhatsApp,Grãos,4 a 10,20 mi+,Sim,79,1,0,0,0,0,0,0,,Sem resposta
-2026-07-18,Indicação,Grãos,4 a 10,5 a 20 mi,Sim,204,1,0,0,0,0,0,0,,Sem resposta
-2026-07-19,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,83,1,1,1,1,1,0,0,B,Preço
-2026-07-20,WhatsApp,Café,1 a 3,1 a 5 mi,Não,426,1,0,0,0,0,0,0,,Sem resposta
-2026-07-20,Indicação,Leite,4 a 10,1 a 5 mi,Sim,368,1,0,0,0,0,0,0,,Sem resposta
-2026-07-20,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,321,1,0,0,0,0,0,0,,Sem resposta
-2026-07-20,Site,Grãos,51+,20 mi+,Sim,383,0,0,0,0,0,0,0,,Não contatado
-2026-07-20,Evento,Hortifruti,1 a 3,até 1 mi,Não,117,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-20,Instagram,Leite,4 a 10,1 a 5 mi,Sim,347,1,0,0,0,0,0,0,,Sem resposta
-2026-07-20,Site,Grãos,4 a 10,até 1 mi,Não,182,1,0,0,0,0,0,0,,Sem resposta
-2026-07-20,Site,Hortifruti,51+,1 a 5 mi,Sim,185,1,0,0,0,0,0,0,,Sem resposta
-2026-07-20,Site,Hortifruti,4 a 10,1 a 5 mi,Sim,203,1,0,0,0,0,0,0,,Sem resposta
-2026-07-20,Instagram,Hortifruti,51+,1 a 5 mi,Sim,358,1,0,0,0,0,0,0,,Sem resposta
-2026-07-21,Instagram,Café,4 a 10,1 a 5 mi,Sim,263,1,0,0,0,0,0,0,,Sem resposta
-2026-07-21,WhatsApp,Cana,51+,até 1 mi,Não,363,1,0,0,0,0,0,0,,Sem resposta
-2026-07-21,Instagram,Café,1 a 3,até 1 mi,Não,315,0,0,0,0,0,0,0,,Não contatado
-2026-07-21,Site,Cana,4 a 10,1 a 5 mi,Sim,388,1,1,1,1,1,0,0,C,Escolheu concorrente
-2026-07-21,Site,Leite,4 a 10,1 a 5 mi,Sim,492,1,0,0,0,0,0,0,,Sem resposta
-2026-07-21,WhatsApp,Grãos,11 a 50,5 a 20 mi,Sim,245,0,0,0,0,0,0,0,,Não contatado
-2026-07-21,WhatsApp,Grãos,4 a 10,1 a 5 mi,Sim,318,1,0,0,0,0,0,0,,Sem resposta
-2026-07-21,Instagram,Café,51+,1 a 5 mi,Sim,318,1,1,1,1,1,1,48000,A,
-2026-07-21,WhatsApp,Leite,1 a 3,até 1 mi,Não,311,1,0,0,0,0,0,0,,Sem resposta
-2026-07-22,Site,Grãos,51+,até 1 mi,Não,395,1,0,0,0,0,0,0,,Sem resposta
-2026-07-22,Site,Pecuária,11 a 50,5 a 20 mi,Sim,201,1,0,0,0,0,0,0,,Sem resposta
-2026-07-22,WhatsApp,Cana,4 a 10,1 a 5 mi,Sim,132,0,0,0,0,0,0,0,,Não contatado
-2026-07-22,Site,Pecuária,11 a 50,1 a 5 mi,Sim,292,1,1,1,1,1,0,0,B,Escolheu concorrente
-2026-07-22,WhatsApp,Leite,1 a 3,5 a 20 mi,Não,353,0,0,0,0,0,0,0,,Não contatado
-2026-07-22,Site,Leite,11 a 50,até 1 mi,Não,381,1,0,0,0,0,0,0,,Sem resposta
-2026-07-22,Indicação,Hortifruti,1 a 3,1 a 5 mi,Não,159,1,0,0,0,0,0,0,,Sem resposta
-2026-07-22,WhatsApp,Hortifruti,1 a 3,1 a 5 mi,Não,296,1,0,0,0,0,0,0,,Sem resposta
-2026-07-22,WhatsApp,Hortifruti,1 a 3,1 a 5 mi,Não,126,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-22,WhatsApp,Cana,4 a 10,1 a 5 mi,Sim,305,1,1,1,1,0,0,0,B,Não compareceu
-2026-07-23,Site,Grãos,1 a 3,até 1 mi,Não,164,1,0,0,0,0,0,0,,Sem resposta
-2026-07-23,Instagram,Hortifruti,4 a 10,1 a 5 mi,Sim,173,1,0,0,0,0,0,0,,Sem resposta
-2026-07-23,Site,Pecuária,4 a 10,até 1 mi,Não,107,0,0,0,0,0,0,0,,Não contatado
-2026-07-23,Evento,Grãos,1 a 3,1 a 5 mi,Não,228,1,0,0,0,0,0,0,,Sem resposta
-2026-07-23,Evento,Café,11 a 50,5 a 20 mi,Sim,121,0,0,0,0,0,0,0,,Não contatado
-2026-07-23,WhatsApp,Grãos,11 a 50,1 a 5 mi,Sim,352,1,0,0,0,0,0,0,,Sem resposta
-2026-07-23,WhatsApp,Pecuária,4 a 10,5 a 20 mi,Sim,187,1,0,0,0,0,0,0,,Sem resposta
-2026-07-23,Instagram,Pecuária,4 a 10,1 a 5 mi,Sim,261,1,0,0,0,0,0,0,,Sem resposta
-2026-07-23,Site,Grãos,11 a 50,1 a 5 mi,Sim,143,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-24,Site,Pecuária,1 a 3,1 a 5 mi,Não,345,0,0,0,0,0,0,0,,Não contatado
-2026-07-24,Site,Cana,4 a 10,até 1 mi,Não,295,1,0,0,0,0,0,0,,Sem resposta
-2026-07-24,Site,Café,4 a 10,até 1 mi,Não,63,1,0,0,0,0,0,0,,Sem resposta
-2026-07-24,Instagram,Leite,1 a 3,até 1 mi,Não,190,1,0,0,0,0,0,0,,Sem resposta
-2026-07-24,WhatsApp,Café,4 a 10,até 1 mi,Não,257,1,0,0,0,0,0,0,,Sem resposta
-2026-07-24,Site,Cana,51+,5 a 20 mi,Sim,20,1,0,0,0,0,0,0,,Sem resposta
-2026-07-24,Instagram,Leite,1 a 3,1 a 5 mi,Não,219,1,0,0,0,0,0,0,,Sem resposta
-2026-07-24,Instagram,Grãos,51+,5 a 20 mi,Sim,216,1,1,1,1,1,0,0,B,Escolheu concorrente
-2026-07-24,Instagram,Grãos,1 a 3,até 1 mi,Não,242,1,0,0,0,0,0,0,,Sem resposta
-2026-07-25,Site,Leite,4 a 10,até 1 mi,Não,187,1,0,0,0,0,0,0,,Sem resposta
-2026-07-26,Instagram,Hortifruti,11 a 50,1 a 5 mi,Sim,213,1,0,0,0,0,0,0,,Sem resposta
-2026-07-26,Evento,Hortifruti,11 a 50,até 1 mi,Não,216,1,0,0,0,0,0,0,,Sem resposta
-2026-07-26,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,171,1,0,0,0,0,0,0,,Sem resposta
-2026-07-27,WhatsApp,Cana,51+,até 1 mi,Não,340,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-27,WhatsApp,Pecuária,11 a 50,1 a 5 mi,Sim,202,1,1,1,0,0,0,0,,Sem agenda
-2026-07-27,Indicação,Cana,1 a 3,até 1 mi,Não,288,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-27,Indicação,Café,1 a 3,até 1 mi,Não,179,1,0,0,0,0,0,0,,Sem resposta
-2026-07-27,WhatsApp,Leite,1 a 3,1 a 5 mi,Não,194,0,0,0,0,0,0,0,,Não contatado
-2026-07-27,WhatsApp,Leite,11 a 50,1 a 5 mi,Sim,200,0,0,0,0,0,0,0,,Não contatado
-2026-07-27,Site,Leite,11 a 50,5 a 20 mi,Sim,106,1,0,0,0,0,0,0,,Sem resposta
-2026-07-28,Site,Cana,4 a 10,até 1 mi,Não,281,1,0,0,0,0,0,0,,Sem resposta
-2026-07-28,Site,Leite,4 a 10,20 mi+,Sim,20,1,0,0,0,0,0,0,,Sem resposta
-2026-07-28,Site,Café,11 a 50,1 a 5 mi,Sim,224,0,0,0,0,0,0,0,,Não contatado
-2026-07-28,WhatsApp,Pecuária,11 a 50,1 a 5 mi,Sim,197,1,0,0,0,0,0,0,,Sem resposta
-2026-07-28,Evento,Leite,4 a 10,até 1 mi,Não,447,0,0,0,0,0,0,0,,Não contatado
-2026-07-28,Site,Leite,11 a 50,até 1 mi,Não,170,0,0,0,0,0,0,0,,Não contatado
-2026-07-28,WhatsApp,Hortifruti,4 a 10,1 a 5 mi,Sim,99,0,0,0,0,0,0,0,,Não contatado
-2026-07-28,Site,Leite,4 a 10,1 a 5 mi,Sim,276,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-28,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,393,1,1,1,0,0,0,0,,Sem interesse
-2026-07-29,Site,Pecuária,1 a 3,até 1 mi,Não,247,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-29,WhatsApp,Grãos,4 a 10,20 mi+,Sim,367,1,0,0,0,0,0,0,,Sem resposta
-2026-07-29,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,271,0,0,0,0,0,0,0,,Não contatado
-2026-07-29,Indicação,Leite,4 a 10,até 1 mi,Não,335,1,1,1,1,1,1,24000,A,
-2026-07-29,Site,Grãos,1 a 3,até 1 mi,Não,314,1,0,0,0,0,0,0,,Sem resposta
-2026-07-29,Instagram,Grãos,4 a 10,1 a 5 mi,Sim,108,0,0,0,0,0,0,0,,Não contatado
-2026-07-29,Site,Pecuária,51+,1 a 5 mi,Sim,416,1,1,1,0,0,0,0,,Sem agenda
-2026-07-30,Site,Cana,4 a 10,1 a 5 mi,Sim,212,1,0,0,0,0,0,0,,Sem resposta
-2026-07-30,WhatsApp,Grãos,11 a 50,5 a 20 mi,Sim,83,1,0,0,0,0,0,0,,Sem resposta
-2026-07-30,Indicação,Pecuária,11 a 50,até 1 mi,Não,139,1,0,0,0,0,0,0,,Sem resposta
-2026-07-30,Instagram,Café,4 a 10,20 mi+,Sim,295,0,0,0,0,0,0,0,,Não contatado
-2026-07-30,Evento,Pecuária,4 a 10,1 a 5 mi,Sim,224,1,0,0,0,0,0,0,,Sem resposta
-2026-07-30,Site,Café,4 a 10,1 a 5 mi,Sim,499,1,0,0,0,0,0,0,,Sem resposta
-2026-07-30,Indicação,Pecuária,11 a 50,1 a 5 mi,Sim,290,1,1,0,0,0,0,0,,Fora do perfil
-2026-07-30,Instagram,Café,51+,5 a 20 mi,Sim,382,1,0,0,0,0,0,0,,Sem resposta
-2026-07-30,Evento,Pecuária,4 a 10,5 a 20 mi,Sim,167,0,0,0,0,0,0,0,,Não contatado
-2026-07-30,Instagram,Cana,11 a 50,até 1 mi,Não,232,1,0,0,0,0,0,0,,Sem resposta
-2026-07-31,Evento,Café,4 a 10,1 a 5 mi,Sim,338,1,1,1,0,0,0,0,,Sem agenda
-2026-07-31,Site,Pecuária,1 a 3,20 mi+,Não,256,1,0,0,0,0,0,0,,Sem resposta
-2026-07-31,Evento,Cana,4 a 10,1 a 5 mi,Sim,188,1,1,1,0,0,0,0,,Sem agenda
-2026-07-31,Instagram,Hortifruti,4 a 10,1 a 5 mi,Sim,363,1,0,0,0,0,0,0,,Sem resposta
-2026-07-31,Indicação,Café,4 a 10,20 mi+,Sim,328,1,0,0,0,0,0,0,,Sem resposta
-2026-07-31,Site,Hortifruti,11 a 50,1 a 5 mi,Sim,20,1,1,1,1,1,1,24000,A,
-2026-07-31,Site,Leite,4 a 10,5 a 20 mi,Sim,97,1,1,1,0,0,0,0,,Sem agenda
-2026-07-31,Instagram,Hortifruti,1 a 3,até 1 mi,Não,161,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-01,WhatsApp,Café,11 a 50,5 a 20 mi,Sim,7,1,0,0,0,0,0,0,,Sem resposta
-2026-08-02,Evento,Hortifruti,11 a 50,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-03,WhatsApp,Leite,4 a 10,1 a 5 mi,Sim,1,1,1,1,1,0,0,0,C,Não compareceu
-2026-08-03,Site,Leite,4 a 10,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-03,Site,Pecuária,4 a 10,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-03,Site,Grãos,4 a 10,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-03,WhatsApp,Pecuária,11 a 50,5 a 20 mi,Sim,3,1,1,1,1,0,0,0,C,Não compareceu
-2026-08-03,Evento,Cana,1 a 3,5 a 20 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-03,Site,Leite,4 a 10,até 1 mi,Não,5,1,1,1,1,0,0,0,B,Não compareceu
-2026-08-04,WhatsApp,Hortifruti,1 a 3,5 a 20 mi,Não,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-04,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,7,1,1,1,0,0,0,0,,Sem agenda
-2026-08-04,Site,Café,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,1,0,0,A,Escolheu concorrente
-2026-08-04,WhatsApp,Cana,4 a 10,5 a 20 mi,Sim,3,1,1,1,1,0,0,0,A,Não compareceu
-2026-08-04,WhatsApp,Grãos,1 a 3,1 a 5 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-04,Instagram,Cana,4 a 10,1 a 5 mi,Sim,5,1,1,1,0,0,0,0,,Sem interesse
-2026-08-04,WhatsApp,Grãos,4 a 10,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-05,WhatsApp,Hortifruti,11 a 50,1 a 5 mi,Sim,2,1,1,1,0,0,0,0,,Sem agenda
-2026-08-05,WhatsApp,Cana,1 a 3,até 1 mi,Não,6,1,1,1,1,1,0,0,A,Escolheu concorrente
-2026-08-05,Site,Grãos,4 a 10,1 a 5 mi,Sim,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-05,Site,Café,11 a 50,até 1 mi,Não,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-05,WhatsApp,Café,1 a 3,1 a 5 mi,Não,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-05,Evento,Leite,11 a 50,até 1 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-08-05,WhatsApp,Pecuária,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-05,Site,Grãos,1 a 3,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-05,WhatsApp,Pecuária,51+,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-05,Site,Café,4 a 10,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-05,Instagram,Cana,11 a 50,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-06,Site,Cana,51+,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,B,Preço
-2026-08-06,Evento,Pecuária,11 a 50,1 a 5 mi,Sim,7,1,0,0,0,0,0,0,,Sem resposta
-2026-08-06,Evento,Cana,4 a 10,5 a 20 mi,Sim,4,1,1,1,1,1,1,48000,C,
-2026-08-06,WhatsApp,Pecuária,11 a 50,1 a 5 mi,Sim,6,1,0,0,0,0,0,0,,Sem resposta
-2026-08-06,Site,Leite,11 a 50,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,B,Escolheu concorrente
-2026-08-06,Site,Pecuária,11 a 50,5 a 20 mi,Sim,3,1,1,1,0,0,0,0,,Sem agenda
-2026-08-06,Evento,Leite,51+,20 mi+,Sim,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-06,Indicação,Pecuária,4 a 10,1 a 5 mi,Sim,1,1,1,1,0,0,0,0,,Sem interesse
-2026-08-07,Instagram,Pecuária,1 a 3,1 a 5 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-07,Instagram,Pecuária,11 a 50,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,C,Timing
-2026-08-07,WhatsApp,Cana,11 a 50,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-07,Site,Cana,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-07,Site,Leite,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-07,Evento,Café,11 a 50,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-07,Indicação,Hortifruti,11 a 50,1 a 5 mi,Sim,9,1,1,1,0,0,0,0,,Sem interesse
-2026-08-07,WhatsApp,Cana,11 a 50,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-07,Evento,Pecuária,4 a 10,1 a 5 mi,Sim,1,1,1,1,1,1,1,48000,B,
-2026-08-07,Evento,Leite,1 a 3,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-07,Site,Hortifruti,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-08,WhatsApp,Cana,4 a 10,20 mi+,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-08,Indicação,Pecuária,11 a 50,20 mi+,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-09,WhatsApp,Hortifruti,4 a 10,20 mi+,Sim,5,1,1,1,1,1,0,0,A,Escolheu concorrente
-2026-08-09,Site,Cana,11 a 50,1 a 5 mi,Sim,6,1,1,1,0,0,0,0,,Sem agenda
-2026-08-10,Site,Cana,4 a 10,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,B,Timing
-2026-08-10,Site,Hortifruti,4 a 10,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-10,Site,Hortifruti,4 a 10,20 mi+,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-10,WhatsApp,Hortifruti,4 a 10,1 a 5 mi,Sim,1,1,1,1,0,0,0,0,,Sem agenda
-2026-08-10,Evento,Grãos,11 a 50,1 a 5 mi,Sim,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-10,Site,Grãos,1 a 3,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-10,Site,Café,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-10,Evento,Cana,11 a 50,1 a 5 mi,Sim,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-10,WhatsApp,Cana,11 a 50,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-10,Indicação,Pecuária,11 a 50,1 a 5 mi,Sim,1,0,0,0,0,0,0,0,,Não contatado
-2026-08-10,Site,Hortifruti,4 a 10,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-11,WhatsApp,Grãos,4 a 10,1 a 5 mi,Sim,5,1,1,1,1,0,0,0,C,Não compareceu
-2026-08-11,WhatsApp,Pecuária,1 a 3,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-11,WhatsApp,Grãos,4 a 10,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-11,Instagram,Cana,11 a 50,20 mi+,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-11,Instagram,Hortifruti,1 a 3,1 a 5 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-11,Site,Leite,4 a 10,5 a 20 mi,Sim,4,1,1,1,0,0,0,0,,Sem interesse
-2026-08-11,Indicação,Pecuária,4 a 10,20 mi+,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-11,WhatsApp,Hortifruti,4 a 10,5 a 20 mi,Sim,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-11,Indicação,Hortifruti,4 a 10,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-12,Site,Hortifruti,11 a 50,até 1 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-12,Site,Cana,1 a 3,5 a 20 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-12,Site,Leite,1 a 3,5 a 20 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-12,Instagram,Grãos,4 a 10,1 a 5 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-12,Site,Cana,11 a 50,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-12,Site,Cana,11 a 50,1 a 5 mi,Sim,1,1,1,1,0,0,0,0,,Sem interesse
-2026-08-12,Site,Grãos,4 a 10,1 a 5 mi,Sim,5,1,1,1,0,0,0,0,,Sem interesse
-2026-08-13,Indicação,Hortifruti,4 a 10,20 mi+,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-13,Site,Pecuária,4 a 10,até 1 mi,Não,7,1,0,0,0,0,0,0,,Sem resposta
-2026-08-13,Site,Hortifruti,4 a 10,1 a 5 mi,Sim,1,1,1,1,1,0,0,0,A,Não compareceu
-2026-08-13,WhatsApp,Hortifruti,1 a 3,1 a 5 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-13,Instagram,Hortifruti,4 a 10,5 a 20 mi,Sim,3,1,1,1,1,0,0,0,C,Não compareceu
-2026-08-13,Evento,Hortifruti,11 a 50,1 a 5 mi,Sim,3,1,1,1,1,1,1,48000,C,
-2026-08-13,Site,Leite,4 a 10,5 a 20 mi,Sim,1,1,1,1,0,0,0,0,,Sem interesse
-2026-08-13,Site,Café,1 a 3,1 a 5 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-13,Site,Leite,4 a 10,20 mi+,Sim,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-13,Site,Grãos,4 a 10,5 a 20 mi,Sim,1,1,1,1,0,0,0,0,,Sem interesse
-2026-08-13,WhatsApp,Cana,4 a 10,1 a 5 mi,Sim,8,1,0,0,0,0,0,0,,Sem resposta
-2026-08-14,WhatsApp,Pecuária,11 a 50,20 mi+,Sim,3,1,1,1,1,1,0,0,B,Timing
-2026-08-14,Instagram,Leite,51+,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-14,Indicação,Pecuária,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-14,WhatsApp,Grãos,1 a 3,20 mi+,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-14,WhatsApp,Café,11 a 50,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-14,Site,Café,4 a 10,1 a 5 mi,Sim,4,1,1,1,1,1,0,0,C,Escolheu concorrente
-2026-08-14,WhatsApp,Café,11 a 50,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-14,Site,Grãos,4 a 10,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-15,Site,Leite,1 a 3,5 a 20 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-16,Site,Leite,4 a 10,5 a 20 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-16,Indicação,Leite,11 a 50,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-17,Evento,Hortifruti,4 a 10,1 a 5 mi,Sim,7,0,0,0,0,0,0,0,,Não contatado
-2026-08-17,WhatsApp,Pecuária,1 a 3,1 a 5 mi,Não,1,1,1,1,0,0,0,0,,Sem agenda
-2026-08-17,WhatsApp,Grãos,1 a 3,1 a 5 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-17,WhatsApp,Café,4 a 10,1 a 5 mi,Sim,6,1,1,1,1,1,0,0,A,Preço
-2026-08-17,WhatsApp,Café,4 a 10,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-17,Instagram,Hortifruti,4 a 10,1 a 5 mi,Sim,4,1,1,1,1,1,0,0,C,Escolheu concorrente
-2026-08-17,Site,Cana,11 a 50,até 1 mi,Não,5,1,1,1,1,0,0,0,B,Não compareceu
-2026-08-17,Instagram,Café,4 a 10,20 mi+,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-17,Site,Leite,51+,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-17,Site,Pecuária,4 a 10,1 a 5 mi,Sim,8,1,0,0,0,0,0,0,,Sem resposta
-2026-08-18,Site,Café,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-18,WhatsApp,Cana,51+,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-18,Evento,Cana,1 a 3,1 a 5 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-18,WhatsApp,Leite,11 a 50,1 a 5 mi,Sim,3,1,1,1,0,0,0,0,,Sem interesse
-2026-08-18,WhatsApp,Pecuária,51+,5 a 20 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-18,WhatsApp,Café,1 a 3,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-18,Site,Cana,4 a 10,1 a 5 mi,Sim,4,1,1,1,1,1,1,18000,A,
-2026-08-19,Site,Grãos,4 a 10,até 1 mi,Não,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-19,Evento,Hortifruti,4 a 10,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-19,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-19,Site,Pecuária,4 a 10,5 a 20 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-19,Indicação,Café,4 a 10,20 mi+,Sim,7,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-19,WhatsApp,Grãos,4 a 10,1 a 5 mi,Sim,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-19,Site,Leite,51+,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-20,WhatsApp,Pecuária,11 a 50,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-20,Site,Hortifruti,4 a 10,5 a 20 mi,Sim,6,1,1,1,0,0,0,0,,Sem interesse
-2026-08-20,Evento,Pecuária,4 a 10,1 a 5 mi,Sim,6,1,0,0,0,0,0,0,,Sem resposta
-2026-08-20,Site,Café,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,1,1,48000,C,
-2026-08-20,Evento,Grãos,11 a 50,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-20,Evento,Pecuária,51+,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-20,Instagram,Cana,1 a 3,1 a 5 mi,Não,5,1,1,1,1,1,0,0,C,Timing
-2026-08-20,Site,Café,1 a 3,1 a 5 mi,Não,5,1,1,1,0,0,0,0,,Sem interesse
-2026-08-20,Instagram,Cana,11 a 50,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-20,Instagram,Cana,1 a 3,1 a 5 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-21,Evento,Café,11 a 50,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-21,Site,Pecuária,1 a 3,5 a 20 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-21,Site,Hortifruti,11 a 50,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-21,WhatsApp,Leite,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-21,WhatsApp,Pecuária,4 a 10,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-21,Instagram,Cana,51+,até 1 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-21,Site,Leite,1 a 3,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-22,Site,Hortifruti,51+,1 a 5 mi,Sim,8,1,1,1,1,1,0,0,A,Preço
-2026-08-22,WhatsApp,Leite,11 a 50,5 a 20 mi,Sim,4,1,1,1,1,1,0,0,B,Timing
-2026-08-22,Site,Café,4 a 10,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,B,Escolheu concorrente
-2026-08-23,Site,Café,51+,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-24,Evento,Grãos,11 a 50,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-24,Instagram,Café,1 a 3,1 a 5 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-24,Site,Pecuária,11 a 50,5 a 20 mi,Sim,4,1,1,1,0,0,0,0,,Sem interesse
-2026-08-24,Site,Hortifruti,4 a 10,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-24,Site,Grãos,4 a 10,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-24,Instagram,Grãos,11 a 50,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-24,Indicação,Hortifruti,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-25,WhatsApp,Leite,4 a 10,1 a 5 mi,Sim,2,1,1,1,1,0,0,0,B,Não compareceu
-2026-08-25,Site,Hortifruti,11 a 50,5 a 20 mi,Sim,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-25,WhatsApp,Leite,1 a 3,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-25,Instagram,Cana,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-25,WhatsApp,Pecuária,4 a 10,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-25,Evento,Leite,1 a 3,5 a 20 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-25,WhatsApp,Café,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-25,Site,Café,11 a 50,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-25,WhatsApp,Hortifruti,51+,5 a 20 mi,Sim,5,1,1,1,1,1,0,0,B,Preço
-2026-08-26,WhatsApp,Pecuária,11 a 50,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-26,WhatsApp,Café,4 a 10,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-26,Site,Cana,1 a 3,1 a 5 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-26,Instagram,Café,4 a 10,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-26,Evento,Grãos,4 a 10,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-26,Evento,Hortifruti,11 a 50,1 a 5 mi,Sim,3,1,1,1,0,0,0,0,,Sem interesse
-2026-08-26,Instagram,Leite,11 a 50,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-26,Instagram,Hortifruti,51+,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-26,Indicação,Hortifruti,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-26,WhatsApp,Leite,1 a 3,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-27,Evento,Café,4 a 10,5 a 20 mi,Sim,4,0,0,0,0,0,0,0,,Não contatado
-2026-08-27,Site,Pecuária,11 a 50,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-08-27,Site,Cana,11 a 50,5 a 20 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-27,Site,Leite,4 a 10,1 a 5 mi,Sim,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-27,Site,Cana,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-27,Site,Pecuária,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-27,Site,Hortifruti,4 a 10,5 a 20 mi,Sim,6,1,1,1,0,0,0,0,,Sem interesse
-2026-08-28,WhatsApp,Grãos,11 a 50,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-28,Site,Pecuária,11 a 50,1 a 5 mi,Sim,7,1,1,1,0,0,0,0,,Sem agenda
-2026-08-28,Site,Hortifruti,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-28,WhatsApp,Cana,1 a 3,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-28,Site,Leite,1 a 3,5 a 20 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-28,Site,Grãos,11 a 50,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-28,Site,Leite,4 a 10,5 a 20 mi,Sim,6,1,0,0,0,0,0,0,,Sem resposta
-2026-08-28,WhatsApp,Leite,1 a 3,20 mi+,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-08-29,Evento,Leite,1 a 3,5 a 20 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-08-29,Evento,Leite,4 a 10,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-08-29,WhatsApp,Leite,11 a 50,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-30,Instagram,Cana,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,0,0,0,C,Não compareceu
-2026-08-31,Indicação,Hortifruti,4 a 10,1 a 5 mi,Sim,6,1,0,0,0,0,0,0,,Sem resposta
-2026-08-31,WhatsApp,Cana,11 a 50,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-31,Indicação,Café,4 a 10,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-08-31,WhatsApp,Café,4 a 10,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-08-31,Site,Pecuária,4 a 10,1 a 5 mi,Sim,4,1,1,1,1,0,0,0,C,Não compareceu
-2026-08-31,Indicação,Cana,51+,1 a 5 mi,Sim,3,1,1,1,1,1,0,0,A,Preço
-2026-08-31,WhatsApp,Grãos,11 a 50,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,B,Preço
-2026-08-31,Instagram,Pecuária,11 a 50,20 mi+,Sim,5,0,0,0,0,0,0,0,,Não contatado
-2026-08-31,Site,Leite,11 a 50,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-08-31,Site,Grãos,4 a 10,20 mi+,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-01,WhatsApp,Cana,1 a 3,5 a 20 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-01,Instagram,Leite,4 a 10,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-01,Site,Cana,51+,1 a 5 mi,Sim,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-01,WhatsApp,Grãos,4 a 10,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-01,Site,Cana,4 a 10,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,A,Preço
-2026-09-01,WhatsApp,Cana,1 a 3,20 mi+,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-01,WhatsApp,Café,51+,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-01,Evento,Leite,4 a 10,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-01,Site,Pecuária,11 a 50,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-01,Site,Cana,4 a 10,1 a 5 mi,Sim,4,1,1,1,1,1,0,0,A,Escolheu concorrente
-2026-09-02,WhatsApp,Café,4 a 10,até 1 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-02,Indicação,Grãos,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,1,0,0,A,Preço
-2026-09-02,Site,Leite,4 a 10,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-02,Evento,Hortifruti,1 a 3,1 a 5 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-02,Evento,Grãos,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-02,Site,Leite,4 a 10,20 mi+,Sim,3,1,1,1,0,0,0,0,,Sem interesse
-2026-09-02,Site,Pecuária,51+,1 a 5 mi,Sim,5,1,1,1,1,1,0,0,B,Timing
-2026-09-02,Site,Hortifruti,11 a 50,20 mi+,Sim,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-03,WhatsApp,Leite,4 a 10,20 mi+,Sim,3,1,1,1,1,0,0,0,A,Não compareceu
-2026-09-03,Site,Café,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,1,1,36000,A,
-2026-09-03,Site,Cana,4 a 10,1 a 5 mi,Sim,3,1,1,1,0,0,0,0,,Sem interesse
-2026-09-03,WhatsApp,Leite,4 a 10,20 mi+,Sim,2,1,1,1,1,1,0,0,B,Timing
-2026-09-03,Site,Café,4 a 10,1 a 5 mi,Sim,7,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-03,Site,Café,11 a 50,1 a 5 mi,Sim,9,1,1,1,1,1,1,24000,A,
-2026-09-03,Site,Café,4 a 10,até 1 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-03,Site,Grãos,11 a 50,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,B,Timing
-2026-09-04,Evento,Pecuária,11 a 50,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-04,WhatsApp,Leite,1 a 3,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-04,WhatsApp,Hortifruti,4 a 10,1 a 5 mi,Sim,3,0,0,0,0,0,0,0,,Não contatado
-2026-09-04,WhatsApp,Pecuária,4 a 10,até 1 mi,Não,4,0,0,0,0,0,0,0,,Não contatado
-2026-09-04,Site,Pecuária,11 a 50,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-04,Instagram,Grãos,1 a 3,20 mi+,Não,9,1,0,0,0,0,0,0,,Sem resposta
-2026-09-04,WhatsApp,Hortifruti,11 a 50,20 mi+,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-04,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-04,Site,Café,11 a 50,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-05,Site,Leite,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-05,WhatsApp,Grãos,4 a 10,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-05,WhatsApp,Leite,1 a 3,até 1 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-06,WhatsApp,Leite,51+,até 1 mi,Não,7,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-06,Instagram,Hortifruti,1 a 3,20 mi+,Não,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-06,Instagram,Café,11 a 50,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,Instagram,Hortifruti,11 a 50,até 1 mi,Não,3,0,0,0,0,0,0,0,,Não contatado
-2026-09-07,WhatsApp,Grãos,51+,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,Site,Cana,11 a 50,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,Site,Grãos,4 a 10,5 a 20 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,Evento,Leite,11 a 50,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,WhatsApp,Leite,11 a 50,1 a 5 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,WhatsApp,Leite,1 a 3,5 a 20 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,Site,Grãos,1 a 3,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,Instagram,Leite,51+,5 a 20 mi,Sim,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-07,Site,Cana,4 a 10,20 mi+,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,WhatsApp,Pecuária,11 a 50,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Site,Leite,51+,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Site,Café,4 a 10,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Site,Cana,4 a 10,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Site,Café,4 a 10,20 mi+,Sim,9,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Evento,Cana,1 a 3,1 a 5 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Site,Leite,4 a 10,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,WhatsApp,Café,1 a 3,5 a 20 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Indicação,Pecuária,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-08,Instagram,Cana,51+,1 a 5 mi,Sim,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-08,Site,Café,11 a 50,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-09,WhatsApp,Cana,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-09,WhatsApp,Hortifruti,11 a 50,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,C,Escolheu concorrente
-2026-09-09,WhatsApp,Leite,4 a 10,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-09,Site,Leite,11 a 50,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-09,WhatsApp,Pecuária,1 a 3,5 a 20 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-09,Indicação,Cana,1 a 3,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-09,Instagram,Leite,4 a 10,até 1 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-09,Site,Grãos,11 a 50,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-09,Site,Hortifruti,1 a 3,1 a 5 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-09,Site,Pecuária,4 a 10,5 a 20 mi,Sim,4,1,1,1,0,0,0,0,,Sem agenda
-2026-09-09,WhatsApp,Cana,51+,até 1 mi,Não,4,1,1,1,0,0,0,0,,Sem agenda
-2026-09-10,WhatsApp,Leite,11 a 50,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-10,WhatsApp,Hortifruti,1 a 3,1 a 5 mi,Não,6,1,1,1,1,1,0,0,B,Timing
-2026-09-10,Indicação,Grãos,11 a 50,1 a 5 mi,Sim,5,1,1,1,1,1,0,0,A,Timing
-2026-09-10,WhatsApp,Grãos,1 a 3,até 1 mi,Não,8,1,0,0,0,0,0,0,,Sem resposta
-2026-09-10,Evento,Leite,1 a 3,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-10,Evento,Pecuária,11 a 50,1 a 5 mi,Sim,7,1,0,0,0,0,0,0,,Sem resposta
-2026-09-10,Site,Pecuária,4 a 10,até 1 mi,Não,1,1,1,1,1,0,0,0,B,Não compareceu
-2026-09-10,Evento,Pecuária,11 a 50,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-10,Site,Leite,4 a 10,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-10,Site,Cana,4 a 10,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-11,Site,Cana,4 a 10,5 a 20 mi,Sim,7,1,0,0,0,0,0,0,,Sem resposta
-2026-09-11,WhatsApp,Cana,4 a 10,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-11,Site,Café,51+,1 a 5 mi,Sim,5,1,1,1,1,1,0,0,A,Timing
-2026-09-11,Site,Leite,51+,1 a 5 mi,Sim,4,1,1,1,1,0,0,0,B,Não compareceu
-2026-09-11,Evento,Leite,1 a 3,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-11,Site,Grãos,11 a 50,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-11,WhatsApp,Leite,11 a 50,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-11,Site,Hortifruti,1 a 3,1 a 5 mi,Não,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-11,WhatsApp,Leite,11 a 50,1 a 5 mi,Sim,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-11,Instagram,Cana,1 a 3,até 1 mi,Não,6,0,0,0,0,0,0,0,,Não contatado
-2026-09-12,Evento,Leite,4 a 10,1 a 5 mi,Sim,1,1,1,1,1,1,0,0,B,Preço
-2026-09-12,WhatsApp,Pecuária,4 a 10,5 a 20 mi,Sim,7,1,1,1,1,0,0,0,A,Não compareceu
-2026-09-13,Site,Café,11 a 50,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-13,WhatsApp,Hortifruti,11 a 50,1 a 5 mi,Sim,3,1,1,1,1,1,0,0,B,Escolheu concorrente
-2026-09-13,Site,Grãos,11 a 50,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-14,WhatsApp,Grãos,4 a 10,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-14,Site,Pecuária,4 a 10,1 a 5 mi,Sim,3,1,1,1,0,0,0,0,,Sem interesse
-2026-09-14,Instagram,Grãos,4 a 10,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-14,Site,Pecuária,1 a 3,até 1 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-14,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-14,WhatsApp,Grãos,4 a 10,5 a 20 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-14,Site,Pecuária,1 a 3,1 a 5 mi,Não,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-15,WhatsApp,Café,4 a 10,1 a 5 mi,Sim,5,1,1,1,1,1,0,0,B,Preço
-2026-09-15,WhatsApp,Cana,51+,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-15,WhatsApp,Pecuária,11 a 50,5 a 20 mi,Sim,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-15,Site,Grãos,4 a 10,1 a 5 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-15,Instagram,Leite,1 a 3,1 a 5 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-15,WhatsApp,Café,4 a 10,até 1 mi,Não,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-15,Evento,Grãos,1 a 3,5 a 20 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-15,Site,Grãos,11 a 50,20 mi+,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-15,WhatsApp,Café,11 a 50,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-16,Site,Pecuária,4 a 10,1 a 5 mi,Sim,5,1,1,1,1,1,0,0,A,Preço
-2026-09-16,WhatsApp,Pecuária,51+,até 1 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-16,WhatsApp,Café,11 a 50,5 a 20 mi,Sim,4,1,1,1,1,1,0,0,C,Timing
-2026-09-16,Site,Hortifruti,1 a 3,1 a 5 mi,Não,8,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-16,Instagram,Café,1 a 3,1 a 5 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-16,Indicação,Café,4 a 10,1 a 5 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-16,WhatsApp,Cana,11 a 50,5 a 20 mi,Sim,5,1,1,1,1,1,0,0,A,Timing
-2026-09-16,Instagram,Leite,11 a 50,5 a 20 mi,Sim,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-17,Site,Leite,11 a 50,1 a 5 mi,Sim,4,1,1,1,0,0,0,0,,Sem agenda
-2026-09-17,Site,Hortifruti,4 a 10,até 1 mi,Não,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-17,Site,Grãos,4 a 10,até 1 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-17,WhatsApp,Café,11 a 50,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-17,Site,Grãos,11 a 50,20 mi+,Sim,4,1,1,1,0,0,0,0,,Sem interesse
-2026-09-17,Site,Café,4 a 10,até 1 mi,Não,7,1,0,0,0,0,0,0,,Sem resposta
-2026-09-17,Indicação,Pecuária,4 a 10,até 1 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-17,Site,Leite,4 a 10,5 a 20 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-17,Site,Hortifruti,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-17,Evento,Café,4 a 10,1 a 5 mi,Sim,1,1,1,1,0,0,0,0,,Sem interesse
-2026-09-18,Site,Hortifruti,51+,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,WhatsApp,Café,1 a 3,1 a 5 mi,Não,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-18,Instagram,Hortifruti,4 a 10,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,Site,Grãos,11 a 50,1 a 5 mi,Sim,7,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,Indicação,Grãos,1 a 3,5 a 20 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,Site,Café,1 a 3,20 mi+,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,Indicação,Café,4 a 10,5 a 20 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,Site,Leite,11 a 50,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,WhatsApp,Leite,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-18,Site,Hortifruti,51+,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-19,WhatsApp,Hortifruti,4 a 10,5 a 20 mi,Sim,7,1,1,1,1,0,0,0,A,Não compareceu
-2026-09-19,Evento,Hortifruti,11 a 50,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-20,Site,Pecuária,4 a 10,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-20,Evento,Hortifruti,1 a 3,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-20,Indicação,Hortifruti,1 a 3,1 a 5 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-21,WhatsApp,Leite,4 a 10,5 a 20 mi,Sim,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-21,Indicação,Hortifruti,1 a 3,até 1 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-21,Indicação,Café,51+,20 mi+,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-21,WhatsApp,Café,4 a 10,1 a 5 mi,Sim,6,1,1,1,0,0,0,0,,Sem interesse
-2026-09-21,Site,Café,1 a 3,5 a 20 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-21,WhatsApp,Café,51+,1 a 5 mi,Sim,2,1,1,1,0,0,0,0,,Sem agenda
-2026-09-21,Instagram,Leite,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,1,1,24000,A,
-2026-09-21,Instagram,Pecuária,1 a 3,1 a 5 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-21,Site,Hortifruti,11 a 50,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-22,Evento,Grãos,1 a 3,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-22,Site,Pecuária,4 a 10,1 a 5 mi,Sim,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-22,Site,Cana,11 a 50,até 1 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-22,Instagram,Pecuária,51+,até 1 mi,Não,6,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-22,WhatsApp,Café,11 a 50,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-22,Site,Pecuária,11 a 50,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-22,WhatsApp,Pecuária,51+,5 a 20 mi,Sim,5,0,0,0,0,0,0,0,,Não contatado
-2026-09-22,Site,Hortifruti,11 a 50,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-22,Site,Leite,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-22,Evento,Grãos,11 a 50,5 a 20 mi,Sim,3,1,1,1,0,0,0,0,,Sem agenda
-2026-09-23,Evento,Hortifruti,11 a 50,1 a 5 mi,Sim,1,1,1,1,1,1,1,24000,B,
-2026-09-23,Instagram,Grãos,4 a 10,1 a 5 mi,Sim,5,1,1,1,1,1,0,0,A,Timing
-2026-09-23,Evento,Pecuária,4 a 10,até 1 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-23,Evento,Grãos,4 a 10,1 a 5 mi,Sim,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-23,Site,Cana,4 a 10,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-23,Evento,Leite,11 a 50,até 1 mi,Não,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-23,Evento,Pecuária,4 a 10,20 mi+,Sim,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-23,WhatsApp,Cana,4 a 10,5 a 20 mi,Sim,4,1,1,1,0,0,0,0,,Sem agenda
-2026-09-23,WhatsApp,Leite,11 a 50,20 mi+,Sim,5,0,0,0,0,0,0,0,,Não contatado
-2026-09-23,Evento,Grãos,4 a 10,1 a 5 mi,Sim,1,1,1,1,0,0,0,0,,Sem interesse
-2026-09-23,Site,Leite,1 a 3,5 a 20 mi,Não,5,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-24,Evento,Hortifruti,1 a 3,1 a 5 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-24,WhatsApp,Hortifruti,1 a 3,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-24,WhatsApp,Café,4 a 10,até 1 mi,Não,4,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-24,WhatsApp,Pecuária,1 a 3,5 a 20 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-24,Site,Cana,4 a 10,1 a 5 mi,Sim,2,1,1,1,1,0,0,0,B,Não compareceu
-2026-09-24,Site,Leite,11 a 50,1 a 5 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-24,Evento,Cana,1 a 3,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-24,Evento,Leite,4 a 10,1 a 5 mi,Sim,2,1,1,1,1,1,0,0,A,Escolheu concorrente
-2026-09-25,Indicação,Pecuária,4 a 10,5 a 20 mi,Sim,1,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-25,WhatsApp,Leite,1 a 3,até 1 mi,Não,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,Indicação,Pecuária,1 a 3,1 a 5 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,Evento,Hortifruti,11 a 50,1 a 5 mi,Sim,4,1,1,1,1,1,1,24000,A,
-2026-09-25,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,WhatsApp,Café,1 a 3,5 a 20 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,Site,Leite,4 a 10,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,Site,Pecuária,1 a 3,5 a 20 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,Evento,Pecuária,1 a 3,1 a 5 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,WhatsApp,Leite,1 a 3,1 a 5 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-25,Instagram,Grãos,4 a 10,1 a 5 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-26,Site,Café,1 a 3,20 mi+,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-26,Indicação,Café,1 a 3,5 a 20 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-26,WhatsApp,Hortifruti,4 a 10,20 mi+,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-27,Indicação,Hortifruti,1 a 3,1 a 5 mi,Não,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-27,WhatsApp,Leite,1 a 3,1 a 5 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-27,WhatsApp,Café,11 a 50,20 mi+,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-28,Site,Cana,11 a 50,até 1 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-28,WhatsApp,Grãos,4 a 10,até 1 mi,Não,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-28,Instagram,Leite,1 a 3,20 mi+,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-28,Indicação,Café,11 a 50,5 a 20 mi,Sim,3,1,0,0,0,0,0,0,,Sem resposta
-2026-09-28,Site,Grãos,4 a 10,5 a 20 mi,Sim,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-28,Instagram,Leite,51+,1 a 5 mi,Sim,1,1,0,0,0,0,0,0,,Sem resposta
-2026-09-28,Evento,Cana,4 a 10,até 1 mi,Não,6,1,0,0,0,0,0,0,,Sem resposta
-2026-09-29,Instagram,Cana,11 a 50,5 a 20 mi,Sim,4,1,1,1,1,0,0,0,A,Não compareceu
-2026-09-29,WhatsApp,Hortifruti,11 a 50,5 a 20 mi,Sim,4,1,1,1,0,0,0,0,,Sem interesse
-2026-09-29,Site,Pecuária,1 a 3,1 a 5 mi,Não,3,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-29,Indicação,Leite,11 a 50,5 a 20 mi,Sim,1,1,1,1,0,0,0,0,,Sem interesse
-2026-09-29,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,0,0,0,A,Não compareceu
-2026-09-29,Site,Grãos,51+,até 1 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-29,Instagram,Café,1 a 3,1 a 5 mi,Não,8,1,0,0,0,0,0,0,,Sem resposta
-2026-09-29,Evento,Hortifruti,11 a 50,1 a 5 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-29,WhatsApp,Pecuária,51+,até 1 mi,Não,8,1,0,0,0,0,0,0,,Sem resposta
-2026-09-29,Site,Grãos,4 a 10,1 a 5 mi,Sim,3,1,1,1,1,1,0,0,A,Preço
-2026-09-30,WhatsApp,Cana,11 a 50,5 a 20 mi,Sim,4,1,0,0,0,0,0,0,,Sem resposta
-2026-09-30,Instagram,Cana,1 a 3,1 a 5 mi,Não,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-30,Instagram,Pecuária,4 a 10,até 1 mi,Não,5,1,0,0,0,0,0,0,,Sem resposta
-2026-09-30,WhatsApp,Hortifruti,11 a 50,5 a 20 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
-2026-09-30,Site,Hortifruti,1 a 3,5 a 20 mi,Não,2,1,1,0,0,0,0,0,,Fora do perfil
-2026-09-30,Instagram,Leite,4 a 10,até 1 mi,Não,7,1,0,0,0,0,0,0,,Sem resposta
-2026-09-30,Instagram,Grãos,4 a 10,5 a 20 mi,Sim,4,1,1,1,0,0,0,0,,Sem interesse
-2026-09-30,WhatsApp,Pecuária,4 a 10,1 a 5 mi,Sim,2,1,0,0,0,0,0,0,,Sem resposta
+id_lead,data_entrada,mes,fase_processo,origem,segmento,funcionarios,faturamento,icp,tempo_1o_contato_min,lead,contatado,respondeu,qualificado,agendou,compareceu,venda,valor_venda,closer,etapa_final,motivo_perda
+L0001,2026-07-01,2026-07,Manual,Formulário do site,Cana-de-açúcar,51+,R$ 1 a 5 mi,Sim,478,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0002,2026-07-01,2026-07,Manual,Disparo WhatsApp,Café,11 a 50,R$ 5 a 20 mi,Sim,167,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0003,2026-07-01,2026-07,Manual,Formulário do site,Hortifruti,4 a 10,até R$ 1 mi,Não,293,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0004,2026-07-01,2026-07,Manual,Disparo WhatsApp,Leite,4 a 10,acima de R$ 20 mi,Sim,120,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0005,2026-07-01,2026-07,Manual,Disparo WhatsApp,Café,1 a 3,R$ 1 a 5 mi,Não,146,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0006,2026-07-01,2026-07,Manual,Evento,Leite,4 a 10,R$ 5 a 20 mi,Sim,204,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0007,2026-07-01,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,346,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0008,2026-07-02,2026-07,Manual,Instagram,Café,4 a 10,R$ 1 a 5 mi,Sim,335,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0009,2026-07-02,2026-07,Manual,Disparo WhatsApp,Hortifruti,11 a 50,R$ 5 a 20 mi,Sim,382,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0010,2026-07-02,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,até R$ 1 mi,Não,206,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0011,2026-07-02,2026-07,Manual,Disparo WhatsApp,Hortifruti,51+,acima de R$ 20 mi,Sim,92,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0012,2026-07-02,2026-07,Manual,Disparo WhatsApp,Café,11 a 50,R$ 5 a 20 mi,Sim,196,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0013,2026-07-02,2026-07,Manual,Formulário do site,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,131,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0014,2026-07-02,2026-07,Manual,Disparo WhatsApp,Café,1 a 3,R$ 5 a 20 mi,Não,163,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0015,2026-07-02,2026-07,Manual,Instagram,Pecuária de corte,4 a 10,acima de R$ 20 mi,Sim,291,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0016,2026-07-02,2026-07,Manual,Indicação,Grãos,4 a 10,acima de R$ 20 mi,Sim,148,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0017,2026-07-02,2026-07,Manual,Instagram,Pecuária de corte,4 a 10,até R$ 1 mi,Não,225,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0018,2026-07-03,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,1 a 3,até R$ 1 mi,Não,380,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0019,2026-07-03,2026-07,Manual,Disparo WhatsApp,Leite,1 a 3,até R$ 1 mi,Não,384,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0020,2026-07-03,2026-07,Manual,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,281,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0021,2026-07-03,2026-07,Manual,Disparo WhatsApp,Leite,4 a 10,até R$ 1 mi,Não,89,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0022,2026-07-03,2026-07,Manual,Indicação,Leite,11 a 50,acima de R$ 20 mi,Sim,133,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0023,2026-07-03,2026-07,Manual,Formulário do site,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,355,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0024,2026-07-03,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,209,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0025,2026-07-03,2026-07,Manual,Disparo WhatsApp,Grãos,51+,R$ 1 a 5 mi,Sim,77,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0026,2026-07-04,2026-07,Manual,Disparo WhatsApp,Hortifruti,4 a 10,até R$ 1 mi,Não,274,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0027,2026-07-04,2026-07,Manual,Formulário do site,Café,51+,até R$ 1 mi,Não,20,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0028,2026-07-05,2026-07,Manual,Formulário do site,Grãos,11 a 50,R$ 5 a 20 mi,Sim,176,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0029,2026-07-05,2026-07,Manual,Instagram,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,277,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0030,2026-07-05,2026-07,Manual,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,328,1,1,1,1,1,0,0,0,Closer C,Agendou,Não compareceu
+L0031,2026-07-06,2026-07,Manual,Instagram,Hortifruti,11 a 50,até R$ 1 mi,Não,476,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0032,2026-07-06,2026-07,Manual,Instagram,Pecuária de corte,11 a 50,até R$ 1 mi,Não,169,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0033,2026-07-06,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,4 a 10,até R$ 1 mi,Não,207,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0034,2026-07-06,2026-07,Manual,Disparo WhatsApp,Leite,11 a 50,até R$ 1 mi,Não,90,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0035,2026-07-06,2026-07,Manual,Formulário do site,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,295,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0036,2026-07-06,2026-07,Manual,Formulário do site,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,76,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0037,2026-07-06,2026-07,Manual,Instagram,Leite,4 a 10,acima de R$ 20 mi,Sim,322,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0038,2026-07-06,2026-07,Manual,Disparo WhatsApp,Café,51+,R$ 1 a 5 mi,Sim,270,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0039,2026-07-06,2026-07,Manual,Disparo WhatsApp,Hortifruti,51+,R$ 1 a 5 mi,Sim,268,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0040,2026-07-07,2026-07,Manual,Instagram,Café,11 a 50,acima de R$ 20 mi,Sim,370,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0041,2026-07-07,2026-07,Manual,Formulário do site,Hortifruti,11 a 50,R$ 5 a 20 mi,Sim,218,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0042,2026-07-07,2026-07,Manual,Evento,Leite,1 a 3,R$ 5 a 20 mi,Não,345,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0043,2026-07-07,2026-07,Manual,Formulário do site,Pecuária de corte,1 a 3,acima de R$ 20 mi,Não,272,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0044,2026-07-07,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,292,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0045,2026-07-07,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,251,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0046,2026-07-07,2026-07,Manual,Evento,Grãos,4 a 10,até R$ 1 mi,Não,164,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0047,2026-07-07,2026-07,Manual,Disparo WhatsApp,Grãos,51+,até R$ 1 mi,Não,203,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0048,2026-07-07,2026-07,Manual,Indicação,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,202,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0049,2026-07-08,2026-07,Manual,Evento,Hortifruti,1 a 3,acima de R$ 20 mi,Não,20,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0050,2026-07-08,2026-07,Manual,Instagram,Grãos,11 a 50,R$ 1 a 5 mi,Sim,298,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0051,2026-07-08,2026-07,Manual,Disparo WhatsApp,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,336,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0052,2026-07-08,2026-07,Manual,Instagram,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,20,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0053,2026-07-08,2026-07,Manual,Evento,Hortifruti,1 a 3,acima de R$ 20 mi,Não,20,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0054,2026-07-08,2026-07,Manual,Indicação,Cana-de-açúcar,4 a 10,acima de R$ 20 mi,Sim,191,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0055,2026-07-08,2026-07,Manual,Indicação,Leite,1 a 3,até R$ 1 mi,Não,124,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0056,2026-07-09,2026-07,Manual,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,336,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0057,2026-07-09,2026-07,Manual,Indicação,Leite,4 a 10,R$ 5 a 20 mi,Sim,69,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0058,2026-07-09,2026-07,Manual,Indicação,Cana-de-açúcar,51+,até R$ 1 mi,Não,20,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0059,2026-07-09,2026-07,Manual,Formulário do site,Pecuária de corte,1 a 3,até R$ 1 mi,Não,147,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0060,2026-07-09,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,até R$ 1 mi,Não,77,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0061,2026-07-09,2026-07,Manual,Disparo WhatsApp,Hortifruti,11 a 50,R$ 5 a 20 mi,Sim,117,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0062,2026-07-09,2026-07,Manual,Disparo WhatsApp,Leite,4 a 10,até R$ 1 mi,Não,352,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0063,2026-07-09,2026-07,Manual,Disparo WhatsApp,Leite,1 a 3,R$ 5 a 20 mi,Não,359,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0064,2026-07-10,2026-07,Manual,Formulário do site,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,313,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0065,2026-07-10,2026-07,Manual,Formulário do site,Leite,1 a 3,R$ 1 a 5 mi,Não,418,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0066,2026-07-10,2026-07,Manual,Disparo WhatsApp,Hortifruti,1 a 3,R$ 5 a 20 mi,Não,38,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0067,2026-07-10,2026-07,Manual,Formulário do site,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,302,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0068,2026-07-10,2026-07,Manual,Disparo WhatsApp,Café,1 a 3,R$ 1 a 5 mi,Não,170,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0069,2026-07-10,2026-07,Manual,Disparo WhatsApp,Café,4 a 10,R$ 1 a 5 mi,Sim,409,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0070,2026-07-10,2026-07,Manual,Instagram,Cana-de-açúcar,51+,R$ 1 a 5 mi,Sim,355,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0071,2026-07-10,2026-07,Manual,Disparo WhatsApp,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,284,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0072,2026-07-11,2026-07,Manual,Disparo WhatsApp,Café,11 a 50,R$ 5 a 20 mi,Sim,323,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0073,2026-07-11,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,167,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0074,2026-07-11,2026-07,Manual,Formulário do site,Grãos,51+,acima de R$ 20 mi,Sim,213,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0075,2026-07-12,2026-07,Manual,Formulário do site,Grãos,51+,até R$ 1 mi,Não,103,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0076,2026-07-13,2026-07,Manual,Evento,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,195,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0077,2026-07-13,2026-07,Manual,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,331,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0078,2026-07-13,2026-07,Manual,Formulário do site,Café,4 a 10,R$ 5 a 20 mi,Sim,342,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0079,2026-07-13,2026-07,Manual,Instagram,Cana-de-açúcar,11 a 50,R$ 5 a 20 mi,Sim,152,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0080,2026-07-13,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,126,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0081,2026-07-13,2026-07,Manual,Evento,Leite,4 a 10,até R$ 1 mi,Não,41,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0082,2026-07-13,2026-07,Manual,Indicação,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,158,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0083,2026-07-13,2026-07,Manual,Formulário do site,Cana-de-açúcar,4 a 10,até R$ 1 mi,Não,93,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0084,2026-07-13,2026-07,Manual,Evento,Hortifruti,11 a 50,até R$ 1 mi,Não,232,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0085,2026-07-13,2026-07,Manual,Indicação,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,173,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0086,2026-07-14,2026-07,Manual,Formulário do site,Grãos,4 a 10,R$ 5 a 20 mi,Sim,223,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0087,2026-07-14,2026-07,Manual,Disparo WhatsApp,Grãos,4 a 10,até R$ 1 mi,Não,312,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0088,2026-07-14,2026-07,Manual,Instagram,Cana-de-açúcar,51+,R$ 1 a 5 mi,Sim,265,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0089,2026-07-14,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,11 a 50,até R$ 1 mi,Não,154,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0090,2026-07-14,2026-07,Manual,Instagram,Leite,11 a 50,R$ 5 a 20 mi,Sim,409,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0091,2026-07-14,2026-07,Manual,Evento,Café,1 a 3,R$ 5 a 20 mi,Não,249,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0092,2026-07-14,2026-07,Manual,Disparo WhatsApp,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,416,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0093,2026-07-15,2026-07,Manual,Indicação,Grãos,4 a 10,R$ 1 a 5 mi,Sim,299,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0094,2026-07-15,2026-07,Manual,Formulário do site,Café,1 a 3,R$ 1 a 5 mi,Não,182,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0095,2026-07-15,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,51+,R$ 5 a 20 mi,Sim,213,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0096,2026-07-15,2026-07,Manual,Formulário do site,Pecuária de corte,4 a 10,acima de R$ 20 mi,Sim,351,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0097,2026-07-15,2026-07,Manual,Indicação,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,20,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0098,2026-07-15,2026-07,Manual,Indicação,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,86,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0099,2026-07-15,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,395,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0100,2026-07-15,2026-07,Manual,Formulário do site,Café,11 a 50,R$ 5 a 20 mi,Sim,277,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0101,2026-07-15,2026-07,Manual,Formulário do site,Leite,4 a 10,até R$ 1 mi,Não,183,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0102,2026-07-15,2026-07,Manual,Evento,Leite,4 a 10,R$ 5 a 20 mi,Sim,285,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0103,2026-07-16,2026-07,Manual,Formulário do site,Leite,11 a 50,R$ 1 a 5 mi,Sim,244,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0104,2026-07-16,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 5 a 20 mi,Sim,328,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0105,2026-07-16,2026-07,Manual,Disparo WhatsApp,Grãos,4 a 10,até R$ 1 mi,Não,221,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0106,2026-07-16,2026-07,Manual,Formulário do site,Cana-de-açúcar,11 a 50,R$ 5 a 20 mi,Sim,93,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0107,2026-07-16,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,51+,até R$ 1 mi,Não,183,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0108,2026-07-16,2026-07,Manual,Instagram,Café,11 a 50,R$ 5 a 20 mi,Sim,301,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0109,2026-07-16,2026-07,Manual,Formulário do site,Hortifruti,51+,até R$ 1 mi,Não,194,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0110,2026-07-16,2026-07,Manual,Disparo WhatsApp,Hortifruti,1 a 3,acima de R$ 20 mi,Não,76,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0111,2026-07-16,2026-07,Manual,Disparo WhatsApp,Hortifruti,1 a 3,acima de R$ 20 mi,Não,289,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0112,2026-07-16,2026-07,Manual,Formulário do site,Leite,1 a 3,R$ 1 a 5 mi,Não,179,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0113,2026-07-17,2026-07,Manual,Disparo WhatsApp,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,229,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0114,2026-07-17,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,168,1,1,1,1,1,1,0,0,Closer C,Compareceu,Preço
+L0115,2026-07-17,2026-07,Manual,Formulário do site,Hortifruti,1 a 3,até R$ 1 mi,Não,244,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0116,2026-07-17,2026-07,Manual,Formulário do site,Cana-de-açúcar,1 a 3,R$ 5 a 20 mi,Não,118,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0117,2026-07-17,2026-07,Manual,Evento,Leite,11 a 50,R$ 1 a 5 mi,Sim,176,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0118,2026-07-17,2026-07,Manual,Formulário do site,Hortifruti,11 a 50,até R$ 1 mi,Não,68,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0119,2026-07-17,2026-07,Manual,Disparo WhatsApp,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,232,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0120,2026-07-18,2026-07,Manual,Disparo WhatsApp,Grãos,4 a 10,acima de R$ 20 mi,Sim,79,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0121,2026-07-18,2026-07,Manual,Indicação,Grãos,4 a 10,R$ 5 a 20 mi,Sim,204,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0122,2026-07-19,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,83,1,1,1,1,1,1,0,0,Closer B,Compareceu,Preço
+L0123,2026-07-20,2026-07,Manual,Disparo WhatsApp,Café,1 a 3,R$ 1 a 5 mi,Não,426,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0124,2026-07-20,2026-07,Manual,Indicação,Leite,4 a 10,R$ 1 a 5 mi,Sim,368,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0125,2026-07-20,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,321,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0126,2026-07-20,2026-07,Manual,Formulário do site,Grãos,51+,acima de R$ 20 mi,Sim,383,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0127,2026-07-20,2026-07,Manual,Evento,Hortifruti,1 a 3,até R$ 1 mi,Não,117,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0128,2026-07-20,2026-07,Manual,Instagram,Leite,4 a 10,R$ 1 a 5 mi,Sim,347,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0129,2026-07-20,2026-07,Manual,Formulário do site,Grãos,4 a 10,até R$ 1 mi,Não,182,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0130,2026-07-20,2026-07,Manual,Formulário do site,Hortifruti,51+,R$ 1 a 5 mi,Sim,185,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0131,2026-07-20,2026-07,Manual,Formulário do site,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,203,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0132,2026-07-20,2026-07,Manual,Instagram,Hortifruti,51+,R$ 1 a 5 mi,Sim,358,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0133,2026-07-21,2026-07,Manual,Instagram,Café,4 a 10,R$ 1 a 5 mi,Sim,263,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0134,2026-07-21,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,51+,até R$ 1 mi,Não,363,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0135,2026-07-21,2026-07,Manual,Instagram,Café,1 a 3,até R$ 1 mi,Não,315,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0136,2026-07-21,2026-07,Manual,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,388,1,1,1,1,1,1,0,0,Closer C,Compareceu,Escolheu concorrente
+L0137,2026-07-21,2026-07,Manual,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,492,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0138,2026-07-21,2026-07,Manual,Disparo WhatsApp,Grãos,11 a 50,R$ 5 a 20 mi,Sim,245,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0139,2026-07-21,2026-07,Manual,Disparo WhatsApp,Grãos,4 a 10,R$ 1 a 5 mi,Sim,318,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0140,2026-07-21,2026-07,Manual,Instagram,Café,51+,R$ 1 a 5 mi,Sim,318,1,1,1,1,1,1,1,48000,Closer A,Venda,
+L0141,2026-07-21,2026-07,Manual,Disparo WhatsApp,Leite,1 a 3,até R$ 1 mi,Não,311,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0142,2026-07-22,2026-07,Manual,Formulário do site,Grãos,51+,até R$ 1 mi,Não,395,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0143,2026-07-22,2026-07,Manual,Formulário do site,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,201,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0144,2026-07-22,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,132,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0145,2026-07-22,2026-07,Manual,Formulário do site,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,292,1,1,1,1,1,1,0,0,Closer B,Compareceu,Escolheu concorrente
+L0146,2026-07-22,2026-07,Manual,Disparo WhatsApp,Leite,1 a 3,R$ 5 a 20 mi,Não,353,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0147,2026-07-22,2026-07,Manual,Formulário do site,Leite,11 a 50,até R$ 1 mi,Não,381,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0148,2026-07-22,2026-07,Manual,Indicação,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,159,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0149,2026-07-22,2026-07,Manual,Disparo WhatsApp,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,296,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0150,2026-07-22,2026-07,Manual,Disparo WhatsApp,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,126,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0151,2026-07-22,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,305,1,1,1,1,1,0,0,0,Closer B,Agendou,Não compareceu
+L0152,2026-07-23,2026-07,Manual,Formulário do site,Grãos,1 a 3,até R$ 1 mi,Não,164,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0153,2026-07-23,2026-07,Manual,Instagram,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,173,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0154,2026-07-23,2026-07,Manual,Formulário do site,Pecuária de corte,4 a 10,até R$ 1 mi,Não,107,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0155,2026-07-23,2026-07,Manual,Evento,Grãos,1 a 3,R$ 1 a 5 mi,Não,228,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0156,2026-07-23,2026-07,Manual,Evento,Café,11 a 50,R$ 5 a 20 mi,Sim,121,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0157,2026-07-23,2026-07,Manual,Disparo WhatsApp,Grãos,11 a 50,R$ 1 a 5 mi,Sim,352,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0158,2026-07-23,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 5 a 20 mi,Sim,187,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0159,2026-07-23,2026-07,Manual,Instagram,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,261,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0160,2026-07-23,2026-07,Manual,Formulário do site,Grãos,11 a 50,R$ 1 a 5 mi,Sim,143,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0161,2026-07-24,2026-07,Manual,Formulário do site,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,345,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0162,2026-07-24,2026-07,Manual,Formulário do site,Cana-de-açúcar,4 a 10,até R$ 1 mi,Não,295,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0163,2026-07-24,2026-07,Manual,Formulário do site,Café,4 a 10,até R$ 1 mi,Não,63,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0164,2026-07-24,2026-07,Manual,Instagram,Leite,1 a 3,até R$ 1 mi,Não,190,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0165,2026-07-24,2026-07,Manual,Disparo WhatsApp,Café,4 a 10,até R$ 1 mi,Não,257,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0166,2026-07-24,2026-07,Manual,Formulário do site,Cana-de-açúcar,51+,R$ 5 a 20 mi,Sim,20,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0167,2026-07-24,2026-07,Manual,Instagram,Leite,1 a 3,R$ 1 a 5 mi,Não,219,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0168,2026-07-24,2026-07,Manual,Instagram,Grãos,51+,R$ 5 a 20 mi,Sim,216,1,1,1,1,1,1,0,0,Closer B,Compareceu,Escolheu concorrente
+L0169,2026-07-24,2026-07,Manual,Instagram,Grãos,1 a 3,até R$ 1 mi,Não,242,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0170,2026-07-25,2026-07,Manual,Formulário do site,Leite,4 a 10,até R$ 1 mi,Não,187,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0171,2026-07-26,2026-07,Manual,Instagram,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,213,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0172,2026-07-26,2026-07,Manual,Evento,Hortifruti,11 a 50,até R$ 1 mi,Não,216,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0173,2026-07-26,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,171,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0174,2026-07-27,2026-07,Manual,Disparo WhatsApp,Cana-de-açúcar,51+,até R$ 1 mi,Não,340,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0175,2026-07-27,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,202,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0176,2026-07-27,2026-07,Manual,Indicação,Cana-de-açúcar,1 a 3,até R$ 1 mi,Não,288,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0177,2026-07-27,2026-07,Manual,Indicação,Café,1 a 3,até R$ 1 mi,Não,179,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0178,2026-07-27,2026-07,Manual,Disparo WhatsApp,Leite,1 a 3,R$ 1 a 5 mi,Não,194,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0179,2026-07-27,2026-07,Manual,Disparo WhatsApp,Leite,11 a 50,R$ 1 a 5 mi,Sim,200,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0180,2026-07-27,2026-07,Manual,Formulário do site,Leite,11 a 50,R$ 5 a 20 mi,Sim,106,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0181,2026-07-28,2026-07,Manual,Formulário do site,Cana-de-açúcar,4 a 10,até R$ 1 mi,Não,281,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0182,2026-07-28,2026-07,Manual,Formulário do site,Leite,4 a 10,acima de R$ 20 mi,Sim,20,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0183,2026-07-28,2026-07,Manual,Formulário do site,Café,11 a 50,R$ 1 a 5 mi,Sim,224,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0184,2026-07-28,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,197,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0185,2026-07-28,2026-07,Manual,Evento,Leite,4 a 10,até R$ 1 mi,Não,447,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0186,2026-07-28,2026-07,Manual,Formulário do site,Leite,11 a 50,até R$ 1 mi,Não,170,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0187,2026-07-28,2026-07,Manual,Disparo WhatsApp,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,99,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0188,2026-07-28,2026-07,Manual,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,276,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0189,2026-07-28,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,393,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0190,2026-07-29,2026-07,Manual,Formulário do site,Pecuária de corte,1 a 3,até R$ 1 mi,Não,247,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0191,2026-07-29,2026-07,Manual,Disparo WhatsApp,Grãos,4 a 10,acima de R$ 20 mi,Sim,367,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0192,2026-07-29,2026-07,Manual,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,271,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0193,2026-07-29,2026-07,Manual,Indicação,Leite,4 a 10,até R$ 1 mi,Não,335,1,1,1,1,1,1,1,24000,Closer A,Venda,
+L0194,2026-07-29,2026-07,Manual,Formulário do site,Grãos,1 a 3,até R$ 1 mi,Não,314,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0195,2026-07-29,2026-07,Manual,Instagram,Grãos,4 a 10,R$ 1 a 5 mi,Sim,108,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0196,2026-07-29,2026-07,Manual,Formulário do site,Pecuária de corte,51+,R$ 1 a 5 mi,Sim,416,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0197,2026-07-30,2026-07,Manual,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,212,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0198,2026-07-30,2026-07,Manual,Disparo WhatsApp,Grãos,11 a 50,R$ 5 a 20 mi,Sim,83,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0199,2026-07-30,2026-07,Manual,Indicação,Pecuária de corte,11 a 50,até R$ 1 mi,Não,139,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0200,2026-07-30,2026-07,Manual,Instagram,Café,4 a 10,acima de R$ 20 mi,Sim,295,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0201,2026-07-30,2026-07,Manual,Evento,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,224,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0202,2026-07-30,2026-07,Manual,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,499,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0203,2026-07-30,2026-07,Manual,Indicação,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,290,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0204,2026-07-30,2026-07,Manual,Instagram,Café,51+,R$ 5 a 20 mi,Sim,382,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0205,2026-07-30,2026-07,Manual,Evento,Pecuária de corte,4 a 10,R$ 5 a 20 mi,Sim,167,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0206,2026-07-30,2026-07,Manual,Instagram,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,232,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0207,2026-07-31,2026-07,Manual,Evento,Café,4 a 10,R$ 1 a 5 mi,Sim,338,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0208,2026-07-31,2026-07,Manual,Formulário do site,Pecuária de corte,1 a 3,acima de R$ 20 mi,Não,256,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0209,2026-07-31,2026-07,Manual,Evento,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,188,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0210,2026-07-31,2026-07,Manual,Instagram,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,363,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0211,2026-07-31,2026-07,Manual,Indicação,Café,4 a 10,acima de R$ 20 mi,Sim,328,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0212,2026-07-31,2026-07,Manual,Formulário do site,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,20,1,1,1,1,1,1,1,24000,Closer A,Venda,
+L0213,2026-07-31,2026-07,Manual,Formulário do site,Leite,4 a 10,R$ 5 a 20 mi,Sim,97,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0214,2026-07-31,2026-07,Manual,Instagram,Hortifruti,1 a 3,até R$ 1 mi,Não,161,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0215,2026-08-01,2026-08,Automatizado,Disparo WhatsApp,Café,11 a 50,R$ 5 a 20 mi,Sim,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0216,2026-08-02,2026-08,Automatizado,Evento,Hortifruti,11 a 50,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0217,2026-08-03,2026-08,Automatizado,Disparo WhatsApp,Leite,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,1,0,0,0,Closer C,Agendou,Não compareceu
+L0218,2026-08-03,2026-08,Automatizado,Formulário do site,Leite,4 a 10,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0219,2026-08-03,2026-08,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0220,2026-08-03,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0221,2026-08-03,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,1,1,1,0,0,0,Closer C,Agendou,Não compareceu
+L0222,2026-08-03,2026-08,Automatizado,Evento,Cana-de-açúcar,1 a 3,R$ 5 a 20 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0223,2026-08-03,2026-08,Automatizado,Formulário do site,Leite,4 a 10,até R$ 1 mi,Não,5,1,1,1,1,1,0,0,0,Closer B,Agendou,Não compareceu
+L0224,2026-08-04,2026-08,Automatizado,Disparo WhatsApp,Hortifruti,1 a 3,R$ 5 a 20 mi,Não,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0225,2026-08-04,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,7,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0226,2026-08-04,2026-08,Automatizado,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,0,0,Closer A,Compareceu,Escolheu concorrente
+L0227,2026-08-04,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 5 a 20 mi,Sim,3,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0228,2026-08-04,2026-08,Automatizado,Disparo WhatsApp,Grãos,1 a 3,R$ 1 a 5 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0229,2026-08-04,2026-08,Automatizado,Instagram,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0230,2026-08-04,2026-08,Automatizado,Disparo WhatsApp,Grãos,4 a 10,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0231,2026-08-05,2026-08,Automatizado,Disparo WhatsApp,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0232,2026-08-05,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,1 a 3,até R$ 1 mi,Não,6,1,1,1,1,1,1,0,0,Closer A,Compareceu,Escolheu concorrente
+L0233,2026-08-05,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0234,2026-08-05,2026-08,Automatizado,Formulário do site,Café,11 a 50,até R$ 1 mi,Não,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0235,2026-08-05,2026-08,Automatizado,Disparo WhatsApp,Café,1 a 3,R$ 1 a 5 mi,Não,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0236,2026-08-05,2026-08,Automatizado,Evento,Leite,11 a 50,até R$ 1 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0237,2026-08-05,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0238,2026-08-05,2026-08,Automatizado,Formulário do site,Grãos,1 a 3,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0239,2026-08-05,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,51+,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0240,2026-08-05,2026-08,Automatizado,Formulário do site,Café,4 a 10,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0241,2026-08-05,2026-08,Automatizado,Instagram,Cana-de-açúcar,11 a 50,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0242,2026-08-06,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,51+,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer B,Compareceu,Preço
+L0243,2026-08-06,2026-08,Automatizado,Evento,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0244,2026-08-06,2026-08,Automatizado,Evento,Cana-de-açúcar,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,1,1,1,1,1,48000,Closer C,Venda,
+L0245,2026-08-06,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0246,2026-08-06,2026-08,Automatizado,Formulário do site,Leite,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer B,Compareceu,Escolheu concorrente
+L0247,2026-08-06,2026-08,Automatizado,Formulário do site,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0248,2026-08-06,2026-08,Automatizado,Evento,Leite,51+,acima de R$ 20 mi,Sim,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0249,2026-08-06,2026-08,Automatizado,Indicação,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0250,2026-08-07,2026-08,Automatizado,Instagram,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0251,2026-08-07,2026-08,Automatizado,Instagram,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer C,Compareceu,Timing
+L0252,2026-08-07,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0253,2026-08-07,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0254,2026-08-07,2026-08,Automatizado,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0255,2026-08-07,2026-08,Automatizado,Evento,Café,11 a 50,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0256,2026-08-07,2026-08,Automatizado,Indicação,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,9,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0257,2026-08-07,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0258,2026-08-07,2026-08,Automatizado,Evento,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,1,1,1,48000,Closer B,Venda,
+L0259,2026-08-07,2026-08,Automatizado,Evento,Leite,1 a 3,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0260,2026-08-07,2026-08,Automatizado,Formulário do site,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0261,2026-08-08,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,4 a 10,acima de R$ 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0262,2026-08-08,2026-08,Automatizado,Indicação,Pecuária de corte,11 a 50,acima de R$ 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0263,2026-08-09,2026-08,Automatizado,Disparo WhatsApp,Hortifruti,4 a 10,acima de R$ 20 mi,Sim,5,1,1,1,1,1,1,0,0,Closer A,Compareceu,Escolheu concorrente
+L0264,2026-08-09,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,R$ 1 a 5 mi,Sim,6,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0265,2026-08-10,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0266,2026-08-10,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0267,2026-08-10,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,acima de R$ 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0268,2026-08-10,2026-08,Automatizado,Disparo WhatsApp,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0269,2026-08-10,2026-08,Automatizado,Evento,Grãos,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0270,2026-08-10,2026-08,Automatizado,Formulário do site,Grãos,1 a 3,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0271,2026-08-10,2026-08,Automatizado,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0272,2026-08-10,2026-08,Automatizado,Evento,Cana-de-açúcar,11 a 50,R$ 1 a 5 mi,Sim,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0273,2026-08-10,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0274,2026-08-10,2026-08,Automatizado,Indicação,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,1,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0275,2026-08-10,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0276,2026-08-11,2026-08,Automatizado,Disparo WhatsApp,Grãos,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,1,1,1,0,0,0,Closer C,Agendou,Não compareceu
+L0277,2026-08-11,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,1 a 3,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0278,2026-08-11,2026-08,Automatizado,Disparo WhatsApp,Grãos,4 a 10,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0279,2026-08-11,2026-08,Automatizado,Instagram,Cana-de-açúcar,11 a 50,acima de R$ 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0280,2026-08-11,2026-08,Automatizado,Instagram,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0281,2026-08-11,2026-08,Automatizado,Formulário do site,Leite,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0282,2026-08-11,2026-08,Automatizado,Indicação,Pecuária de corte,4 a 10,acima de R$ 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0283,2026-08-11,2026-08,Automatizado,Disparo WhatsApp,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0284,2026-08-11,2026-08,Automatizado,Indicação,Hortifruti,4 a 10,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0285,2026-08-12,2026-08,Automatizado,Formulário do site,Hortifruti,11 a 50,até R$ 1 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0286,2026-08-12,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,1 a 3,R$ 5 a 20 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0287,2026-08-12,2026-08,Automatizado,Formulário do site,Leite,1 a 3,R$ 5 a 20 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0288,2026-08-12,2026-08,Automatizado,Instagram,Grãos,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0289,2026-08-12,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0290,2026-08-12,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0291,2026-08-12,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0292,2026-08-13,2026-08,Automatizado,Indicação,Hortifruti,4 a 10,acima de R$ 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0293,2026-08-13,2026-08,Automatizado,Formulário do site,Pecuária de corte,4 a 10,até R$ 1 mi,Não,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0294,2026-08-13,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0295,2026-08-13,2026-08,Automatizado,Disparo WhatsApp,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0296,2026-08-13,2026-08,Automatizado,Instagram,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,3,1,1,1,1,1,0,0,0,Closer C,Agendou,Não compareceu
+L0297,2026-08-13,2026-08,Automatizado,Evento,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,1,48000,Closer C,Venda,
+L0298,2026-08-13,2026-08,Automatizado,Formulário do site,Leite,4 a 10,R$ 5 a 20 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0299,2026-08-13,2026-08,Automatizado,Formulário do site,Café,1 a 3,R$ 1 a 5 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0300,2026-08-13,2026-08,Automatizado,Formulário do site,Leite,4 a 10,acima de R$ 20 mi,Sim,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0301,2026-08-13,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,R$ 5 a 20 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0302,2026-08-13,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,8,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0303,2026-08-14,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,acima de R$ 20 mi,Sim,3,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0304,2026-08-14,2026-08,Automatizado,Instagram,Leite,51+,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0305,2026-08-14,2026-08,Automatizado,Indicação,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0306,2026-08-14,2026-08,Automatizado,Disparo WhatsApp,Grãos,1 a 3,acima de R$ 20 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0307,2026-08-14,2026-08,Automatizado,Disparo WhatsApp,Café,11 a 50,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0308,2026-08-14,2026-08,Automatizado,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,1,1,1,1,0,0,Closer C,Compareceu,Escolheu concorrente
+L0309,2026-08-14,2026-08,Automatizado,Disparo WhatsApp,Café,11 a 50,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0310,2026-08-14,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0311,2026-08-15,2026-08,Automatizado,Formulário do site,Leite,1 a 3,R$ 5 a 20 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0312,2026-08-16,2026-08,Automatizado,Formulário do site,Leite,4 a 10,R$ 5 a 20 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0313,2026-08-16,2026-08,Automatizado,Indicação,Leite,11 a 50,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0314,2026-08-17,2026-08,Automatizado,Evento,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,7,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0315,2026-08-17,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,1,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0316,2026-08-17,2026-08,Automatizado,Disparo WhatsApp,Grãos,1 a 3,R$ 1 a 5 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0317,2026-08-17,2026-08,Automatizado,Disparo WhatsApp,Café,4 a 10,R$ 1 a 5 mi,Sim,6,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0318,2026-08-17,2026-08,Automatizado,Disparo WhatsApp,Café,4 a 10,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0319,2026-08-17,2026-08,Automatizado,Instagram,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,1,1,1,1,0,0,Closer C,Compareceu,Escolheu concorrente
+L0320,2026-08-17,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,5,1,1,1,1,1,0,0,0,Closer B,Agendou,Não compareceu
+L0321,2026-08-17,2026-08,Automatizado,Instagram,Café,4 a 10,acima de R$ 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0322,2026-08-17,2026-08,Automatizado,Formulário do site,Leite,51+,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0323,2026-08-17,2026-08,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,8,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0324,2026-08-18,2026-08,Automatizado,Formulário do site,Café,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0325,2026-08-18,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,51+,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0326,2026-08-18,2026-08,Automatizado,Evento,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0327,2026-08-18,2026-08,Automatizado,Disparo WhatsApp,Leite,11 a 50,R$ 1 a 5 mi,Sim,3,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0328,2026-08-18,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,51+,R$ 5 a 20 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0329,2026-08-18,2026-08,Automatizado,Disparo WhatsApp,Café,1 a 3,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0330,2026-08-18,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,1,1,1,1,1,18000,Closer A,Venda,
+L0331,2026-08-19,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,até R$ 1 mi,Não,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0332,2026-08-19,2026-08,Automatizado,Evento,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0333,2026-08-19,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0334,2026-08-19,2026-08,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 5 a 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0335,2026-08-19,2026-08,Automatizado,Indicação,Café,4 a 10,acima de R$ 20 mi,Sim,7,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0336,2026-08-19,2026-08,Automatizado,Disparo WhatsApp,Grãos,4 a 10,R$ 1 a 5 mi,Sim,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0337,2026-08-19,2026-08,Automatizado,Formulário do site,Leite,51+,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0338,2026-08-20,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0339,2026-08-20,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,6,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0340,2026-08-20,2026-08,Automatizado,Evento,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0341,2026-08-20,2026-08,Automatizado,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,1,48000,Closer C,Venda,
+L0342,2026-08-20,2026-08,Automatizado,Evento,Grãos,11 a 50,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0343,2026-08-20,2026-08,Automatizado,Evento,Pecuária de corte,51+,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0344,2026-08-20,2026-08,Automatizado,Instagram,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,5,1,1,1,1,1,1,0,0,Closer C,Compareceu,Timing
+L0345,2026-08-20,2026-08,Automatizado,Formulário do site,Café,1 a 3,R$ 1 a 5 mi,Não,5,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0346,2026-08-20,2026-08,Automatizado,Instagram,Cana-de-açúcar,11 a 50,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0347,2026-08-20,2026-08,Automatizado,Instagram,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0348,2026-08-21,2026-08,Automatizado,Evento,Café,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0349,2026-08-21,2026-08,Automatizado,Formulário do site,Pecuária de corte,1 a 3,R$ 5 a 20 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0350,2026-08-21,2026-08,Automatizado,Formulário do site,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0351,2026-08-21,2026-08,Automatizado,Disparo WhatsApp,Leite,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0352,2026-08-21,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0353,2026-08-21,2026-08,Automatizado,Instagram,Cana-de-açúcar,51+,até R$ 1 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0354,2026-08-21,2026-08,Automatizado,Formulário do site,Leite,1 a 3,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0355,2026-08-22,2026-08,Automatizado,Formulário do site,Hortifruti,51+,R$ 1 a 5 mi,Sim,8,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0356,2026-08-22,2026-08,Automatizado,Disparo WhatsApp,Leite,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0357,2026-08-22,2026-08,Automatizado,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer B,Compareceu,Escolheu concorrente
+L0358,2026-08-23,2026-08,Automatizado,Formulário do site,Café,51+,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0359,2026-08-24,2026-08,Automatizado,Evento,Grãos,11 a 50,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0360,2026-08-24,2026-08,Automatizado,Instagram,Café,1 a 3,R$ 1 a 5 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0361,2026-08-24,2026-08,Automatizado,Formulário do site,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0362,2026-08-24,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0363,2026-08-24,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0364,2026-08-24,2026-08,Automatizado,Instagram,Grãos,11 a 50,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0365,2026-08-24,2026-08,Automatizado,Indicação,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0366,2026-08-25,2026-08,Automatizado,Disparo WhatsApp,Leite,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,0,0,0,Closer B,Agendou,Não compareceu
+L0367,2026-08-25,2026-08,Automatizado,Formulário do site,Hortifruti,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0368,2026-08-25,2026-08,Automatizado,Disparo WhatsApp,Leite,1 a 3,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0369,2026-08-25,2026-08,Automatizado,Instagram,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0370,2026-08-25,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0371,2026-08-25,2026-08,Automatizado,Evento,Leite,1 a 3,R$ 5 a 20 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0372,2026-08-25,2026-08,Automatizado,Disparo WhatsApp,Café,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0373,2026-08-25,2026-08,Automatizado,Formulário do site,Café,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0374,2026-08-25,2026-08,Automatizado,Disparo WhatsApp,Hortifruti,51+,R$ 5 a 20 mi,Sim,5,1,1,1,1,1,1,0,0,Closer B,Compareceu,Preço
+L0375,2026-08-26,2026-08,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0376,2026-08-26,2026-08,Automatizado,Disparo WhatsApp,Café,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0377,2026-08-26,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0378,2026-08-26,2026-08,Automatizado,Instagram,Café,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0379,2026-08-26,2026-08,Automatizado,Evento,Grãos,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0380,2026-08-26,2026-08,Automatizado,Evento,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,3,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0381,2026-08-26,2026-08,Automatizado,Instagram,Leite,11 a 50,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0382,2026-08-26,2026-08,Automatizado,Instagram,Hortifruti,51+,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0383,2026-08-26,2026-08,Automatizado,Indicação,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0384,2026-08-26,2026-08,Automatizado,Disparo WhatsApp,Leite,1 a 3,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0385,2026-08-27,2026-08,Automatizado,Evento,Café,4 a 10,R$ 5 a 20 mi,Sim,4,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0386,2026-08-27,2026-08,Automatizado,Formulário do site,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0387,2026-08-27,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,R$ 5 a 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0388,2026-08-27,2026-08,Automatizado,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0389,2026-08-27,2026-08,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0390,2026-08-27,2026-08,Automatizado,Formulário do site,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0391,2026-08-27,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,6,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0392,2026-08-28,2026-08,Automatizado,Disparo WhatsApp,Grãos,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0393,2026-08-28,2026-08,Automatizado,Formulário do site,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,7,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0394,2026-08-28,2026-08,Automatizado,Formulário do site,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0395,2026-08-28,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,1 a 3,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0396,2026-08-28,2026-08,Automatizado,Formulário do site,Leite,1 a 3,R$ 5 a 20 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0397,2026-08-28,2026-08,Automatizado,Formulário do site,Grãos,11 a 50,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0398,2026-08-28,2026-08,Automatizado,Formulário do site,Leite,4 a 10,R$ 5 a 20 mi,Sim,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0399,2026-08-28,2026-08,Automatizado,Disparo WhatsApp,Leite,1 a 3,acima de R$ 20 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0400,2026-08-29,2026-08,Automatizado,Evento,Leite,1 a 3,R$ 5 a 20 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0401,2026-08-29,2026-08,Automatizado,Evento,Leite,4 a 10,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0402,2026-08-29,2026-08,Automatizado,Disparo WhatsApp,Leite,11 a 50,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0403,2026-08-30,2026-08,Automatizado,Instagram,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,0,0,0,Closer C,Agendou,Não compareceu
+L0404,2026-08-31,2026-08,Automatizado,Indicação,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0405,2026-08-31,2026-08,Automatizado,Disparo WhatsApp,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0406,2026-08-31,2026-08,Automatizado,Indicação,Café,4 a 10,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0407,2026-08-31,2026-08,Automatizado,Disparo WhatsApp,Café,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0408,2026-08-31,2026-08,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,1,1,1,0,0,0,Closer C,Agendou,Não compareceu
+L0409,2026-08-31,2026-08,Automatizado,Indicação,Cana-de-açúcar,51+,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0410,2026-08-31,2026-08,Automatizado,Disparo WhatsApp,Grãos,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer B,Compareceu,Preço
+L0411,2026-08-31,2026-08,Automatizado,Instagram,Pecuária de corte,11 a 50,acima de R$ 20 mi,Sim,5,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0412,2026-08-31,2026-08,Automatizado,Formulário do site,Leite,11 a 50,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0413,2026-08-31,2026-08,Automatizado,Formulário do site,Grãos,4 a 10,acima de R$ 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0414,2026-09-01,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,1 a 3,R$ 5 a 20 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0415,2026-09-01,2026-09,Automatizado,Instagram,Leite,4 a 10,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0416,2026-09-01,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,51+,R$ 1 a 5 mi,Sim,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0417,2026-09-01,2026-09,Automatizado,Disparo WhatsApp,Grãos,4 a 10,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0418,2026-09-01,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0419,2026-09-01,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,1 a 3,acima de R$ 20 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0420,2026-09-01,2026-09,Automatizado,Disparo WhatsApp,Café,51+,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0421,2026-09-01,2026-09,Automatizado,Evento,Leite,4 a 10,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0422,2026-09-01,2026-09,Automatizado,Formulário do site,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0423,2026-09-01,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,1,1,1,1,0,0,Closer A,Compareceu,Escolheu concorrente
+L0424,2026-09-02,2026-09,Automatizado,Disparo WhatsApp,Café,4 a 10,até R$ 1 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0425,2026-09-02,2026-09,Automatizado,Indicação,Grãos,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0426,2026-09-02,2026-09,Automatizado,Formulário do site,Leite,4 a 10,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0427,2026-09-02,2026-09,Automatizado,Evento,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0428,2026-09-02,2026-09,Automatizado,Evento,Grãos,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0429,2026-09-02,2026-09,Automatizado,Formulário do site,Leite,4 a 10,acima de R$ 20 mi,Sim,3,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0430,2026-09-02,2026-09,Automatizado,Formulário do site,Pecuária de corte,51+,R$ 1 a 5 mi,Sim,5,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0431,2026-09-02,2026-09,Automatizado,Formulário do site,Hortifruti,11 a 50,acima de R$ 20 mi,Sim,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0432,2026-09-03,2026-09,Automatizado,Disparo WhatsApp,Leite,4 a 10,acima de R$ 20 mi,Sim,3,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0433,2026-09-03,2026-09,Automatizado,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,1,36000,Closer A,Venda,
+L0434,2026-09-03,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0435,2026-09-03,2026-09,Automatizado,Disparo WhatsApp,Leite,4 a 10,acima de R$ 20 mi,Sim,2,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0436,2026-09-03,2026-09,Automatizado,Formulário do site,Café,4 a 10,R$ 1 a 5 mi,Sim,7,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0437,2026-09-03,2026-09,Automatizado,Formulário do site,Café,11 a 50,R$ 1 a 5 mi,Sim,9,1,1,1,1,1,1,1,24000,Closer A,Venda,
+L0438,2026-09-03,2026-09,Automatizado,Formulário do site,Café,4 a 10,até R$ 1 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0439,2026-09-03,2026-09,Automatizado,Formulário do site,Grãos,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0440,2026-09-04,2026-09,Automatizado,Evento,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0441,2026-09-04,2026-09,Automatizado,Disparo WhatsApp,Leite,1 a 3,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0442,2026-09-04,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,4 a 10,R$ 1 a 5 mi,Sim,3,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0443,2026-09-04,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,até R$ 1 mi,Não,4,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0444,2026-09-04,2026-09,Automatizado,Formulário do site,Pecuária de corte,11 a 50,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0445,2026-09-04,2026-09,Automatizado,Instagram,Grãos,1 a 3,acima de R$ 20 mi,Não,9,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0446,2026-09-04,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,11 a 50,acima de R$ 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0447,2026-09-04,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0448,2026-09-04,2026-09,Automatizado,Formulário do site,Café,11 a 50,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0449,2026-09-05,2026-09,Automatizado,Formulário do site,Leite,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0450,2026-09-05,2026-09,Automatizado,Disparo WhatsApp,Grãos,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0451,2026-09-05,2026-09,Automatizado,Disparo WhatsApp,Leite,1 a 3,até R$ 1 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0452,2026-09-06,2026-09,Automatizado,Disparo WhatsApp,Leite,51+,até R$ 1 mi,Não,7,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0453,2026-09-06,2026-09,Automatizado,Instagram,Hortifruti,1 a 3,acima de R$ 20 mi,Não,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0454,2026-09-06,2026-09,Automatizado,Instagram,Café,11 a 50,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0455,2026-09-07,2026-09,Automatizado,Instagram,Hortifruti,11 a 50,até R$ 1 mi,Não,3,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0456,2026-09-07,2026-09,Automatizado,Disparo WhatsApp,Grãos,51+,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0457,2026-09-07,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0458,2026-09-07,2026-09,Automatizado,Formulário do site,Grãos,4 a 10,R$ 5 a 20 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0459,2026-09-07,2026-09,Automatizado,Evento,Leite,11 a 50,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0460,2026-09-07,2026-09,Automatizado,Disparo WhatsApp,Leite,11 a 50,R$ 1 a 5 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0461,2026-09-07,2026-09,Automatizado,Disparo WhatsApp,Leite,1 a 3,R$ 5 a 20 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0462,2026-09-07,2026-09,Automatizado,Formulário do site,Grãos,1 a 3,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0463,2026-09-07,2026-09,Automatizado,Instagram,Leite,51+,R$ 5 a 20 mi,Sim,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0464,2026-09-07,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,acima de R$ 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0465,2026-09-08,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0466,2026-09-08,2026-09,Automatizado,Formulário do site,Leite,51+,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0467,2026-09-08,2026-09,Automatizado,Formulário do site,Café,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0468,2026-09-08,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0469,2026-09-08,2026-09,Automatizado,Formulário do site,Café,4 a 10,acima de R$ 20 mi,Sim,9,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0470,2026-09-08,2026-09,Automatizado,Evento,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0471,2026-09-08,2026-09,Automatizado,Formulário do site,Leite,4 a 10,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0472,2026-09-08,2026-09,Automatizado,Disparo WhatsApp,Café,1 a 3,R$ 5 a 20 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0473,2026-09-08,2026-09,Automatizado,Indicação,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0474,2026-09-08,2026-09,Automatizado,Instagram,Cana-de-açúcar,51+,R$ 1 a 5 mi,Sim,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0475,2026-09-08,2026-09,Automatizado,Formulário do site,Café,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0476,2026-09-09,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0477,2026-09-09,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer C,Compareceu,Escolheu concorrente
+L0478,2026-09-09,2026-09,Automatizado,Disparo WhatsApp,Leite,4 a 10,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0479,2026-09-09,2026-09,Automatizado,Formulário do site,Leite,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0480,2026-09-09,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,1 a 3,R$ 5 a 20 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0481,2026-09-09,2026-09,Automatizado,Indicação,Cana-de-açúcar,1 a 3,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0482,2026-09-09,2026-09,Automatizado,Instagram,Leite,4 a 10,até R$ 1 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0483,2026-09-09,2026-09,Automatizado,Formulário do site,Grãos,11 a 50,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0484,2026-09-09,2026-09,Automatizado,Formulário do site,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0485,2026-09-09,2026-09,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0486,2026-09-09,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,51+,até R$ 1 mi,Não,4,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0487,2026-09-10,2026-09,Automatizado,Disparo WhatsApp,Leite,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0488,2026-09-10,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,6,1,1,1,1,1,1,0,0,Closer B,Compareceu,Timing
+L0489,2026-09-10,2026-09,Automatizado,Indicação,Grãos,11 a 50,R$ 1 a 5 mi,Sim,5,1,1,1,1,1,1,0,0,Closer A,Compareceu,Timing
+L0490,2026-09-10,2026-09,Automatizado,Disparo WhatsApp,Grãos,1 a 3,até R$ 1 mi,Não,8,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0491,2026-09-10,2026-09,Automatizado,Evento,Leite,1 a 3,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0492,2026-09-10,2026-09,Automatizado,Evento,Pecuária de corte,11 a 50,R$ 1 a 5 mi,Sim,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0493,2026-09-10,2026-09,Automatizado,Formulário do site,Pecuária de corte,4 a 10,até R$ 1 mi,Não,1,1,1,1,1,1,0,0,0,Closer B,Agendou,Não compareceu
+L0494,2026-09-10,2026-09,Automatizado,Evento,Pecuária de corte,11 a 50,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0495,2026-09-10,2026-09,Automatizado,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0496,2026-09-10,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0497,2026-09-11,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 5 a 20 mi,Sim,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0498,2026-09-11,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,4 a 10,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0499,2026-09-11,2026-09,Automatizado,Formulário do site,Café,51+,R$ 1 a 5 mi,Sim,5,1,1,1,1,1,1,0,0,Closer A,Compareceu,Timing
+L0500,2026-09-11,2026-09,Automatizado,Formulário do site,Leite,51+,R$ 1 a 5 mi,Sim,4,1,1,1,1,1,0,0,0,Closer B,Agendou,Não compareceu
+L0501,2026-09-11,2026-09,Automatizado,Evento,Leite,1 a 3,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0502,2026-09-11,2026-09,Automatizado,Formulário do site,Grãos,11 a 50,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0503,2026-09-11,2026-09,Automatizado,Disparo WhatsApp,Leite,11 a 50,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0504,2026-09-11,2026-09,Automatizado,Formulário do site,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0505,2026-09-11,2026-09,Automatizado,Disparo WhatsApp,Leite,11 a 50,R$ 1 a 5 mi,Sim,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0506,2026-09-11,2026-09,Automatizado,Instagram,Cana-de-açúcar,1 a 3,até R$ 1 mi,Não,6,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0507,2026-09-12,2026-09,Automatizado,Evento,Leite,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,1,1,0,0,Closer B,Compareceu,Preço
+L0508,2026-09-12,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 5 a 20 mi,Sim,7,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0509,2026-09-13,2026-09,Automatizado,Formulário do site,Café,11 a 50,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0510,2026-09-13,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,0,0,Closer B,Compareceu,Escolheu concorrente
+L0511,2026-09-13,2026-09,Automatizado,Formulário do site,Grãos,11 a 50,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0512,2026-09-14,2026-09,Automatizado,Disparo WhatsApp,Grãos,4 a 10,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0513,2026-09-14,2026-09,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0514,2026-09-14,2026-09,Automatizado,Instagram,Grãos,4 a 10,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0515,2026-09-14,2026-09,Automatizado,Formulário do site,Pecuária de corte,1 a 3,até R$ 1 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0516,2026-09-14,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0517,2026-09-14,2026-09,Automatizado,Disparo WhatsApp,Grãos,4 a 10,R$ 5 a 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0518,2026-09-14,2026-09,Automatizado,Formulário do site,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0519,2026-09-15,2026-09,Automatizado,Disparo WhatsApp,Café,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,1,1,1,1,0,0,Closer B,Compareceu,Preço
+L0520,2026-09-15,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,51+,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0521,2026-09-15,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,11 a 50,R$ 5 a 20 mi,Sim,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0522,2026-09-15,2026-09,Automatizado,Formulário do site,Grãos,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0523,2026-09-15,2026-09,Automatizado,Instagram,Leite,1 a 3,R$ 1 a 5 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0524,2026-09-15,2026-09,Automatizado,Disparo WhatsApp,Café,4 a 10,até R$ 1 mi,Não,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0525,2026-09-15,2026-09,Automatizado,Evento,Grãos,1 a 3,R$ 5 a 20 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0526,2026-09-15,2026-09,Automatizado,Formulário do site,Grãos,11 a 50,acima de R$ 20 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0527,2026-09-15,2026-09,Automatizado,Disparo WhatsApp,Café,11 a 50,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0528,2026-09-16,2026-09,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0529,2026-09-16,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,51+,até R$ 1 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0530,2026-09-16,2026-09,Automatizado,Disparo WhatsApp,Café,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,1,1,1,1,0,0,Closer C,Compareceu,Timing
+L0531,2026-09-16,2026-09,Automatizado,Formulário do site,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,8,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0532,2026-09-16,2026-09,Automatizado,Instagram,Café,1 a 3,R$ 1 a 5 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0533,2026-09-16,2026-09,Automatizado,Indicação,Café,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0534,2026-09-16,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,11 a 50,R$ 5 a 20 mi,Sim,5,1,1,1,1,1,1,0,0,Closer A,Compareceu,Timing
+L0535,2026-09-16,2026-09,Automatizado,Instagram,Leite,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0536,2026-09-17,2026-09,Automatizado,Formulário do site,Leite,11 a 50,R$ 1 a 5 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0537,2026-09-17,2026-09,Automatizado,Formulário do site,Hortifruti,4 a 10,até R$ 1 mi,Não,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0538,2026-09-17,2026-09,Automatizado,Formulário do site,Grãos,4 a 10,até R$ 1 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0539,2026-09-17,2026-09,Automatizado,Disparo WhatsApp,Café,11 a 50,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0540,2026-09-17,2026-09,Automatizado,Formulário do site,Grãos,11 a 50,acima de R$ 20 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0541,2026-09-17,2026-09,Automatizado,Formulário do site,Café,4 a 10,até R$ 1 mi,Não,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0542,2026-09-17,2026-09,Automatizado,Indicação,Pecuária de corte,4 a 10,até R$ 1 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0543,2026-09-17,2026-09,Automatizado,Formulário do site,Leite,4 a 10,R$ 5 a 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0544,2026-09-17,2026-09,Automatizado,Formulário do site,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0545,2026-09-17,2026-09,Automatizado,Evento,Café,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0546,2026-09-18,2026-09,Automatizado,Formulário do site,Hortifruti,51+,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0547,2026-09-18,2026-09,Automatizado,Disparo WhatsApp,Café,1 a 3,R$ 1 a 5 mi,Não,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0548,2026-09-18,2026-09,Automatizado,Instagram,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0549,2026-09-18,2026-09,Automatizado,Formulário do site,Grãos,11 a 50,R$ 1 a 5 mi,Sim,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0550,2026-09-18,2026-09,Automatizado,Indicação,Grãos,1 a 3,R$ 5 a 20 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0551,2026-09-18,2026-09,Automatizado,Formulário do site,Café,1 a 3,acima de R$ 20 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0552,2026-09-18,2026-09,Automatizado,Indicação,Café,4 a 10,R$ 5 a 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0553,2026-09-18,2026-09,Automatizado,Formulário do site,Leite,11 a 50,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0554,2026-09-18,2026-09,Automatizado,Disparo WhatsApp,Leite,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0555,2026-09-18,2026-09,Automatizado,Formulário do site,Hortifruti,51+,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0556,2026-09-19,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,4 a 10,R$ 5 a 20 mi,Sim,7,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0557,2026-09-19,2026-09,Automatizado,Evento,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0558,2026-09-20,2026-09,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0559,2026-09-20,2026-09,Automatizado,Evento,Hortifruti,1 a 3,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0560,2026-09-20,2026-09,Automatizado,Indicação,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0561,2026-09-21,2026-09,Automatizado,Disparo WhatsApp,Leite,4 a 10,R$ 5 a 20 mi,Sim,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0562,2026-09-21,2026-09,Automatizado,Indicação,Hortifruti,1 a 3,até R$ 1 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0563,2026-09-21,2026-09,Automatizado,Indicação,Café,51+,acima de R$ 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0564,2026-09-21,2026-09,Automatizado,Disparo WhatsApp,Café,4 a 10,R$ 1 a 5 mi,Sim,6,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0565,2026-09-21,2026-09,Automatizado,Formulário do site,Café,1 a 3,R$ 5 a 20 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0566,2026-09-21,2026-09,Automatizado,Disparo WhatsApp,Café,51+,R$ 1 a 5 mi,Sim,2,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0567,2026-09-21,2026-09,Automatizado,Instagram,Leite,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,1,24000,Closer A,Venda,
+L0568,2026-09-21,2026-09,Automatizado,Instagram,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0569,2026-09-21,2026-09,Automatizado,Formulário do site,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0570,2026-09-22,2026-09,Automatizado,Evento,Grãos,1 a 3,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0571,2026-09-22,2026-09,Automatizado,Formulário do site,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0572,2026-09-22,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0573,2026-09-22,2026-09,Automatizado,Instagram,Pecuária de corte,51+,até R$ 1 mi,Não,6,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0574,2026-09-22,2026-09,Automatizado,Disparo WhatsApp,Café,11 a 50,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0575,2026-09-22,2026-09,Automatizado,Formulário do site,Pecuária de corte,11 a 50,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0576,2026-09-22,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,51+,R$ 5 a 20 mi,Sim,5,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0577,2026-09-22,2026-09,Automatizado,Formulário do site,Hortifruti,11 a 50,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0578,2026-09-22,2026-09,Automatizado,Formulário do site,Leite,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0579,2026-09-22,2026-09,Automatizado,Evento,Grãos,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0580,2026-09-23,2026-09,Automatizado,Evento,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,1,1,1,1,1,1,1,1,24000,Closer B,Venda,
+L0581,2026-09-23,2026-09,Automatizado,Instagram,Grãos,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,1,1,1,1,0,0,Closer A,Compareceu,Timing
+L0582,2026-09-23,2026-09,Automatizado,Evento,Pecuária de corte,4 a 10,até R$ 1 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0583,2026-09-23,2026-09,Automatizado,Evento,Grãos,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0584,2026-09-23,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0585,2026-09-23,2026-09,Automatizado,Evento,Leite,11 a 50,até R$ 1 mi,Não,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0586,2026-09-23,2026-09,Automatizado,Evento,Pecuária de corte,4 a 10,acima de R$ 20 mi,Sim,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0587,2026-09-23,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem agenda
+L0588,2026-09-23,2026-09,Automatizado,Disparo WhatsApp,Leite,11 a 50,acima de R$ 20 mi,Sim,5,1,0,0,0,0,0,0,0,,Lead,Não contatado
+L0589,2026-09-23,2026-09,Automatizado,Evento,Grãos,4 a 10,R$ 1 a 5 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0590,2026-09-23,2026-09,Automatizado,Formulário do site,Leite,1 a 3,R$ 5 a 20 mi,Não,5,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0591,2026-09-24,2026-09,Automatizado,Evento,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0592,2026-09-24,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,1 a 3,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0593,2026-09-24,2026-09,Automatizado,Disparo WhatsApp,Café,4 a 10,até R$ 1 mi,Não,4,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0594,2026-09-24,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,1 a 3,R$ 5 a 20 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0595,2026-09-24,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,0,0,0,Closer B,Agendou,Não compareceu
+L0596,2026-09-24,2026-09,Automatizado,Formulário do site,Leite,11 a 50,R$ 1 a 5 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0597,2026-09-24,2026-09,Automatizado,Evento,Cana-de-açúcar,1 a 3,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0598,2026-09-24,2026-09,Automatizado,Evento,Leite,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,1,1,1,1,0,0,Closer A,Compareceu,Escolheu concorrente
+L0599,2026-09-25,2026-09,Automatizado,Indicação,Pecuária de corte,4 a 10,R$ 5 a 20 mi,Sim,1,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0600,2026-09-25,2026-09,Automatizado,Disparo WhatsApp,Leite,1 a 3,até R$ 1 mi,Não,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0601,2026-09-25,2026-09,Automatizado,Indicação,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0602,2026-09-25,2026-09,Automatizado,Evento,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,4,1,1,1,1,1,1,1,24000,Closer A,Venda,
+L0603,2026-09-25,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0604,2026-09-25,2026-09,Automatizado,Disparo WhatsApp,Café,1 a 3,R$ 5 a 20 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0605,2026-09-25,2026-09,Automatizado,Formulário do site,Leite,4 a 10,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0606,2026-09-25,2026-09,Automatizado,Formulário do site,Pecuária de corte,1 a 3,R$ 5 a 20 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0607,2026-09-25,2026-09,Automatizado,Evento,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0608,2026-09-25,2026-09,Automatizado,Disparo WhatsApp,Leite,1 a 3,R$ 1 a 5 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0609,2026-09-25,2026-09,Automatizado,Instagram,Grãos,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0610,2026-09-26,2026-09,Automatizado,Formulário do site,Café,1 a 3,acima de R$ 20 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0611,2026-09-26,2026-09,Automatizado,Indicação,Café,1 a 3,R$ 5 a 20 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0612,2026-09-26,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,4 a 10,acima de R$ 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0613,2026-09-27,2026-09,Automatizado,Indicação,Hortifruti,1 a 3,R$ 1 a 5 mi,Não,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0614,2026-09-27,2026-09,Automatizado,Disparo WhatsApp,Leite,1 a 3,R$ 1 a 5 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0615,2026-09-27,2026-09,Automatizado,Disparo WhatsApp,Café,11 a 50,acima de R$ 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0616,2026-09-28,2026-09,Automatizado,Formulário do site,Cana-de-açúcar,11 a 50,até R$ 1 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0617,2026-09-28,2026-09,Automatizado,Disparo WhatsApp,Grãos,4 a 10,até R$ 1 mi,Não,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0618,2026-09-28,2026-09,Automatizado,Instagram,Leite,1 a 3,acima de R$ 20 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0619,2026-09-28,2026-09,Automatizado,Indicação,Café,11 a 50,R$ 5 a 20 mi,Sim,3,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0620,2026-09-28,2026-09,Automatizado,Formulário do site,Grãos,4 a 10,R$ 5 a 20 mi,Sim,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0621,2026-09-28,2026-09,Automatizado,Instagram,Leite,51+,R$ 1 a 5 mi,Sim,1,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0622,2026-09-28,2026-09,Automatizado,Evento,Cana-de-açúcar,4 a 10,até R$ 1 mi,Não,6,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0623,2026-09-29,2026-09,Automatizado,Instagram,Cana-de-açúcar,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0624,2026-09-29,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0625,2026-09-29,2026-09,Automatizado,Formulário do site,Pecuária de corte,1 a 3,R$ 1 a 5 mi,Não,3,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0626,2026-09-29,2026-09,Automatizado,Indicação,Leite,11 a 50,R$ 5 a 20 mi,Sim,1,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0627,2026-09-29,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,0,0,0,Closer A,Agendou,Não compareceu
+L0628,2026-09-29,2026-09,Automatizado,Formulário do site,Grãos,51+,até R$ 1 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0629,2026-09-29,2026-09,Automatizado,Instagram,Café,1 a 3,R$ 1 a 5 mi,Não,8,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0630,2026-09-29,2026-09,Automatizado,Evento,Hortifruti,11 a 50,R$ 1 a 5 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0631,2026-09-29,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,51+,até R$ 1 mi,Não,8,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0632,2026-09-29,2026-09,Automatizado,Formulário do site,Grãos,4 a 10,R$ 1 a 5 mi,Sim,3,1,1,1,1,1,1,0,0,Closer A,Compareceu,Preço
+L0633,2026-09-30,2026-09,Automatizado,Disparo WhatsApp,Cana-de-açúcar,11 a 50,R$ 5 a 20 mi,Sim,4,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0634,2026-09-30,2026-09,Automatizado,Instagram,Cana-de-açúcar,1 a 3,R$ 1 a 5 mi,Não,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0635,2026-09-30,2026-09,Automatizado,Instagram,Pecuária de corte,4 a 10,até R$ 1 mi,Não,5,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0636,2026-09-30,2026-09,Automatizado,Disparo WhatsApp,Hortifruti,11 a 50,R$ 5 a 20 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0637,2026-09-30,2026-09,Automatizado,Formulário do site,Hortifruti,1 a 3,R$ 5 a 20 mi,Não,2,1,1,1,0,0,0,0,0,,Respondeu,Fora do perfil
+L0638,2026-09-30,2026-09,Automatizado,Instagram,Leite,4 a 10,até R$ 1 mi,Não,7,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
+L0639,2026-09-30,2026-09,Automatizado,Instagram,Grãos,4 a 10,R$ 5 a 20 mi,Sim,4,1,1,1,1,0,0,0,0,,Qualificado,Sem interesse
+L0640,2026-09-30,2026-09,Automatizado,Disparo WhatsApp,Pecuária de corte,4 a 10,R$ 1 a 5 mi,Sim,2,1,1,0,0,0,0,0,0,,Contatado,Sem resposta
