@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Guarnieri · Revenue Operations</title>
+<meta name="description" content="Pré-vendas e RevOps no B2B. Processo, CRM, dados de funil, integrações por API e agentes de IA que conversam com o lead.">
+<meta property="og:title" content="Gabriel Guarnieri · Revenue Operations">
+<meta property="og:description" content="Pré-venda que roda sozinha e se confere: CRM por API, agentes de IA, passagem pro closer e relatório com número conferido.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Início">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--tinta)"/><path d="M7 9h18l-6 7v7l-6-3v-4z" fill="var(--fundo)"/></svg>
+    <span>Gabriel Guarnieri</span>
+  </a>
+  <nav aria-label="Seções">
+    <a href="#sistema">Sistema</a>
+    <a href="#painel">Painel</a>
+    <a href="#casos">Casos</a>
+    <a href="#ai-closer">AI Closer</a>
+    <a href="#trajetoria">Trajetória</a>
+  </nav>
+  <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro">◐</button>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ INÍCIO ============ -->
+<section id="inicio" class="heroi">
+  <p class="rotulo">Revenue Operations · pré-vendas B2B</p>
+  <h1>Eu monto a pré-venda que <em>roda sozinha</em> e <em>se confere</em>.</h1>
+  <p class="lide">Comecei como SDR. Hoje cuido do que faz a pré-venda funcionar: processo, CRM, dados de funil,
+  integrações por API e agentes de IA que conversam com o lead dentro de uma régua.</p>
+  <div class="acoes">
+    <a class="botao cheio" href="#painel">Ver o painel funcionando</a>
+    <a class="botao" href="https://www.linkedin.com/in/gabriel-furtado-guarnieri/" rel="noopener">LinkedIn</a>
+    <a class="botao" href="https://github.com/furtssz/portfolio-revops" rel="noopener">Código no GitHub</a>
+  </div>
+  <dl class="provas">
+    <div><dt>3</dt><dd>operações de setores diferentes rodando ao mesmo tempo</dd></div>
+    <div><dt>horas <span>→</span> minutos</dt><dd>no retorno ao lead que responde fora de hora</dd></div>
+    <div><dt>15 min <span>→</span> 30 s</dt><dd>pra fechar o relatório diário, com o número conferido</dd></div>
+    <div><dt>100%</dt><dd>do CRM operado por API, cada ação com log</dd></div>
+  </dl>
+</section>
+
+<!-- ============ SISTEMA ============ -->
+<section id="sistema" class="bloco">
+  <header class="cab">
+    <p class="rotulo">01 · O sistema</p>
+    <h2>Do lead que entra até a call com o closer</h2>
+    <p>Este é o desenho que eu opero hoje. Clique em uma etapa pra ver o que ela faz e o que impede ela de errar.</p>
+  </header>
+  <div class="mapa">
+    <ol class="trilho" id="trilho" aria-label="Etapas do sistema"></ol>
+    <aside class="ficha" id="ficha" aria-live="polite"></aside>
+  </div>
+  <div class="camada" id="camada" aria-label="O que roda por baixo de todas as etapas"></div>
+</section>
+
+<!-- ============ PAINEL ============ -->
+<section id="painel" class="bloco">
+  <header class="cab">
+    <p class="rotulo">02 · Painel de funil</p>
+    <h2>O antes e o depois, medido</h2>
+    <p>640 leads fictícios no formato de uma operação real. Julho simula o processo manual. Agosto e setembro, o automatizado.
+    Os cálculos rodam aqui no seu navegador, em cima do <a href="dados/funil_ficticio.csv">CSV do repositório</a>.</p>
+  </header>
+
+  <div class="viz" id="viz">
+    <div class="filtros" role="group" aria-label="Filtros do painel">
+      <div class="seg" role="radiogroup" aria-label="Fase do processo" id="f-fase">
+        <button type="button" role="radio" aria-checked="true" data-v="">Comparar fases</button>
+        <button type="button" role="radio" aria-checked="false" data-v="Manual">Só manual</button>
+        <button type="button" role="radio" aria-checked="false" data-v="Automatizado">Só automatizado</button>
+      </div>
+      <label>Origem
+        <select id="f-origem"><option value="">Todas</option></select>
+      </label>
+      <span class="aviso-dado">dados fictícios</span>
+    </div>
+
+    <div class="tiles" id="tiles"></div>
+
+    <div class="grade">
+      <article class="cartao largo">
+        <h3>Funil por etapa</h3>
+        <p class="nota">Quantos de cada 100 leads chegam em cada etapa.</p>
+        <div class="legenda" id="leg-funil"></div>
+        <div id="funil"></div>
+        <details class="tabela-alt"><summary>Ver como tabela</summary><div class="rolagem" id="funil-tab"></div></details>
+      </article>
+
+      <article class="cartao">
+        <h3>Tempo até o primeiro contato</h3>
+        <p class="nota">Mediana por semana de entrada do lead.</p>
+        <div id="tempo"></div>
+      </article>
+
+      <article class="cartao">
+        <h3>Dentro e fora do perfil de cliente ideal</h3>
+        <p class="nota">Conversão de lead em venda. É por isso que a régua existe.</p>
+        <div id="icp"></div>
+      </article>
+
+      <article class="cartao">
+        <h3>Por origem</h3>
+        <p class="nota">Volume, resposta e venda por canal de entrada.</p>
+        <div class="rolagem" id="origem"></div>
+      </article>
+
+      <article class="cartao">
+        <h3>Onde o lead para</h3>
+        <p class="nota">Motivo registrado em quem não virou venda.</p>
+        <div id="perda"></div>
+      </article>
+    </div>
+    <div class="dica" id="dica" role="tooltip" hidden></div>
+  </div>
+</section>
+
+<!-- ============ CASOS ============ -->
+<section id="casos" class="bloco">
+  <header class="cab">
+    <p class="rotulo">03 · Estudos de caso</p>
+    <h2>O que eu construí em operação real</h2>
+    <p>Sem dado de cliente. O problema, o que eu fiz e o que mudou.</p>
+  </header>
+  <div class="casos" id="lista-casos"></div>
+</section>
+
+<!-- ============ AI CLOSER ============ -->
+<section id="ai-closer" class="bloco destaque">
+  <header class="cab">
+    <p class="rotulo">04 · Projeto em sociedade</p>
+    <h2>AI Closer: o que a call de venda ensina quando alguém lê todas</h2>
+    <p>Produto em validação, com mais dois sócios. A pergunta é simples: transcrição de call somada ao dado do CRM
+    vira inteligência comercial que o time consegue usar, em venda de ticket alto?
+    Eu cuido do lado comercial, do produto e de avaliar se a saída da IA presta.</p>
+  </header>
+
+  <ol class="esteira" aria-label="Como o AI Closer trabalha">
+    <li><b>Call gravada</b><span>A reunião de venda, com autorização da empresa.</span></li>
+    <li><b>Transcrição</b><span>Texto com quem falou e quando.</span></li>
+    <li><b>Leitura pela IA</b><span>Marca objeção, sinal de compra e oportunidade perdida, com o trecho que prova.</span></li>
+    <li><b>Julgamento humano</b><span>Revisores conferem uma amostra às cegas.</span></li>
+    <li><b>CRM</b><span>O que foi dito na call encontra o que aconteceu com o negócio.</span></li>
+    <li><b>Padrão agregado</b><span>O que se repete entre calls. Nunca ranking de vendedor.</span></li>
+  </ol>
+
+  <div class="duas">
+    <article class="cartao">
+      <h3>Taxonomia de objeções de ticket alto</h3>
+      <p class="nota">Seis famílias. Validei a versão 1 pelo lado comercial: o nome tem que bater com o que o closer fala. Clique numa família.</p>
+      <div class="familias" id="familias" role="tablist" aria-label="Famílias de objeção"></div>
+      <div class="exemplo" id="exemplo" role="tabpanel"></div>
+      <p class="nota miudo">As falas são exemplos sintéticos, escritos pra ilustrar.</p>
+    </article>
+    <article class="cartao">
+      <h3>Como a gente sabe se a IA acertou</h3>
+      <ul class="regras">
+        <li><b>Calibração antes do lote.</b> Os revisores julgam os mesmos casos e comparam antes de valer.</li>
+        <li><b>Revisão às cegas.</b> O revisor decide sem ver a sugestão da IA. Senão ele só concorda.</li>
+        <li><b>Segunda revisão e desempate.</b> Onde dois humanos discordam, um terceiro decide e a regra é reescrita.</li>
+        <li><b>A fala vale pelo que foi dito.</b> O negócio ter fechado ou não fechado não decide se a objeção existiu.</li>
+        <li><b>O código vai até o dado.</b> Nada bruto sai da empresa e nada por pessoa sai. Só o agregado.</li>
+        <li><b>Amostra pequena não ranqueia gente.</b> Compara call com call e momento com momento.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ COMO TRABALHO ============ -->
+<section id="metodo" class="bloco">
+  <header class="cab">
+    <p class="rotulo">05 · Como eu trabalho</p>
+    <h2>Quatro regras que eu não negocio</h2>
+  </header>
+  <div class="principios">
+    <article><span>1</span><h3>Número só vale conferido</h3><p>Relatório pra liderança sai com o número batido em três fontes. Foi assim que achei "vendas" no CRM que eram só cadastro atualizado.</p></article>
+    <article><span>2</span><h3>Toda ação deixa rastro</h3><p>Cada mensagem, movimento de etapa e agendamento tem log com lead, hora e motivo. Quando algo dá errado, eu sei onde olhar.</p></article>
+    <article><span>3</span><h3>Mudança entra por interruptor</h3><p>Função nova liga e desliga sem mexer no resto. A operação não para pra eu testar uma ideia.</p></article>
+    <article><span>4</span><h3>A IA tem régua e tem veto</h3><p>O agente sabe o que nunca pode dizer. O que foge da régua vai pro humano, com o contexto pronto.</p></article>
+  </div>
+</section>
+
+<!-- ============ TRAJETÓRIA ============ -->
+<section id="trajetoria" class="bloco">
+  <header class="cab">
+    <p class="rotulo">06 · Trajetória e ferramentas</p>
+    <h2>De SDR a RevOps</h2>
+  </header>
+  <div class="duas">
+    <ol class="linha">
+      <li><time>07/2026 · atual</time><b>Revenue Operations · BeefPoint / AgroTalento</b><span>Migração de CRM, régua de qualificação, passagem pro closer, pipeline de dados e agentes de IA.</span></li>
+      <li><time>06/2026 · 07/2026</time><b>SDR · BeefPoint</b><span>Inbound e prospecção ativa, cadência de 7 toques, critérios e handoff.</span></li>
+      <li><time>01/2026 · 06/2026</time><b>BDR · Grupo Rocket</b><span>Outbound B2B multicanal, 8 reuniões qualificadas por semana com decisores.</span></li>
+      <li><time>11/2023 · 08/2024</time><b>Consultor comercial · Dinâmica Energia Solar</b><span>Venda consultiva de ponta a ponta, do discovery ao fechamento.</span></li>
+      <li><time>12/2021 · 11/2023</time><b>SDR · Dinâmica Energia Solar</b><span>Inbound e outbound, Pipedrive, RD Station e Exact Spotter.</span></li>
+    </ol>
+    <div class="pilha">
+      <h3>Processo</h3>
+      <p>Funil ponta a ponta · ICP · handoff SDR → closer · SLA · rodízio de closers · no-show · forecast · playbooks e SOPs</p>
+      <h3>CRM</h3>
+      <p>HubSpot (certificado em Revenue Operations) · Pipedrive · RD Station · Exact Spotter · UpTeam · Kommo</p>
+      <h3>Integração e código</h3>
+      <p>API REST · webhooks · OAuth · Node.js · Python · Bash · Playwright · Google Sheets, Calendar e Drive API · Zoom API</p>
+      <h3>IA</h3>
+      <p>Agentes com Claude, GPT e Gemini · prompts versionados com vetos · supervisor · áudio, imagem e PDF</p>
+      <h3>Infra e dados</h3>
+      <p>Linux em VPS · systemd · Git · Google Sheets · Looker Studio · reconciliação entre fontes</p>
+      <h3>Formação</h3>
+      <p>Ciências Sociais (UFSCar) · Técnico em Informática (ETEC) · inglês profissional</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div>
+    <h2>Vamos conversar?</h2>
+    <p>Procuro uma posição de RevOps em empresa B2B. Remoto, ou híbrido em São Paulo.</p>
+    <div class="acoes">
+      <a class="botao cheio" href="https://www.linkedin.com/in/gabriel-furtado-guarnieri/" rel="noopener">Falar no LinkedIn</a>
+      <a class="botao" href="https://github.com/furtssz/portfolio-revops" rel="noopener">Ver o repositório</a>
+    </div>
+  </div>
+  <p class="miudo">Nenhum dado desta página é de cliente, lead ou empresa. O conjunto de dados é gerado por código
+  (<a href="https://github.com/furtssz/portfolio-revops/blob/main/dados/gerar_funil.py" rel="noopener">gerar_funil.py</a>).</p>
+</footer>
+
+<script src="assets/conteudo.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

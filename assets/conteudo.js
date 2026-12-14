@@ -1,0 +1,91 @@
+// Conteúdo do site: etapas do sistema, estudos de caso e taxonomia.
+// Texto fica aqui, separado do código que desenha (site.js).
+
+window.CONTEUDO = {
+  etapas: [
+    { id: 'entrada', nome: 'Entrada', curto: 'Formulário, evento, indicação, lista',
+      faz: 'Todo lead cai no CRM por API, vindo do formulário do site, de evento, de indicação ou de uma lista de prospecção. Duplicado é fundido por pessoa, não por linha.',
+      trava: 'Lead que já está com um vendedor da casa não é acionado de novo.',
+      pecas: ['Webhooks', 'API do CRM', 'Dedup por telefone e e-mail'] },
+    { id: 'pesquisa', nome: 'Pesquisa', curto: 'Quem é a empresa antes do primeiro oi',
+      faz: 'Antes da primeira mensagem, um agente pesquisa a empresa: o que vende, pra quem, porte e quem decide. A ficha acompanha o lead no processo inteiro.',
+      trava: 'O que a pesquisa não achou fica como "não achei". Nunca vira suposição.',
+      pecas: ['Agente de pesquisa', 'Ficha por empresa'] },
+    { id: 'conversa', nome: 'Conversa', curto: 'Cadência e resposta no WhatsApp e e-mail',
+      faz: 'Cadência de toques e resposta ao lead. O agente lê a conversa inteira, com áudio, imagem e PDF, e responde no tom da operação. Quem responde às 22h não espera até de manhã.',
+      trava: 'Nunca responde por cima de mensagem humana recente. Texto reprovado é reescrito antes de sair.',
+      pecas: ['LLM (Claude, GPT, Gemini)', 'WhatsApp Business Platform', 'Gmail API'] },
+    { id: 'regua', nome: 'Régua', curto: 'Perfil de cliente ideal decide o próximo passo',
+      faz: 'A régua de qualificação é explícita: porte, faturamento e acesso à decisão. Horário com o closer só é ofertado pra quem passa.',
+      trava: 'Fora do perfil recebe um fecho educado, sem horário. A reunião agendada é, por construção, com lead qualificado.',
+      pecas: ['Regra no prompt e no código', 'Campos no CRM'] },
+    { id: 'agenda', nome: 'Agenda', curto: 'Horário real do closer, convite e CRM',
+      faz: 'O horário ofertado sai da agenda real do closer e tem validade. Aceitou, vira evento no calendário, card no CRM, linha na planilha de controle e briefing pré-call em PDF.',
+      trava: 'O mesmo horário não vai pra dois leads. Quem pede pra remarcar libera a agenda na hora.',
+      pecas: ['Google Calendar API', 'Rodízio de closers', 'Briefing em PDF'] },
+    { id: 'reuniao', nome: 'Reunião', curto: 'Confirmação, no-show e reagendamento',
+      faz: 'Lembretes no dia da call, leitura da resposta ("confirmo", "não consigo") e reagendamento. Depois, a gravação diz se a call aconteceu.',
+      trava: '"Confirmou" só vale depois de um lembrete desta reunião. Reagendado sai da conta de no-show.',
+      pecas: ['Zoom e Meet', 'Leitura da gravação por IA'] },
+    { id: 'relatorio', nome: 'Relatório', curto: 'Diário, semanal e mensal, conferidos',
+      faz: 'CRM, planilhas e gravações viram o relatório diário e o consolidado da semana. A liderança lê o mesmo número todo dia.',
+      trava: 'Número só sai depois de bater em três fontes. Diferença entre fontes vira investigação, não média.',
+      pecas: ['Google Sheets API', 'Reconciliação', 'Looker Studio'] }
+  ],
+
+  camada: [
+    { nome: 'Supervisor', txt: 'Lê o que os agentes fizeram e avisa o humano só do que pede ação.' },
+    { nome: 'Posse do lead', txt: 'Quem está tratando um lead trava ele. Humano e agente não respondem um por cima do outro.' },
+    { nome: 'Log por lead', txt: 'Toda ação registrada com lead, hora e motivo.' },
+    { nome: 'Interruptores', txt: 'Cada função liga e desliga sem parar a operação.' },
+    { nome: 'Infra', txt: 'VPS Linux, systemd com dezenas de rotinas agendadas, Git.' }
+  ],
+
+  casos: [
+    { n: '01', titulo: 'Migração de CRM sem parar a prospecção', selo: 'CRM · API',
+      contexto: 'Pré-venda B2B no agronegócio, com prospecção diária, cadência de 7 toques e agendamento pra um time de closers. O CRM ia ser trocado.',
+      problema: 'A operação não podia parar. Um lead sem o toque do dia esfria. Os dois CRMs têm funis, etapas e campos diferentes.',
+      fiz: ['Mapeei funis, etapas e campos de um CRM pro outro.', 'Integrei o CRM novo por API REST e webhooks.', 'Reescrevi fila do dia, cadência e confirmação pra API nova, com interruptor por função.', 'Rodei os dois em paralelo, comparando contagens, antes de desligar o antigo.'],
+      resultado: 'A prospecção não parou um dia. O CRM passou a ser operado inteiro por API, com log de cada ação.',
+      stack: 'Node.js · API REST · webhooks · systemd · VPS Linux', arquivo: 'casos/01-migracao-de-crm.md' },
+    { n: '02', titulo: 'Régua de qualificação por perfil de cliente ideal', selo: 'ICP · dados',
+      contexto: 'Os closers recebiam reunião com lead que não tinha condição de comprar. Reunião ruim custa a hora do closer e derruba a taxa de fechamento.',
+      problema: 'A qualificação dependia do julgamento de quem prospectava, sem critério escrito. O lead recebia horário antes de dizer porte e faturamento.',
+      fiz: ['Cruzei os formulários com o CRM, tirando duplicado por pessoa.', 'Escrevi o relatório de ICP observado: porte, faturamento e dor concreta.', 'Coloquei a régua no fluxo: horário só é ofertado dentro do critério.', 'Criei os campos no CRM pra medir por perfil.'],
+      resultado: 'Reunião agendada passou a ser com lead dentro do perfil. No painel acima, com dado fictício, isso aparece como 3,3% de conversão dentro do perfil contra 0,4% fora.',
+      stack: 'Regra em prompt e código · campos no CRM por API · relatório por perfil', arquivo: 'casos/02-qualificacao-por-icp.md' },
+    { n: '03', titulo: 'Passagem SDR → closer automatizada', selo: 'Handoff',
+      contexto: 'Closers com agendas próprias. O agendamento era combinado na conversa e anotado à mão.',
+      problema: 'Horário oferecido já tomado, reunião sem confirmação e closer sem saber o que o lead disse. Cada um desses vira no-show ou call fraca.',
+      fiz: ['Li a agenda real dos closers e dei validade ao horário ofertado.', 'Rodízio automático entre closers.', 'Agendamento grava no CRM e no Google Calendar de uma vez.', 'Confirmação, reagendamento e briefing pré-call em PDF.'],
+      resultado: 'O closer abre a call sabendo com quem fala. No-show e comissão passaram a ser medidos por regra.',
+      stack: 'Node.js · API do CRM · Google Calendar e Sheets API · PDF · systemd', arquivo: 'casos/03-passagem-sdr-closer.md' },
+    { n: '04', titulo: 'Pipeline de dados e relatórios que se conferem', selo: 'Dados',
+      contexto: 'O relatório diário juntava número de três lugares: CRM, planilhas de formulário e gravações de reunião. Era montado à mão no fim do dia.',
+      problema: 'Demorava, saía com erro e não tinha como conferir. Um número no CRM podia ser venda ou só cadastro atualizado.',
+      fiz: ['Juntei CRM, planilhas e gravações de reunião numa rotina só.', 'Cada número é conferido em mais de uma fonte antes de sair.', 'Relatório diário, consolidado semanal e mensal saem sozinhos.'],
+      resultado: 'O relatório caiu de 15 minutos pra menos de 30 segundos. A reconciliação achou "vendas" no CRM que eram só cadastro atualizado.',
+      stack: 'Node.js · APIs REST (CRM, Google Sheets, Zoom) · systemd · Looker Studio', arquivo: 'casos/04-pipeline-de-dados-e-relatorios.md' },
+    { n: '05', titulo: 'Agentes de IA na conversa com o lead', selo: 'IA',
+      contexto: 'Três operações de pré-venda (agronegócio, eventos corporativos e educação), cada uma com seu CRM, seu tom e sua régua.',
+      problema: 'Responder lead no WhatsApp é o que mais consome tempo e o que mais perde timing.',
+      fiz: ['Agentes que leem a conversa inteira, com áudio, imagem e PDF.', 'Prompt por operação, com os fatos do negócio e os vetos.', 'Um analista revisa cada lead e um supervisor avisa o humano só do que pede ação.', 'Leitura diária de amostra pra ajustar prompt e veto.'],
+      resultado: 'O retorno ao lead caiu de horas pra minutos. O humano entra onde precisa de gente: preço, exceção e fechamento.',
+      stack: 'Claude, GPT e Gemini por API · Node.js · prompts versionados · log por lead', arquivo: 'casos/05-agentes-de-ia-na-pre-venda.md' },
+    { n: '06', titulo: 'AI Closer: inteligência comercial a partir da call', selo: 'Produto · IA',
+      contexto: 'Produto em validação, em sociedade. Venda de ticket alto, onde cada call custa caro e pouca gente relê o que foi dito.',
+      problema: 'O CRM guarda o desfecho. O motivo está na call, e ninguém lê todas.',
+      fiz: ['Assumi o lado comercial, o produto e a avaliação da saída da IA.', 'Validei a taxonomia de objeções: seis famílias, com nome que o closer usa.', 'Julguei amostras às cegas, com calibração, segunda revisão e desempate.', 'Defendi a regra de dado: nada bruto e nada por pessoa sai da empresa.'],
+      resultado: 'Em validação. O que já existe: taxonomia, protocolo de revisão humana e a regra de privacidade que deixa a empresa confortável pra abrir as calls.',
+      stack: 'Transcrição · LLM · revisão humana em app local · dado de CRM', arquivo: 'casos/06-ai-closer.md' }
+  ],
+
+  familias: [
+    { nome: 'Econômica', oq: 'Dinheiro: preço, verba, forma de pagar.', fala: '"Gostei, mas a verba deste ano já está toda comprometida."', nota: 'A janela de orçamento citada vira atributo. Ajuda a saber quando voltar.' },
+    { nome: 'Autoridade', oq: 'Quem decide não está na call.', fala: '"Preciso conversar com meu sócio antes de fechar qualquer coisa."', nota: 'Decidir com sócio ou família é regra em muito mercado. Não desqualifica o lead.' },
+    { nome: 'Timing', oq: 'O momento, não o produto.', fala: '"Agora estamos em plena safra. Me chama depois de março."', nota: '"Vou pensar" sem motivo só entra aqui depois de procurar a causa e não achar. A data prometida fica registrada.' },
+    { nome: 'Fit', oq: 'O produto não parece feito pra ele.', fala: '"Isso é pra empresa grande. Eu sou pequeno."', nota: '"Sou pequeno" tem nuance: às vezes é porte de verdade, às vezes é insegurança.' },
+    { nome: 'Confiança', oq: 'Dúvida sobre a entrega ou sobre quem vende.', fala: '"Já paguei por algo parecido e não vi resultado."', nota: 'Ceticismo, experiência ruim anterior e credibilidade do fornecedor são coisas diferentes.' },
+    { nome: 'Capacidade', oq: 'Quer, mas não consegue tocar agora.', fala: '"Hoje eu não tenho equipe pra colocar isso de pé."', nota: 'Luto e doença não são objeção. São pausa, e não se anota.' }
+  ]
+};
