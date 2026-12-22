@@ -1,7 +1,7 @@
 # Agentes de IA na conversa com o lead
 
-**Contexto.** Três operações de pré-venda diferentes (agronegócio, eventos corporativos e educação), cada
-uma com seu CRM, seu tom e sua régua de qualificação.
+**Contexto.** Projetos de pré-venda em setores diferentes, cada um
+com seu CRM, seu tom e sua régua de qualificação.
 
 **Problema.** Responder lead no WhatsApp é a tarefa que mais consome tempo e a que mais perde timing: o
 lead responde às 22h e só recebe retorno de manhã.

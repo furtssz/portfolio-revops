@@ -67,7 +67,7 @@ window.CONTEUDO = {
       resultado: 'O relatório caiu de 15 minutos pra menos de 30 segundos. A reconciliação achou "vendas" no CRM que eram só cadastro atualizado.',
       stack: 'Node.js · APIs REST (CRM, Google Sheets, Zoom) · systemd · Looker Studio', arquivo: 'casos/04-pipeline-de-dados-e-relatorios.md' },
     { n: '05', titulo: 'Agentes de IA na conversa com o lead', selo: 'IA',
-      contexto: 'Três operações de pré-venda (agronegócio, eventos corporativos e educação), cada uma com seu CRM, seu tom e sua régua.',
+      contexto: 'Projetos de pré-venda em setores diferentes, cada um com seu CRM, seu tom e sua régua.',
       problema: 'Responder lead no WhatsApp é o que mais consome tempo e o que mais perde timing.',
       fiz: ['Agentes que leem a conversa inteira, com áudio, imagem e PDF.', 'Prompt por operação, com os fatos do negócio e os vetos.', 'Um analista revisa cada lead e um supervisor avisa o humano só do que pede ação.', 'Leitura diária de amostra pra ajustar prompt e veto.'],
       resultado: 'O retorno ao lead caiu de horas pra minutos. O humano entra onde precisa de gente: preço, exceção e fechamento.',
