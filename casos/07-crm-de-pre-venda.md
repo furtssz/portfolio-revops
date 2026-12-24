@@ -11,7 +11,7 @@ agora.
 - Fila do dia com a resposta já rascunhada pelo agente. Só uma pessoa envia.
 - Funil em colunas e em visão de quadra.
 - WhatsApp, e-mail e Instagram no mesmo fio.
-- Dossiê de cada empresa, com o que já se sabe e o que falta perguntar.
+- Dossiê de 36 perguntas por empresa, com o que já se sabe e o que falta perguntar.
 - Telas separadas pra celular e computador.
 
 **Banco e segurança.** 32 tabelas em SQL. Sem aprovação de uma pessoa, o próprio banco barra o envio.
