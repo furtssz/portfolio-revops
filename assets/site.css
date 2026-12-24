@@ -180,6 +180,13 @@ table.t td.b i { position: absolute; left: 0; bottom: 4px; height: 3px; border-r
 .caso .corpo h4 { margin: 0 0 6px; font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-2); }
 .caso .corpo ul { margin: 0; padding-left: 18px; }
 .caso .corpo li { margin-bottom: 4px; }
+/* passo a passo: numerado, em duas colunas quando cabe */
+.caso .passos { grid-column: 1 / -1; }
+.caso .passos ol { margin: 0; padding: 0; list-style: none; counter-reset: p; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 12px 32px; }
+.caso .passos li { counter-increment: p; position: relative; padding-left: 32px; margin: 0; }
+.caso .passos li::before { content: counter(p); position: absolute; left: 0; top: 3px; font: 500 12px var(--mono); color: var(--acento); }
+.caso .passos li b { display: block; }
+.mais-casos { margin: 22px 0 4px; font: 400 22px/1.25 var(--serifa); }
 .caso .res { grid-column: 1 / -1; border-left: 3px solid var(--acento); padding-left: 16px; }
 .caso .res p { font: 400 19px/1.45 var(--serifa); }
 .caso .demo { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; font-size: 14px; color: var(--tinta-2); }

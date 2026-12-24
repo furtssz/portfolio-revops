@@ -1,21 +1,23 @@
 # Passagem SDR → closer automatizada
 
-**Contexto.** Dois closers com agendas próprias. O agendamento era combinado na conversa e anotado à mão,
-e o closer entrava na call sem contexto.
+**Contexto.** Closers com agendas próprias. O agendamento era combinado na conversa e anotado à mão.
 
 **Problema.** Horário oferecido já tomado, reunião sem confirmação e closer sem saber o que o lead disse.
 Cada um desses vira no-show ou call fraca.
 
-**O que eu fiz.**
-- Consulta à agenda dos closers antes de ofertar horário, com validade do horário ofertado (um horário
-  oferecido a um lead fica reservado por um prazo).
-- Agendamento registrado no CRM e na agenda, confirmação automática antes da reunião e tratamento de
-  reagendamento (o reagendado sai da conta de no-show).
-- Briefing pré-call em PDF gerado a partir do histórico da conversa: quem é o lead, o que falou, o que
-  respondeu da qualificação, objeções já levantadas.
-- Quadro de aceites: quem aceitou, quem confirmou, quem precisa de novo toque, atualizado a cada 15 min.
+**Passo a passo.**
 
-**Resultado.** O closer abre a call sabendo com quem está falando. No-show e comissionamento passaram a
-ser medidos por regra, não por memória.
+1. **Livro de horários:** O horário oferecido fica reservado e tem validade. Mais de um agente usa a mesma
+   agenda, e nenhum oferece o que o outro já ofereceu.
+2. **Aceite:** Vira evento na agenda com link, registro no CRM, linha na planilha e resumo pré-call em PDF.
+3. **Confirmação em etapas:** Quatro dias antes, na véspera, no dia e duas horas antes.
+4. **Hora da call:** Se o lead não entrou nos primeiros 5 minutos, recebe o link de novo.
+5. **Presença:** Lida da sala ou da gravação, e lançada na planilha e no CRM.
+6. **No-show:** Recebe nova oferta de horário no dia seguinte.
 
-**Stack.** Node.js, API do CRM, Google Calendar/Sheets API, geração de PDF, timers do systemd.
+**Onde eu decido.** Libero o resumo pro time e confirmo quando duas faltas viram perda.
+
+**Resultado.** O closer abre a call sabendo com quem fala. Presença, no-show e comissão saem do que
+aconteceu na sala, não da memória de ninguém.
+
+**Stack.** Node.js · API do CRM · Google Calendar, Meet e Sheets API · Zoom · PDF · systemd

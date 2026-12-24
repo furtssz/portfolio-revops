@@ -41,18 +41,24 @@
   $('#camada').innerHTML = C.camada.map(c => `<div><b>${c.nome}</b><span>${c.txt}</span></div>`).join('');
 
   // ---------- casos ----------
-  $('#lista-casos').innerHTML = C.casos.map((c, i) => `
+  const cartao = (c, i) => `
     <details class="caso"${i ? '' : ' open'}>
       <summary><span class="num">${c.n}</span><div><h3>${c.titulo}</h3><p class="linha-res">${c.linha}</p></div><span class="selo">${c.selo}</span><span class="mais" aria-hidden="true">+</span></summary>
       <div class="corpo">
         <div><h4>Contexto</h4><p>${c.contexto}</p></div>
         <div><h4>Problema</h4><p>${c.problema}</p></div>
-        <div><h4>O que eu fiz</h4><ul>${c.fiz.map(f => `<li>${f}</li>`).join('')}</ul></div>
+        ${c.dispara ? `<div><h4>O que dispara</h4><p>${c.dispara}</p></div>` : ''}
+        ${c.entrou ? `<div><h4>Como entrou no ar</h4><p>${c.entrou}</p></div>` : ''}
+        ${c.passos ? `<div class="passos"><h4>Passo a passo</h4><ol>${c.passos.map(p => `<li><b>${p[0]}</b> ${p[1]}</li>`).join('')}</ol></div>` : `<div><h4>O que eu fiz</h4><ul>${c.fiz.map(f => `<li>${f}</li>`).join('')}</ul></div>`}
+        ${c.decido ? `<div><h4>${c.decido[0]}</h4><p>${c.decido[1]}</p></div>` : ''}
+        ${c.aprendi ? `<div><h4>O que eu aprendi</h4><p>${c.aprendi}</p></div>` : ''}
         <div class="res"><h4>Resultado</h4><p>${c.resultado}</p></div>
         ${c.demo ? `<div class="demo"><a class="botao cheio" href="${c.demo.url}" target="_blank" rel="noopener">Abrir a demonstração</a><span>${c.demo.aviso}</span></div><div class="fotos">${(c.demo.imagens || []).map(m => `<a href="${c.demo.url}" target="_blank" rel="noopener"><img src="${m.src}" width="${m.l}" height="${m.a}" loading="lazy" alt="${m.alt}"></a>`).join('')}</div>` : ''}
         <div class="pe"><span>${c.stack}</span><a href="https://github.com/furtssz/portfolio-revops/blob/main/${c.arquivo}" rel="noopener">Ler no repositório →</a></div>
       </div>
-    </details>`).join('');
+    </details>`;
+  const cartoes = C.casos.map(cartao);
+  $('#lista-casos').innerHTML = cartoes.slice(0, C.principais).join('') + '<h3 class="mais-casos">Mais casos</h3>' + cartoes.slice(C.principais).join('');
 
   // ---------- taxonomia ----------
   const fams = $('#familias'), ex = $('#exemplo');

@@ -9,8 +9,9 @@ muitas vezes recebia oferta de horário antes de informar porte e faturamento.
 **O que eu fiz.**
 - Escrevi a régua de ICP junto com a liderança: tamanho mínimo da equipe e faixa mínima de faturamento,
   com perguntas-padrão para obter as duas informações na conversa.
-- Implementei a régua no fluxo: o lead só recebe oferta de horário quando as duas respostas batem com a
-  régua; quem recusa dar a informação não recebe oferta.
+- Implementei a régua no fluxo: cada lead recebe um parecer, que é dentro, perto, falta informação ou fora.
+  Horário só vai pra quem está dentro, e quem "falta" recebe a pergunta certa. Quem recusa dar a informação
+  não recebe oferta.
 - Registrei o resultado da qualificação em campos do CRM, para o funil ser medido por perfil.
 
 **Resultado.** A reunião agendada passou a ser, por construção, com lead dentro do perfil. No painel de

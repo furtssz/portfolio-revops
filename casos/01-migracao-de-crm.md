@@ -16,8 +16,7 @@ WhatsApp.
   a API nova, com interruptores por ambiente para ligar função por função.
 - Rodei as duas operações em paralelo por alguns dias, comparando contagens, antes de desligar a antiga.
 
-**Resultado.** A prospecção não parou um dia. O CRM novo passou a ser operado inteiro por API (nenhuma
-rotina depende de clicar na tela), o que deixou o processo auditável: cada ação tem log com lead, hora e
-motivo.
+**Resultado.** A prospecção não parou um dia. O CRM novo passou a rodar por API e webhook, com navegador
+automatizado em parte dos envios. O processo ficou auditável: cada ação tem log com lead, hora e motivo.
 
-**Stack.** Node.js, API REST do UpTeam, webhooks, systemd (timers e units), VPS Linux.
+**Stack.** Node.js, API REST do UpTeam, webhooks, Playwright, systemd (timers e units), VPS Linux.
