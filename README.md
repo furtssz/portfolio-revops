@@ -62,5 +62,5 @@ local. Abrir o arquivo direto no navegador não carrega os dados.
 
 ## Sobre os dados
 
-Nenhum arquivo deste repositório contém dado de cliente, lead ou empresa. O conjunto em `dados/` é gerado
-por código, no mesmo formato das operações reais, com taxas de conversão plausíveis para pré-venda B2B.
+Nenhum arquivo deste repositório contém nome ou dado de cliente ou lead. Os números citados nos casos são
+totais. O conjunto em `dados/` é gerado por código, no mesmo formato das operações reais, com taxas de conversão plausíveis para pré-venda B2B.
