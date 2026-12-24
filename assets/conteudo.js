@@ -88,7 +88,7 @@ window.CONTEUDO = {
       linha: 'Projeto próprio, em desenvolvimento. Dá pra abrir e mexer.',
       contexto: 'Projeto próprio, em desenvolvimento.',
       problema: 'CRM comum guarda histórico. Quem faz pré-venda precisa saber quem está esperando resposta agora.',
-      fiz: ['Fila do dia com a resposta já rascunhada pelo agente. Só uma pessoa envia.', 'Funil em colunas e em visão de quadra.', 'WhatsApp, e-mail e Instagram no mesmo fio.', 'Dossiê de 36 perguntas por empresa e telas separadas pra celular e computador.', 'Banco com 32 tabelas em SQL: sem aprovação de uma pessoa, o próprio banco barra o envio. Cada ação fica registrada.'],
+      fiz: ['Fila do dia com a resposta já rascunhada pelo agente. Só uma pessoa envia.', 'Funil em colunas e em visão de quadra.', 'WhatsApp, e-mail e Instagram no mesmo fio.', 'Dossiê de 36 perguntas por empresa e telas separadas pra celular e computador.', 'Banco modelado em SQL, com 32 tabelas. A regra do projeto: nada sai sem aprovação de uma pessoa, e cada ação fica registrada.'],
       resultado: 'Telas prontas, com testes automáticos. Com 3.000 empresas no simulador de celular, abrir caiu de 494 pra 227 milissegundos. O servidor está em teste e nenhum lead real passou por ele.',
       stack: 'JavaScript · SQL · Linux em VPS · Claude Code', arquivo: 'casos/07-crm-de-pre-venda.md',
       demo: { url: 'crm/', aviso: 'Demonstração com empresas inventadas. Nada é enviado.' } }

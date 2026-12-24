@@ -14,8 +14,8 @@ agora.
 - Dossiê de 36 perguntas por empresa, com o que já se sabe e o que falta perguntar.
 - Telas separadas pra celular e computador.
 
-**Banco e segurança.** 32 tabelas em SQL. Sem aprovação de uma pessoa, o próprio banco barra o envio.
-Cada ação fica registrada.
+**Banco e segurança.** Banco modelado em SQL, com 32 tabelas. A regra do projeto: nada sai sem aprovação
+de uma pessoa, e cada ação fica registrada.
 
 **Resultado até aqui.** Telas prontas, com testes automáticos. Com 3.000 empresas no simulador de celular,
 abrir caiu de 494 pra 227 milissegundos. O servidor está em teste e nenhum lead real passou por ele.
