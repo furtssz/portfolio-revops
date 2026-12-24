@@ -183,6 +183,8 @@ table.t td.b i { position: absolute; left: 0; bottom: 4px; height: 3px; border-r
 .caso .res { grid-column: 1 / -1; border-left: 3px solid var(--acento); padding-left: 16px; }
 .caso .res p { font: 400 19px/1.45 var(--serifa); }
 .caso .demo { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; font-size: 14px; color: var(--tinta-2); }
+.caso .fotos { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+.caso .fotos img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 12px; }
 .caso .pe { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; font-size: 13px; color: var(--tinta-2); }
 @media (max-width: 560px) { .caso summary { grid-template-columns: auto 1fr auto; } .caso summary .selo { display: none; } }
 
