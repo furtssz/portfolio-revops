@@ -14,7 +14,7 @@ com integrações por API e agentes de IA no que é repetitivo.
 - **Painel de funil.** Antes e depois da automação, calculado no navegador em cima do CSV deste
   repositório. Filtro por fase e por origem.
 - **Estudos de caso.** Seis casos de operação real, sem dado de cliente.
-- **AI Closer.** Projeto em sociedade: inteligência comercial a partir da call de venda.
+- **AI Closer.** Projeto em grupo: inteligência comercial a partir da call de venda.
 
 ## Como o repositório está organizado
 

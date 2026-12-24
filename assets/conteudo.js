@@ -73,7 +73,7 @@ window.CONTEUDO = {
       resultado: 'O retorno ao lead caiu de horas pra minutos. O humano entra onde precisa de gente: preço, exceção e fechamento.',
       stack: 'Claude, GPT e Gemini por API · Node.js · prompts versionados · log por lead', arquivo: 'casos/05-agentes-de-ia-na-pre-venda.md' },
     { n: '06', titulo: 'AI Closer: inteligência comercial a partir da call', selo: 'Produto · IA',
-      contexto: 'Produto em validação, em sociedade. Venda de ticket alto, onde cada call custa caro e pouca gente relê o que foi dito.',
+      contexto: 'Produto em validação, em grupo. Venda de ticket alto, onde cada call custa caro e pouca gente relê o que foi dito.',
       problema: 'O CRM guarda o desfecho. O motivo está na call, e ninguém lê todas.',
       fiz: ['Assumi o lado comercial, o produto e a avaliação da saída da IA.', 'Validei a taxonomia de objeções: seis famílias, com nome que o closer usa.', 'Julguei amostras às cegas, com calibração, segunda revisão e desempate.', 'Defendi a regra de dado: nada bruto e nada por pessoa sai da empresa.'],
       resultado: 'Em validação. O que já existe: taxonomia, protocolo de revisão humana e a regra de privacidade que deixa a empresa confortável pra abrir as calls.',

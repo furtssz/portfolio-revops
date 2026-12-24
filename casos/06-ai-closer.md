@@ -1,6 +1,6 @@
 # AI Closer: inteligência comercial a partir da call
 
-**Contexto.** Produto em validação, em sociedade com mais duas pessoas. O foco é venda de ticket alto, onde
+**Contexto.** Produto em validação, em grupo com mais duas pessoas. O foco é venda de ticket alto, onde
 cada call custa caro e pouca gente relê o que foi dito.
 
 **Problema.** O CRM guarda o desfecho do negócio. O motivo está na call, e ninguém lê todas. Sem isso, o
