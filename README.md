@@ -7,6 +7,8 @@ com integrações por API e agentes de IA no que é repetitivo.
 
 [LinkedIn](https://www.linkedin.com/in/gabriel-furtado-guarnieri/) · [Site do portfólio](https://furtssz.github.io/portfolio-revops/)
 
+Construído com apoio do Claude Code. As regras de negócio, os testes e a conferência dos números são meus.
+
 ## O que tem no site
 
 - **O sistema.** As sete etapas que eu opero, do lead que entra até a call com o closer, e o que impede

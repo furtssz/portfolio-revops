@@ -171,6 +171,8 @@ table.t td.b i { position: absolute; left: 0; bottom: 4px; height: 3px; border-r
 .caso summary::-webkit-details-marker { display: none; }
 .caso summary .num { font: 500 12px var(--mono); color: var(--tinta-2); }
 .caso summary h3 { font: 400 clamp(18px, 2vw, 22px)/1.25 var(--serifa); }
+.caso summary .linha-res { color: var(--tinta-2); font-size: 14px; margin-top: 4px; }
+.caso[open] summary .linha-res { display: none; }
 .caso summary .mais { width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--linha); display: grid; place-items: center; color: var(--tinta-2); transition: transform .2s; }
 .caso[open] summary .mais { transform: rotate(45deg); }
 .caso[open] { border-color: var(--tinta-2); }

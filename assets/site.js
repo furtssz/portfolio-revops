@@ -41,9 +41,9 @@
   $('#camada').innerHTML = C.camada.map(c => `<div><b>${c.nome}</b><span>${c.txt}</span></div>`).join('');
 
   // ---------- casos ----------
-  $('#lista-casos').innerHTML = C.casos.map(c => `
-    <details class="caso">
-      <summary><span class="num">${c.n}</span><h3>${c.titulo}</h3><span class="selo">${c.selo}</span><span class="mais" aria-hidden="true">+</span></summary>
+  $('#lista-casos').innerHTML = C.casos.map((c, i) => `
+    <details class="caso"${i ? '' : ' open'}>
+      <summary><span class="num">${c.n}</span><div><h3>${c.titulo}</h3><p class="linha-res">${c.linha}</p></div><span class="selo">${c.selo}</span><span class="mais" aria-hidden="true">+</span></summary>
       <div class="corpo">
         <div><h4>Contexto</h4><p>${c.contexto}</p></div>
         <div><h4>Problema</h4><p>${c.problema}</p></div>

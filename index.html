@@ -3,11 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gabriel Guarnieri · Revenue Operations</title>
+<title>Gabriel Furtado Guarnieri · Revenue Operations</title>
 <meta name="description" content="Pré-vendas e RevOps no B2B. Processo, CRM, dados de funil, integrações por API e agentes de IA que conversam com o lead.">
-<meta property="og:title" content="Gabriel Guarnieri · Revenue Operations">
-<meta property="og:description" content="Pré-venda que roda sozinha e se confere: CRM por API, agentes de IA, passagem pro closer e relatório com número conferido.">
+<meta property="og:title" content="Gabriel Furtado Guarnieri · Revenue Operations">
+<meta property="og:description" content="Eu automatizo a pré-venda sem tirar o humano da decisão: CRM por API, agentes de IA, passagem pro closer e relatório com número conferido.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://furtssz.github.io/portfolio-revops/">
+<meta property="og:image" content="https://furtssz.github.io/portfolio-revops/assets/previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Painel de funil do portfólio de Gabriel Furtado Guarnieri, com dados fictícios">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -17,12 +23,12 @@
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="Início">
     <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--tinta)"/><path d="M7 9h18l-6 7v7l-6-3v-4z" fill="var(--fundo)"/></svg>
-    <span>Gabriel Guarnieri</span>
+    <span>Gabriel Furtado Guarnieri</span>
   </a>
   <nav aria-label="Seções">
+    <a href="#casos">Casos</a>
     <a href="#sistema">Sistema</a>
     <a href="#painel">Painel</a>
-    <a href="#casos">Casos</a>
     <a href="#ai-closer">AI Closer</a>
     <a href="#trajetoria">Trajetória</a>
   </nav>
@@ -33,27 +39,37 @@
 
 <!-- ============ INÍCIO ============ -->
 <section id="inicio" class="heroi">
-  <p class="rotulo">Revenue Operations · pré-vendas B2B</p>
-  <h1>Eu monto a pré-venda que <em>roda sozinha</em> e <em>se confere</em>.</h1>
+  <p class="rotulo">Analista de RevOps · CRM, automação e pré-vendas B2B</p>
+  <h1>Eu automatizo a pré-venda <em>sem tirar o humano da decisão</em>.</h1>
   <p class="lide">Comecei como SDR. Hoje cuido do que faz a pré-venda funcionar: processo, CRM, dados de funil,
   integrações por API e agentes de IA que conversam com o lead dentro de uma régua.</p>
   <div class="acoes">
-    <a class="botao cheio" href="#painel">Ver o painel funcionando</a>
+    <a class="botao cheio" href="#casos">Ver os casos</a>
     <a class="botao" href="https://www.linkedin.com/in/gabriel-furtado-guarnieri/" rel="noopener">LinkedIn</a>
     <a class="botao" href="https://github.com/furtssz/portfolio-revops" rel="noopener">Código no GitHub</a>
   </div>
   <dl class="provas">
-    <div><dt>Automações</dt><dd>e agentes de IA em operação real</dd></div>
+    <div><dt>1 CRM migrado</dt><dd>do Kommo pro UpTeam, sem parar a prospecção</dd></div>
     <div><dt>horas <span>→</span> minutos</dt><dd>no retorno ao lead que responde fora de hora</dd></div>
     <div><dt>15 min <span>→</span> 30 s</dt><dd>pra fechar o relatório diário, com o número conferido</dd></div>
     <div><dt>100%</dt><dd>do CRM operado por API, cada ação com log</dd></div>
   </dl>
 </section>
 
+<!-- ============ CASOS ============ -->
+<section id="casos" class="bloco">
+  <header class="cab">
+    <p class="rotulo">01 · Estudos de caso</p>
+    <h2>O que eu construí em operação real</h2>
+    <p>Sem dado de cliente. O problema, o que eu fiz e o que mudou.</p>
+  </header>
+  <div class="casos" id="lista-casos"></div>
+</section>
+
 <!-- ============ SISTEMA ============ -->
 <section id="sistema" class="bloco">
   <header class="cab">
-    <p class="rotulo">01 · O sistema</p>
+    <p class="rotulo">02 · O sistema</p>
     <h2>Do lead que entra até a call com o closer</h2>
     <p>Este é o desenho que eu opero hoje. Clique em uma etapa pra ver o que ela faz e o que impede ela de errar.</p>
   </header>
@@ -67,7 +83,7 @@
 <!-- ============ PAINEL ============ -->
 <section id="painel" class="bloco">
   <header class="cab">
-    <p class="rotulo">02 · Painel de funil</p>
+    <p class="rotulo">03 · Painel de funil</p>
     <h2>O antes e o depois, medido</h2>
     <p>640 leads fictícios no formato de uma operação real. Julho simula o processo manual. Agosto e setembro, o automatizado.
     Os cálculos rodam aqui no seu navegador, em cima do <a href="dados/funil_ficticio.csv">CSV do repositório</a>.</p>
@@ -123,16 +139,6 @@
     </div>
     <div class="dica" id="dica" role="tooltip" hidden></div>
   </div>
-</section>
-
-<!-- ============ CASOS ============ -->
-<section id="casos" class="bloco">
-  <header class="cab">
-    <p class="rotulo">03 · Estudos de caso</p>
-    <h2>O que eu construí em operação real</h2>
-    <p>Sem dado de cliente. O problema, o que eu fiz e o que mudou.</p>
-  </header>
-  <div class="casos" id="lista-casos"></div>
 </section>
 
 <!-- ============ AI CLOSER ============ -->
