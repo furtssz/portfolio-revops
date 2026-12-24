@@ -15,7 +15,7 @@ lead responde às 22h e só recebe retorno de manhã.
 - Escopo controlado: o agente só atua nos leads e etapas definidos; o resto fica com a equipe.
 - Avaliação por amostra: leitura diária de conversas para ajustar prompt e vetos.
 
-**Resultado.** No painel de funil deste portfólio, com dados fictícios no formato real, o efeito aparece
-como tempo até o primeiro contato caindo de horas para minutos e taxa de resposta subindo.
+**Resultado.** O humano entra onde precisa de gente: preço, exceção e fechamento. O painel de funil deste
+portfólio compara antes e depois da automação com dados fictícios.
 
 **Stack.** Claude, GPT e Gemini via API, Node.js, prompts versionados, logs por lead.

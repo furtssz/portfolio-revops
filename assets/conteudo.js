@@ -75,7 +75,7 @@ window.CONTEUDO = {
       contexto: 'Projetos de pré-venda em setores diferentes, cada um com seu CRM, seu tom e sua régua.',
       problema: 'Responder lead no WhatsApp é o que mais consome tempo e o que mais perde timing.',
       fiz: ['Agentes que leem a conversa inteira, com áudio, imagem e PDF.', 'Prompt por operação, com os fatos do negócio e os vetos.', 'Um analista revisa cada lead e um supervisor avisa o humano só do que pede ação.', 'Leitura diária de amostra pra ajustar prompt e veto.'],
-      resultado: 'O retorno ao lead caiu de horas pra minutos. O humano entra onde precisa de gente: preço, exceção e fechamento.',
+      resultado: 'O humano entra onde precisa de gente: preço, exceção e fechamento.',
       stack: 'Claude, GPT e Gemini por API · Node.js · prompts versionados · log por lead', arquivo: 'casos/05-agentes-de-ia-na-pre-venda.md' },
     { n: '06', titulo: 'AI Closer: inteligência comercial a partir da call', selo: 'Produto · IA',
       linha: 'Em validação.',
@@ -83,7 +83,15 @@ window.CONTEUDO = {
       problema: 'O CRM guarda o desfecho. O motivo está na call, e ninguém lê todas.',
       fiz: ['Assumi o lado comercial, o produto e a avaliação da saída da IA.', 'Validei a taxonomia de objeções: seis famílias, com nome que o closer usa.', 'Julguei amostras às cegas, com calibração, segunda revisão e desempate.', 'Defendi a regra de dado: nada bruto e nada por pessoa sai da empresa.'],
       resultado: 'Em validação. O que já existe: taxonomia, protocolo de revisão humana e a regra de privacidade que deixa a empresa confortável pra abrir as calls.',
-      stack: 'Transcrição · LLM · revisão humana em app local · dado de CRM', arquivo: 'casos/06-ai-closer.md' }
+      stack: 'Transcrição · LLM · revisão humana em app local · dado de CRM', arquivo: 'casos/06-ai-closer.md' },
+    { n: '07', titulo: 'CRM de pré-venda com agente de IA', selo: 'Produto · UX · SQL',
+      linha: 'Projeto próprio, em desenvolvimento. Dá pra abrir e mexer.',
+      contexto: 'Projeto próprio, em desenvolvimento.',
+      problema: 'CRM comum guarda histórico. Quem faz pré-venda precisa saber quem está esperando resposta agora.',
+      fiz: ['Fila do dia com a resposta já rascunhada pelo agente. Só uma pessoa envia.', 'Funil em colunas e em visão de quadra.', 'WhatsApp, e-mail e Instagram no mesmo fio.', 'Dossiê de cada empresa e telas separadas pra celular e computador.', 'Banco com 32 tabelas em SQL: sem aprovação de uma pessoa, o próprio banco barra o envio. Cada ação fica registrada.'],
+      resultado: 'Telas prontas, com testes automáticos. Com 3.000 empresas no simulador de celular, abrir caiu de 494 pra 227 milissegundos. O servidor está em teste e nenhum lead real passou por ele.',
+      stack: 'JavaScript · SQL · Linux em VPS · Claude Code', arquivo: 'casos/07-crm-de-pre-venda.md',
+      demo: { url: 'crm/', aviso: 'Demonstração com empresas inventadas. Nada é enviado.' } }
   ],
 
   familias: [

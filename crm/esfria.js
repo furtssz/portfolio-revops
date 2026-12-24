@@ -1,0 +1,1 @@
+!function(){"use strict";("undefined"!=typeof self?self:globalThis).ESFRIA={classe:a=>a?"fria":"",diz:a=>a?", parado há "+TELAS.pecas.plural(a,"dia","dias"):"",dias:a=>a?UI.H`<em class="nv-d num" aria-hidden="true">${a}d</em>`:""}}();

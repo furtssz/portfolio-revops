@@ -1,0 +1,1 @@
+self.AGENTE={criar:()=>({pedir:()=>Promise.resolve({ok:!1,motivo:"sem"}),para(){},liga(){},ligado:!1}),confere:()=>[],citaOutro:()=>{}};

@@ -1,0 +1,7 @@
+
+.nv-cc{list-style:none;margin:10px 0 4px 34px;padding:4px 14px;background:var(--folha);border-radius:24px;box-shadow:var(--n2)}
+.nv-cc li{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--linha)}.nv-cc li:last-child{border:0}.nv-cc li>span:nth-child(2){flex:1;min-width:0}
+.nv-cc b,.nv-cc small{display:block}.nv-cc b{font-size:15px;line-height:20px}.nv-cc small{font-size:14px;line-height:18px;color:var(--cinza)}.nv-cc small svg{width:14px;height:14px;display:inline;vertical-align:-2px}
+.nv-cc button{flex:none;min-height:44px;padding:0 14px;border-radius:22px;font-weight:600;font-size:14px;background:var(--fundo);color:var(--tinta)}.nv-cc button.v{background:var(--nv-bt,#111);color:var(--nv-btt,#79ebc9)}
+#ficha.geral .f-pe .chips[data-k=prontas]{margin-bottom:9px}
+@media(max-width:399px){.nv-cc{margin-left:0;padding-inline:12px}.nv-cc button{padding:0 12px}}

@@ -49,6 +49,7 @@
         <div><h4>Problema</h4><p>${c.problema}</p></div>
         <div><h4>O que eu fiz</h4><ul>${c.fiz.map(f => `<li>${f}</li>`).join('')}</ul></div>
         <div class="res"><h4>Resultado</h4><p>${c.resultado}</p></div>
+        ${c.demo ? `<div class="demo"><a class="botao cheio" href="${c.demo.url}" target="_blank" rel="noopener">Abrir a demonstração</a><span>${c.demo.aviso}</span></div>` : ''}
         <div class="pe"><span>${c.stack}</span><a href="https://github.com/furtssz/portfolio-revops/blob/main/${c.arquivo}" rel="noopener">Ler no repositório →</a></div>
       </div>
     </details>`).join('');

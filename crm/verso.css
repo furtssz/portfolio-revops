@@ -1,0 +1,8 @@
+
+.nv-vira{position:absolute;z-index:1;top:14px;right:8px;width:48px;height:48px;color:var(--cinza)}
+.cb-carta:has(.nv-vira) .pr-quem{padding-right:44px}.cb-carta:has(.nv-vira) .pr-quem>svg:last-child{display:none}
+.cb-carta.costas{background:var(--nv-costas,#111);color:#f7f1e3;padding:18px 20px 20px}.cb-carta.costas .nv-vira{color:#79ebc9}
+.nv-costas h1{font-size:23px;line-height:28px;padding-right:44px;overflow-wrap:anywhere}.nv-costas .nv-sub{color:#b7ae9b;font-size:15px;line-height:20px;padding-right:44px}
+.nv-costas dl{margin:10px 0 0}.nv-costas dl>div{padding:6px 0}.nv-costas dt{color:#b7ae9b;font-size:14px;line-height:18px}.nv-costas dd{margin:0;font-size:16px;line-height:22px;font-weight:600;overflow-wrap:anywhere}
+.nv-falta{margin-top:12px;background:#79ebc9;color:#111;border-radius:20px;padding:14px 16px}.nv-falta small{display:block;color:#0d5640;font-size:14px;line-height:18px}.nv-falta b{display:block;font-size:17px;line-height:22px}.nv-falta button{margin-top:10px;min-height:44px;padding:0 18px;border-radius:22px;background:#111;color:#79ebc9;font-weight:600;font-size:15px}
+@media(prefers-reduced-motion:no-preference){.cb-carta.vira{transition:transform .11s ease-in;transform:perspective(900px) rotateY(88deg)!important}.cb-carta.virou{animation:nv-abre .17s ease-out}}@keyframes nv-abre{from{transform:perspective(900px) rotateY(-88deg)}to{transform:none}}

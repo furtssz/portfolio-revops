@@ -1,0 +1,1 @@
+self.ROTEIRO={FORMATOS:{},OBJECOES:{},versao:"demo"};
