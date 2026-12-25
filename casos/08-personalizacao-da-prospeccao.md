@@ -25,6 +25,6 @@ mensagem naquele dia.
 da automação e vai pra abordagem manual.
 
 **Resultado.** A fila começa por quem tem mais chance de encaixar, e cada lead recebe uma abertura escrita
-pra empresa dele.
+pra empresa dele. Em cerca de dois meses, foram 8.541 frases geradas.
 
 **Stack.** Node.js · LLM · busca na web por API · SQLite · WhatsApp Business Platform · systemd

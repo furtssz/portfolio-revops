@@ -57,7 +57,7 @@ window.CONTEUDO = {
         ['Checagem', 'Cada fato precisa de fonte, e frase repetida é barrada. Um segundo agente pergunta "parece escrito por IA?" e reescreve se parecer.'],
         ['Envio', 'A frase entra num modelo de mensagem já aprovado pelo WhatsApp.']],
       decido: ['Onde eu decido', 'Aprovo as listas em lote e cada mudança no robô. Contato genérico, como SAC e 0800, sai da automação e vai pra abordagem manual.'],
-      resultado: 'A fila começa por quem tem mais chance de encaixar, e cada lead recebe uma abertura escrita pra empresa dele.',
+      resultado: 'A fila começa por quem tem mais chance de encaixar, e cada lead recebe uma abertura escrita pra empresa dele. Em cerca de dois meses, foram 8.541 frases geradas.',
       stack: 'Node.js · LLM · busca na web por API · SQLite · WhatsApp Business Platform · systemd', arquivo: 'casos/08-personalizacao-da-prospeccao.md' },
     { n: '02', titulo: 'Agentes de IA na conversa com o lead', selo: 'IA',
       linha: 'O humano entra onde precisa de gente: negociação, exceção e mudança de regra.',
