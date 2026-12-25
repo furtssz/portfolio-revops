@@ -1,4 +1,4 @@
-// Conteúdo do site: etapas do sistema, outros casos e taxonomia.
+// Conteúdo do site: etapas do sistema e outros casos.
 // Texto fica aqui, separado do código que desenha (site.js).
 
 window.CONTEUDO = {
@@ -120,21 +120,7 @@ window.CONTEUDO = {
       fiz: ['Cruzei os formulários com o CRM, tirando duplicado por pessoa.', 'Escrevi o relatório de ICP observado: porte, faturamento e dor concreta.', 'Cada lead recebe um parecer: dentro, perto, falta informação ou fora. Horário só vai pra quem está dentro, e quem "falta" recebe a pergunta certa.', 'Criei os campos no CRM pra medir por perfil.'],
       resultado: 'Reunião agendada passou a ser com lead dentro do perfil.',
       stack: 'Regra em prompt e código · campos no CRM por API · relatório por perfil', arquivo: 'casos/02-qualificacao-por-icp.md' },
-    { n: '11', titulo: 'AI Closer: inteligência comercial a partir da call', selo: 'Produto · IA', etiqueta: 'Em validação',
-      linha: 'O que a call de venda ensina quando alguém lê todas.',
-      contexto: 'Produto em validação, em grupo. Venda de ticket alto, onde cada call custa caro e pouca gente relê o que foi dito.',
-      problema: 'O CRM guarda o desfecho. O motivo está na call, e ninguém lê todas.',
-      fiz: ['Assumi o lado comercial, o produto e a avaliação da saída da IA.', 'Validei a taxonomia de objeções: seis famílias, com nome que o closer usa.', 'Julguei amostras às cegas, com calibração, segunda revisão e desempate.', 'Defendi a regra de dado: nada bruto e nada por pessoa sai da empresa.'],
-      resultado: 'Em validação. O que já existe: taxonomia, protocolo de revisão humana e a regra de privacidade que deixa a empresa confortável pra abrir as calls.',
-      stack: 'Transcrição · LLM · revisão humana em app local · dado de CRM', arquivo: 'casos/06-ai-closer.md' }
-  ],
-
-  familias: [
-    { nome: 'Econômica', oq: 'Dinheiro: preço, verba, forma de pagar.', fala: '"Gostei, mas a verba deste ano já está toda comprometida."', nota: 'A janela de orçamento citada vira atributo. Ajuda a saber quando voltar.' },
-    { nome: 'Autoridade', oq: 'Quem decide não está na call.', fala: '"Preciso conversar com meu sócio antes de fechar qualquer coisa."', nota: 'Decidir com sócio ou família é regra em muito mercado. Não desqualifica o lead.' },
-    { nome: 'Timing', oq: 'O momento, não o produto.', fala: '"Agora estamos em plena safra. Me chama depois de março."', nota: '"Vou pensar" sem motivo só entra aqui depois de procurar a causa e não achar. A data prometida fica registrada.' },
-    { nome: 'Fit', oq: 'O produto não parece feito pra ele.', fala: '"Isso é pra empresa grande. Eu sou pequeno."', nota: '"Sou pequeno" tem nuance: às vezes é porte de verdade, às vezes é insegurança.' },
-    { nome: 'Confiança', oq: 'Dúvida sobre a entrega ou sobre quem vende.', fala: '"Já paguei por algo parecido e não vi resultado."', nota: 'Ceticismo, experiência ruim anterior e credibilidade do fornecedor são coisas diferentes.' },
-    { nome: 'Capacidade', oq: 'Quer, mas não consegue tocar agora.', fala: '"Hoje eu não tenho equipe pra colocar isso de pé."', nota: 'Luto e doença não são objeção. São pausa, e não se anota.' }
+    { n: '11', titulo: 'AI Closer: inteligência comercial a partir da call', etiqueta: 'Em validação', pagina: 'casos/ai-closer/',
+      linha: 'O que a call de venda ensina quando alguém lê todas.' }
   ]
 };

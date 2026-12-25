@@ -12,21 +12,29 @@
 <meta property="og:image" content="https://furtssz.github.io/portfolio-revops/assets/previa.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../assets/site.css?v=11">
+<link rel="stylesheet" href="../../assets/site.css?v=12">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="../../">
+  <a class="marca" href="../../" aria-label="Gabriel Furtado Guarnieri, início">
     <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--tinta)"/><path d="M7 9h18l-6 7v7l-6-3v-4z" fill="var(--fundo)"/></svg>
     <span>Gabriel Furtado Guarnieri</span>
   </a>
-  <nav aria-label="Navegação"><a href="../../#casos">Casos</a></nav>
-  <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro">◐</button>
+  <nav id="menu" aria-label="Seções">
+    <a href="../../#casos">Casos</a>
+    <a href="../../#sistema">Sistema</a>
+    <a href="../../#metodo">Como trabalho</a>
+    <a href="../../#trajetoria">Trajetória</a>
+    <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro"><span aria-hidden="true">◐</span></button>
+  </nav>
+  <a class="contato" href="#contato">Contato</a>
+  <button id="abre-menu" class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
 
-<main id="conteudo" class="pagina-caso">
+<main id="conteudo">
+<div class="pagina-caso">
   <header class="abre-caso">
     <p class="etiqueta">Operação real</p>
     <h1>Migração de CRM sem parar a prospecção</h1>
@@ -67,9 +75,10 @@
 
   <p class="nota">Node.js · API REST do UpTeam · webhooks · Playwright · systemd · VPS Linux</p>
   <p class="nota"><a href="https://github.com/furtssz/portfolio-revops/blob/main/casos/01-migracao-de-crm.md" rel="noopener">Ler este caso no repositório</a></p>
+</div>
 </main>
 
-<footer class="rodape">
+<footer id="contato" class="rodape">
   <div>
     <p>Próximo caso</p>
     <h2><a href="../relatorios/">Relatórios que se conferem</a></h2>
@@ -81,6 +90,6 @@
   <p class="miudo">Nenhum nome ou dado de cliente ou lead aparece nesta página.</p>
 </footer>
 
-<script src="../../assets/tema.js?v=11"></script>
+<script src="../../assets/topo.js?v=12"></script>
 </body>
 </html>

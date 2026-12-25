@@ -1,4 +1,4 @@
-# Gabriel Guarnieri · Revenue Operations
+# Gabriel Furtado Guarnieri · Revenue Operations
 
 **Site: https://furtssz.github.io/portfolio-revops/**
 
@@ -7,13 +7,17 @@ com integrações por API e agentes de IA no que é repetitivo.
 
 [LinkedIn](https://www.linkedin.com/in/gabriel-furtado-guarnieri/) · [Site do portfólio](https://furtssz.github.io/portfolio-revops/)
 
+**Resultados na BeefPoint, em 2026:** 13 dos 17 contratos do time entre julho e novembro vieram de reuniões que
+eu marquei. Mais de 200 reuniões agendadas e mais de 130 realizadas. O tempo mediano de resposta ao lead caiu de
+50 minutos em julho pra 12 em setembro.
+
 Construído com apoio do Claude Code. As regras de negócio, os testes e a conferência dos números são meus.
 
 ## O que tem no site
 
 - **O sistema.** As sete etapas que eu montei, do lead que entra até a call com o closer, e o que impede
   cada uma de errar.
-- **Painel de funil.** Uma simulação com dados inventados, calculada no navegador em cima do CSV deste
+- **[Painel de funil](https://furtssz.github.io/portfolio-revops/casos/relatorios/#painel).** Uma simulação com dados inventados, calculada no navegador em cima do CSV deste
   repositório. Nenhum número dele é resultado meu. Filtro por fase e por origem.
 - **Estudos de caso.** Quatro em destaque, cada um com página própria:
   [CRM de pré-venda](https://furtssz.github.io/portfolio-revops/casos/crm-de-pre-venda/),
@@ -22,14 +26,14 @@ Construído com apoio do Claude Code. As regras de negócio, os testes e a confe
   [relatórios](https://furtssz.github.io/portfolio-revops/casos/relatorios/). Mais sete em lista. Sem dado de cliente.
 - **CRM de pré-venda, demonstração.** Projeto próprio, em desenvolvimento, pra
   [abrir e mexer](https://furtssz.github.io/portfolio-revops/crm/). Empresas inventadas, nada é enviado.
-- **AI Closer.** Projeto em grupo: inteligência comercial a partir da call de venda.
+- **[AI Closer](https://furtssz.github.io/portfolio-revops/casos/ai-closer/).** Projeto em grupo: inteligência comercial a partir da call de venda.
 
 ## Como o repositório está organizado
 
 | Caminho | O que é |
 |---|---|
 | [`index.html`](index.html) | A página do site |
-| [`assets/`](assets/) | Estilo (`site.css`), textos (`conteudo.js`) e o código do painel (`site.js`), sem biblioteca externa |
+| [`assets/`](assets/) | Estilo (`site.css`), textos (`conteudo.js`), menu e tema (`topo.js`) e o código de cada página (`site.js`, `painel.js`, `ai-closer.js`), sem biblioteca externa |
 | [`casos/`](casos/) | Os estudos de caso em texto |
 | [`crm/`](crm/) | A demonstração do CRM de pré-venda. Tem [licença própria](crm/LICENCA.md), fora da MIT |
 | [`dados/`](dados/) | Gerador em Python do conjunto fictício (640 leads, jul a set/2026) e os CSVs |

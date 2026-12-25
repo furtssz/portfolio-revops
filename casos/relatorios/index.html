@@ -12,26 +12,34 @@
 <meta property="og:image" content="https://furtssz.github.io/portfolio-revops/assets/previa.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../../assets/site.css?v=11">
+<link rel="stylesheet" href="../../assets/site.css?v=12">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="../../">
+  <a class="marca" href="../../" aria-label="Gabriel Furtado Guarnieri, início">
     <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--tinta)"/><path d="M7 9h18l-6 7v7l-6-3v-4z" fill="var(--fundo)"/></svg>
     <span>Gabriel Furtado Guarnieri</span>
   </a>
-  <nav aria-label="Navegação"><a href="../../#casos">Casos</a></nav>
-  <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro">◐</button>
+  <nav id="menu" aria-label="Seções">
+    <a href="../../#casos">Casos</a>
+    <a href="../../#sistema">Sistema</a>
+    <a href="../../#metodo">Como trabalho</a>
+    <a href="../../#trajetoria">Trajetória</a>
+    <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro"><span aria-hidden="true">◐</span></button>
+  </nav>
+  <a class="contato" href="#contato">Contato</a>
+  <button id="abre-menu" class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
 
-<main id="conteudo" class="pagina-caso">
+<main id="conteudo">
+<div class="pagina-caso">
   <header class="abre-caso">
     <p class="etiqueta">Operação real</p>
     <h1>Relatórios que se conferem</h1>
     <p class="prova-caso">De 15 minutos pra menos de 30 segundos.</p>
-    
+    <a class="botao" href="#painel">Ver a simulação de funil</a>
   </header>
 
   <section>
@@ -67,9 +75,70 @@
 
   <p class="nota">Node.js · APIs REST (CRM, Google Sheets, Zoom) · systemd · Looker Studio</p>
   <p class="nota"><a href="https://github.com/furtssz/portfolio-revops/blob/main/casos/04-pipeline-de-dados-e-relatorios.md" rel="noopener">Ler este caso no repositório</a></p>
+</div>
+
+<section id="painel" class="bloco">
+  <header class="cab">
+    <p class="rotulo">Simulação, com dados inventados</p>
+    <h2>Como eu leio um funil: uma simulação</h2>
+    <p>Os 640 leads são inventados, no formato de uma operação real, e nenhum número aqui é resultado meu. Julho simula o processo manual. Agosto e setembro, o automatizado.
+    Os cálculos rodam aqui no seu navegador, em cima do <a href="../../dados/funil_ficticio.csv">CSV do repositório</a>, gerado por <a href="https://github.com/furtssz/portfolio-revops/blob/main/dados/gerar_funil.py" rel="noopener">código</a>.</p>
+  </header>
+
+  <div class="viz" id="viz">
+    <div class="filtros" role="group" aria-label="Filtros do painel">
+      <div class="seg" role="radiogroup" aria-label="Fase do processo" id="f-fase">
+        <button type="button" role="radio" aria-checked="true" data-v="">Comparar fases</button>
+        <button type="button" role="radio" aria-checked="false" data-v="Manual">Só manual</button>
+        <button type="button" role="radio" aria-checked="false" data-v="Automatizado">Só automatizado</button>
+      </div>
+      <label>Origem
+        <select id="f-origem"><option value="">Todas</option></select>
+      </label>
+      <span class="aviso-dado">dados fictícios</span>
+    </div>
+
+    <div class="tiles" id="tiles"></div>
+
+    <div class="grade">
+      <article class="cartao largo">
+        <h3>Funil por etapa</h3>
+        <p class="nota">Quantos de cada 100 leads chegam em cada etapa.</p>
+        <div class="legenda" id="leg-funil"></div>
+        <div id="funil"></div>
+        <details class="tabela-alt"><summary>Ver como tabela</summary><div class="rolagem" id="funil-tab"></div></details>
+      </article>
+
+      <article class="cartao">
+        <h3>Tempo até o primeiro contato</h3>
+        <p class="nota">Mediana por semana de entrada do lead.</p>
+        <div id="tempo"></div>
+      </article>
+
+      <article class="cartao">
+        <h3>Dentro e fora do perfil de cliente ideal</h3>
+        <p class="nota">Conversão de lead em venda. É por isso que a régua existe.</p>
+        <div id="icp"></div>
+      </article>
+
+      <article class="cartao">
+        <h3>Por origem</h3>
+        <p class="nota">Volume, resposta e venda por canal de entrada.</p>
+        <div class="rolagem" id="origem"></div>
+      </article>
+
+      <article class="cartao">
+        <h3>Onde o lead para</h3>
+        <p class="nota">Motivo registrado em quem não virou venda.</p>
+        <div id="perda"></div>
+      </article>
+    </div>
+    <div class="dica" id="dica" role="tooltip" hidden></div>
+  </div>
+</section>
 </main>
 
-<footer class="rodape">
+<footer id="contato" class="rodape">
   <div>
     <p>Próximo caso</p>
     <h2><a href="../crm-de-pre-venda/">CRM de pré-venda com agente de IA</a></h2>
@@ -81,6 +150,7 @@
   <p class="miudo">Nenhum nome ou dado de cliente ou lead aparece nesta página.</p>
 </footer>
 
-<script src="../../assets/tema.js?v=11"></script>
+<script src="../../assets/topo.js?v=12"></script>
+<script src="../../assets/painel.js?v=12"></script>
 </body>
 </html>
