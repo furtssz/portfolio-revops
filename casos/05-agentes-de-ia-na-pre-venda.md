@@ -17,5 +17,7 @@ responde e a mensagem fica parada até alguém abrir a conversa.
 6. **Ensaio:** Nada liga direto. Antes roda com conversas prontas, sem enviar.
 
 **Resultado.** O agente cuida do que se repete. Negociação, exceção e mudança de regra ficam com gente.
+Numa das operações, o tempo mediano de resposta ao lead caiu de 50 minutos em julho pra 12 em setembro de 2026,
+contando agente e pessoa juntos.
 
 **Stack.** Claude, GPT e Gemini por API · Node.js · prompts versionados · log por lead

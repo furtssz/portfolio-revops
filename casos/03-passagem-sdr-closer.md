@@ -18,6 +18,7 @@ Cada um desses vira no-show ou call fraca.
 **Onde eu decido.** Libero o resumo pro time e confirmo quando duas faltas viram perda.
 
 **Resultado.** O closer abre a call sabendo com quem fala. Presença, no-show e comissão saem do que
-aconteceu na sala, não da memória de ninguém.
+aconteceu na sala, não da memória de ninguém. Entre julho e dezembro de 2026, foram mais de 200 reuniões
+agendadas e mais de 130 realizadas.
 
 **Stack.** Node.js · API do CRM · Google Calendar, Meet e Sheets API · Zoom · PDF · systemd
