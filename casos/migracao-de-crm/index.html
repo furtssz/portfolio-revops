@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migração de CRM sem parar a prospecção · Gabriel Furtado Guarnieri</title>
+<meta name="description" content="A troca do Kommo pelo UpTeam numa pré-venda B2B, com os dois CRMs em paralelo. A prospecção não parou um dia.">
+<meta property="og:title" content="Migração de CRM sem parar a prospecção">
+<meta property="og:description" content="A troca do Kommo pelo UpTeam numa pré-venda B2B, com os dois CRMs em paralelo. A prospecção não parou um dia.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://furtssz.github.io/portfolio-revops/casos/migracao-de-crm/">
+<meta property="og:image" content="https://furtssz.github.io/portfolio-revops/assets/previa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css?v=10">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="../../">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--tinta)"/><path d="M7 9h18l-6 7v7l-6-3v-4z" fill="var(--fundo)"/></svg>
+    <span>Gabriel Furtado Guarnieri</span>
+  </a>
+  <nav aria-label="Navegação"><a href="../../#casos">Casos</a></nav>
+  <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro">◐</button>
+</header>
+
+<main id="conteudo" class="pagina-caso">
+  <header class="abre-caso">
+    <p class="etiqueta">Operação real</p>
+    <h1>Migração de CRM sem parar a prospecção</h1>
+    <p class="prova-caso">A prospecção não parou um dia.</p>
+    
+  </header>
+
+  <section>
+    <h2>O gargalo</h2>
+    <p>A cadência corre todo dia, e um lead que fica sem o toque do dia esfria. Os dois CRMs têm funis, etapas e campos diferentes, e parte do histórico vivia só em conversas de WhatsApp.</p>
+  </section>
+
+  <section>
+    <h2>O que não podia acontecer</h2>
+    <p>Lead ficar sem o toque do dia por causa da troca.</p>
+  </section>
+
+  <section class="larga">
+    <h2>Como funciona, e o que acontece quando dá errado</h2>
+    <ol class="fluxo"><li><b>Mapa dos campos</b><span>O que vira campo, o que vira etiqueta e o que fica no histórico da conversa.</span></li><li><b>Rotinas na API nova</b><span>Fila do dia, cadência e confirmação reescritas, uma por vez.</span><p class="desvio">Deu problema numa função? Cada uma tem seu interruptor.</p></li><li><b>Os dois em paralelo</b><span>Alguns dias comparando as contagens dos dois CRMs.</span><p class="desvio">A contagem não bate? O antigo continua ligado até bater.</p></li><li><b>CRM antigo desligado</b><span>A operação segue só no UpTeam, com log de cada ação.</span></li></ol>
+  </section>
+
+  <section>
+    <h2>O que eu fiz</h2>
+    <ul><li>Mapeei funis, etapas e campos de um CRM pro outro.</li><li>Integrei o UpTeam por API REST e webhooks: card, etapa, etiqueta, mensagem e leitura do histórico.</li><li>Reescrevi a fila do dia, a cadência e a confirmação de reunião pra API nova.</li></ul>
+  </section>
+
+  <section>
+    <h2>A escolha que eu fiz</h2>
+    <p>Rodei os dois CRMs em paralelo, comparando as contagens, em vez de trocar tudo num dia. Lead sem o toque do dia esfria.</p>
+  </section>
+
+  <section class="fecho-caso">
+    <h2>O que mudou</h2>
+    <p class="mudou">A prospecção não parou um dia. Cada ação tem log com lead, hora e motivo.</p>
+    <p><b>O limite:</b> Nem tudo ficou por API: parte dos envios usa navegador automatizado.</p>
+  </section>
+
+  <p class="nota">Node.js · API REST do UpTeam · webhooks · Playwright · systemd · VPS Linux</p>
+  <p class="nota"><a href="https://github.com/furtssz/portfolio-revops/blob/main/casos/01-migracao-de-crm.md" rel="noopener">Ler este caso no repositório</a></p>
+</main>
+
+<footer class="rodape">
+  <div>
+    <p>Próximo caso</p>
+    <h2><a href="../relatorios/">Relatórios que se conferem</a></h2>
+    <div class="acoes">
+      <a class="botao cheio" href="https://www.linkedin.com/in/gabriel-furtado-guarnieri/" rel="noopener">Falar no LinkedIn</a>
+      <a class="botao" href="mailto:gabriel.f.guarnieri1@gmail.com">E-mail</a>
+    </div>
+  </div>
+  <p class="miudo">Nenhum nome ou dado de cliente ou lead aparece nesta página.</p>
+</footer>
+
+<script src="../../assets/tema.js?v=10"></script>
+</body>
+</html>

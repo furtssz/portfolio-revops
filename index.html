@@ -15,7 +15,7 @@
 <meta property="og:image:alt" content="Painel de funil do portfólio de Gabriel Furtado Guarnieri, com dados fictícios">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/site.css?v=9">
+<link rel="stylesheet" href="assets/site.css?v=10">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -39,14 +39,23 @@
 
 <!-- ============ INÍCIO ============ -->
 <section id="inicio" class="heroi">
+  <div class="heroi-topo">
+  <div class="heroi-texto">
   <p class="rotulo">Analista de RevOps · CRM, automação e pré-vendas B2B</p>
   <h1>Eu automatizo a pré-venda <em>sem tirar o humano da decisão</em>.</h1>
   <p class="lide">Comecei como SDR. Hoje cuido do que faz a pré-venda funcionar: processo, CRM, dados de funil,
   integrações por API e agentes de IA que conversam com o lead dentro de uma régua.</p>
   <div class="acoes">
-    <a class="botao cheio" href="#casos">Ver os casos</a>
+    <a class="botao cheio" href="crm/">Abrir o CRM</a>
+    <a class="botao" href="#casos">Ver os casos</a>
     <a class="botao" href="https://www.linkedin.com/in/gabriel-furtado-guarnieri/" rel="noopener">LinkedIn</a>
     <a class="botao" href="mailto:gabriel.f.guarnieri1@gmail.com">E-mail</a>
+  </div>
+  </div>
+  <figure class="heroi-tela">
+    <a href="crm/"><img src="assets/crm-hoje.webp" width="1280" height="840" alt="Tela Hoje do CRM: a mensagem de um lead, a resposta rascunhada pelo agente e o botão Mandar"></a>
+    <figcaption>Projeto meu, em desenvolvimento. Empresas inventadas, nada é enviado.</figcaption>
+  </figure>
   </div>
   <dl class="provas">
     <div><dt>1 CRM migrado</dt><dd>do Kommo pro UpTeam, sem parar a prospecção</dd></div>
@@ -60,8 +69,27 @@
   <header class="cab">
     <p class="rotulo">01 · Estudos de caso</p>
     <h2>O que eu construí</h2>
-    <p>Dez casos de operação e um projeto próprio, o CRM, que dá pra abrir e mexer. Sem dado de cliente: o problema, o que eu fiz e o que mudou.</p>
+    <p>Quatro trabalhos em destaque e mais sete casos, sem dado de cliente. A etiqueta diz se rodou em operação real, se está em validação ou se é demonstração.</p>
   </header>
+  <div class="destaques">
+    <a class="destaque-caso" href="casos/crm-de-pre-venda/">
+      <div class="visual foto"><img src="assets/crm-quadra.webp" width="1280" height="765" loading="lazy" alt=""></div>
+      <div class="txt"><p class="etiqueta">Demonstração</p><h3>CRM de pré-venda com agente de IA</h3><p>Dá pra abrir e mexer.</p></div>
+    </a>
+    <a class="destaque-caso" href="casos/sdr-de-ia/">
+      <div class="visual cheio"><div class="bolas" aria-hidden="true"><i class="foi"></i><i class="foi"></i><i class="foi"></i><i class="foi"></i><i class="foi"></i><i class="foi"></i><i class="foi"></i><i class="foi"></i><i></i><i></i><i></i></div><p>11 marcadas, 8 realizadas</p></div>
+      <div class="txt"><p class="etiqueta">Operação real</p><h3>SDR de IA dentro do CRM</h3><p>Do primeiro oi à presença na call, em menos de três semanas.</p></div>
+    </a>
+    <a class="destaque-caso" href="casos/migracao-de-crm/">
+      <div class="visual troca"><span>Kommo</span><i aria-hidden="true"></i><span class="novo">UpTeam</span></div>
+      <div class="txt"><p class="etiqueta">Operação real</p><h3>Migração de CRM</h3><p>A prospecção não parou um dia.</p></div>
+    </a>
+    <a class="destaque-caso" href="casos/relatorios/">
+      <div class="visual tempos"><p><i style="width:72%"></i>15 min</p><p class="agora"><i style="width:12px"></i>menos de 30 s</p></div>
+      <div class="txt"><p class="etiqueta">Operação real</p><h3>Relatórios que se conferem</h3><p>Cada número é conferido em mais de uma fonte antes de sair.</p></div>
+    </a>
+  </div>
+  <h3 class="mais-casos">Outros casos</h3>
   <div class="casos" id="lista-casos"></div>
 </section>
 
@@ -83,8 +111,8 @@
 <section id="painel" class="bloco">
   <header class="cab">
     <p class="rotulo">03 · Painel de funil</p>
-    <h2>O antes e o depois, medido</h2>
-    <p>640 leads fictícios no formato de uma operação real. Julho simula o processo manual. Agosto e setembro, o automatizado.
+    <h2>Como eu leio um funil: uma simulação</h2>
+    <p>Os 640 leads são inventados, no formato de uma operação real, e nenhum número aqui é resultado meu. Julho simula o processo manual. Agosto e setembro, o automatizado.
     Os cálculos rodam aqui no seu navegador, em cima do <a href="dados/funil_ficticio.csv">CSV do repositório</a>.</p>
   </header>
 
@@ -239,7 +267,7 @@
   (<a href="https://github.com/furtssz/portfolio-revops/blob/main/dados/gerar_funil.py" rel="noopener">gerar_funil.py</a>).</p>
 </footer>
 
-<script src="assets/conteudo.js?v=9"></script>
-<script src="assets/site.js?v=9"></script>
+<script src="assets/conteudo.js?v=10"></script>
+<script src="assets/site.js?v=10"></script>
 </body>
 </html>

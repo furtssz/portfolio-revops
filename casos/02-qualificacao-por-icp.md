@@ -14,8 +14,6 @@ muitas vezes recebia oferta de horário antes de informar porte e faturamento.
   não recebe oferta.
 - Registrei o resultado da qualificação em campos do CRM, para o funil ser medido por perfil.
 
-**Resultado.** A reunião agendada passou a ser, por construção, com lead dentro do perfil. No painel de
-funil deste portfólio, com dados fictícios no mesmo formato, a diferença aparece como conversão lead →
-venda de 3,3% dentro do perfil contra 0,4% fora.
+**Resultado.** A reunião agendada passou a ser com lead dentro do perfil.
 
 **Stack.** Regra no fluxo de conversa (prompt + código), campos no CRM via API, relatório por perfil.

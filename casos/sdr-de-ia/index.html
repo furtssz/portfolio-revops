@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SDR de IA dentro do CRM · Gabriel Furtado Guarnieri</title>
+<meta name="description" content="Um agente de IA que atendeu o lead do primeiro oi à presença na call: 11 reuniões marcadas em menos de três semanas, 8 realizadas.">
+<meta property="og:title" content="SDR de IA dentro do CRM">
+<meta property="og:description" content="Um agente de IA que atendeu o lead do primeiro oi à presença na call: 11 reuniões marcadas em menos de três semanas, 8 realizadas.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://furtssz.github.io/portfolio-revops/casos/sdr-de-ia/">
+<meta property="og:image" content="https://furtssz.github.io/portfolio-revops/assets/previa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css?v=10">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="../../">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--tinta)"/><path d="M7 9h18l-6 7v7l-6-3v-4z" fill="var(--fundo)"/></svg>
+    <span>Gabriel Furtado Guarnieri</span>
+  </a>
+  <nav aria-label="Navegação"><a href="../../#casos">Casos</a></nav>
+  <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro">◐</button>
+</header>
+
+<main id="conteudo" class="pagina-caso">
+  <header class="abre-caso">
+    <p class="etiqueta">Operação real</p>
+    <h1>SDR de IA dentro do CRM</h1>
+    <p class="prova-caso">11 reuniões marcadas em menos de três semanas, 8 realizadas.</p>
+    
+  </header>
+
+  <section>
+    <h2>O gargalo</h2>
+    <p>Marcar a reunião é só metade do trabalho. Falta confirmar, ver quem entrou, remarcar quem faltou e registrar tudo. O lead chegava por formulário, por indicação ou respondendo a um disparo da equipe.</p>
+  </section>
+
+  <section>
+    <h2>O que não podia acontecer</h2>
+    <p>O agente falar com lead antes de passar pelo ensaio. E o horário oferecido não existir na agenda da closer.</p>
+  </section>
+
+  <section class="larga">
+    <h2>Como funciona, e o que acontece quando dá errado</h2>
+    <ol class="fluxo"><li><b>Lead chega</b><span>Formulário e indicação recebem um texto fixo, sem IA.</span></li><li><b>Agente responde</b><span>Segue o roteiro de qualificação, transcreve áudio e lê PDF.</span><p class="desvio">Figurinha ou resposta automática? Fica sem resposta. Caso fora da regra? Vem pra mim.</p></li><li><b>Oferece horário</b><span>Dois horários da agenda real da closer. No aceite, a reunião nasce no card, com link do Meet.</span><p class="desvio">O lead não responde? Até 6 toques, que param quando a reunião é marcada.</p></li><li><b>Hora da call</b><span>A cada 15 minutos o sistema lê a sala e marca quem foi.</span><p class="desvio">A closer está sozinha depois de 5 minutos? O lead recebe o link de novo. Faltou? Recebe nova oferta.</p></li></ol>
+  </section>
+
+  <section>
+    <h2>O que eu fiz</h2>
+    <ul><li>Agente ligado ao CRM Clint, com modelos de reserva se um falhar.</li><li>Presença lida da sala e lançada na planilha e no card.</li><li>Resumo pré-call em PDF, com conferência de 11 itens, e a ata do dia. Eu libero os dois antes de irem pro time.</li></ul>
+  </section>
+
+  <section>
+    <h2>A escolha que eu fiz</h2>
+    <p>O agente começou só rascunhando. Depois passou por um ensaio com casos prontos, sem enviar nada. Só então respondeu lead.</p>
+  </section>
+
+  <section class="fecho-caso">
+    <h2>O que mudou</h2>
+    <p class="mudou">11 reuniões marcadas em menos de três semanas, 8 realizadas.</p>
+    <p><b>O limite:</b> É uma amostra pequena, de uma operação só. Mostra que o fluxo funciona, não uma taxa que se repete em qualquer lugar.</p>
+  </section>
+
+  <p class="nota">Clint (API) · LLM com modelos de reserva · Whisper · Google Calendar, Meet e Sheets API · Playwright · Node.js</p>
+  <p class="nota"><a href="https://github.com/furtssz/portfolio-revops/blob/main/casos/10-sdr-de-ia-no-crm.md" rel="noopener">Ler este caso no repositório</a></p>
+</main>
+
+<footer class="rodape">
+  <div>
+    <p>Próximo caso</p>
+    <h2><a href="../migracao-de-crm/">Migração de CRM sem parar a prospecção</a></h2>
+    <div class="acoes">
+      <a class="botao cheio" href="https://www.linkedin.com/in/gabriel-furtado-guarnieri/" rel="noopener">Falar no LinkedIn</a>
+      <a class="botao" href="mailto:gabriel.f.guarnieri1@gmail.com">E-mail</a>
+    </div>
+  </div>
+  <p class="miudo">Nenhum nome ou dado de cliente ou lead aparece nesta página.</p>
+</footer>
+
+<script src="../../assets/tema.js?v=10"></script>
+</body>
+</html>

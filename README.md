@@ -13,9 +13,13 @@ Construído com apoio do Claude Code. As regras de negócio, os testes e a confe
 
 - **O sistema.** As sete etapas que eu montei, do lead que entra até a call com o closer, e o que impede
   cada uma de errar.
-- **Painel de funil.** Antes e depois da automação, calculado no navegador em cima do CSV deste
-  repositório. Filtro por fase e por origem.
-- **Estudos de caso.** Dez casos de operação e um projeto próprio, sem dado de cliente.
+- **Painel de funil.** Uma simulação com dados inventados, calculada no navegador em cima do CSV deste
+  repositório. Nenhum número dele é resultado meu. Filtro por fase e por origem.
+- **Estudos de caso.** Quatro em destaque, cada um com página própria:
+  [CRM de pré-venda](https://furtssz.github.io/portfolio-revops/casos/crm-de-pre-venda/),
+  [SDR de IA](https://furtssz.github.io/portfolio-revops/casos/sdr-de-ia/),
+  [migração de CRM](https://furtssz.github.io/portfolio-revops/casos/migracao-de-crm/) e
+  [relatórios](https://furtssz.github.io/portfolio-revops/casos/relatorios/). Mais sete em lista. Sem dado de cliente.
 - **CRM de pré-venda, demonstração.** Projeto próprio, em desenvolvimento, pra
   [abrir e mexer](https://furtssz.github.io/portfolio-revops/crm/). Empresas inventadas, nada é enviado.
 - **AI Closer.** Projeto em grupo: inteligência comercial a partir da call de venda.
@@ -33,16 +37,16 @@ Construído com apoio do Claude Code. As regras de negócio, os testes e a confe
 
 ## Estudos de caso
 
-1. [Personalização da prospecção em escala](casos/08-personalizacao-da-prospeccao.md)
-2. [Agentes de IA na conversa com o lead](casos/05-agentes-de-ia-na-pre-venda.md)
-3. [CRM de pré-venda com agente de IA](casos/07-crm-de-pre-venda.md)
-4. [Contrato automático, do ganho no CRM à assinatura](casos/09-contrato-automatico.md)
-5. [SDR de IA receptivo dentro do CRM](casos/10-sdr-de-ia-no-crm.md)
-6. [Passagem SDR → closer automatizada](casos/03-passagem-sdr-closer.md)
-7. [Cadência ajustada pela taxa de resposta](casos/11-cadencia-por-taxa-de-resposta.md)
-8. [Regra de qualificação por perfil de cliente ideal](casos/02-qualificacao-por-icp.md)
-9. [Pipeline de dados comerciais e relatórios que se conferem](casos/04-pipeline-de-dados-e-relatorios.md)
-10. [Migração de CRM sem parar a prospecção](casos/01-migracao-de-crm.md)
+1. [CRM de pré-venda com agente de IA](casos/07-crm-de-pre-venda.md)
+2. [SDR de IA receptivo dentro do CRM](casos/10-sdr-de-ia-no-crm.md)
+3. [Migração de CRM sem parar a prospecção](casos/01-migracao-de-crm.md)
+4. [Pipeline de dados comerciais e relatórios que se conferem](casos/04-pipeline-de-dados-e-relatorios.md)
+5. [Personalização da prospecção em escala](casos/08-personalizacao-da-prospeccao.md)
+6. [Agentes de IA na conversa com o lead](casos/05-agentes-de-ia-na-pre-venda.md)
+7. [Contrato automático, do ganho no CRM à assinatura](casos/09-contrato-automatico.md)
+8. [Passagem SDR → closer automatizada](casos/03-passagem-sdr-closer.md)
+9. [Cadência ajustada pela taxa de resposta](casos/11-cadencia-por-taxa-de-resposta.md)
+10. [Regra de qualificação por perfil de cliente ideal](casos/02-qualificacao-por-icp.md)
 11. [AI Closer: inteligência comercial a partir da call](casos/06-ai-closer.md)
 
 ## Stack

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM de pré-venda com agente de IA · Gabriel Furtado Guarnieri</title>
+<meta name="description" content="Projeto próprio: um CRM que mostra quem está esperando resposta agora, com a resposta já rascunhada. Dá pra abrir e mexer.">
+<meta property="og:title" content="CRM de pré-venda com agente de IA">
+<meta property="og:description" content="Projeto próprio: um CRM que mostra quem está esperando resposta agora, com a resposta já rascunhada. Dá pra abrir e mexer.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://furtssz.github.io/portfolio-revops/casos/crm-de-pre-venda/">
+<meta property="og:image" content="https://furtssz.github.io/portfolio-revops/assets/crm-previa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23191919'/%3E%3Cpath d='M7 9h18l-6 7v7l-6-3v-4z' fill='%23338ced'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/site.css?v=10">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="../../">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--tinta)"/><path d="M7 9h18l-6 7v7l-6-3v-4z" fill="var(--fundo)"/></svg>
+    <span>Gabriel Furtado Guarnieri</span>
+  </a>
+  <nav aria-label="Navegação"><a href="../../#casos">Casos</a></nav>
+  <button id="tema" class="tema" type="button" aria-label="Trocar tema claro ou escuro">◐</button>
+</header>
+
+<main id="conteudo" class="pagina-caso">
+  <header class="abre-caso">
+    <p class="etiqueta">Demonstração</p>
+    <h1>CRM de pré-venda com agente de IA</h1>
+    <p class="prova-caso">Dá pra abrir e mexer.</p>
+    <a class="botao cheio" href="../../crm/">Abrir o CRM</a>
+  </header>
+  <figure class="tela-caso">
+    <a href="../../crm/"><img src="../../assets/crm-hoje.webp" width="1280" height="840" alt="Tela Hoje do CRM: a mensagem de um lead, a resposta rascunhada pelo agente e o botão Mandar"></a>
+    <figcaption>Empresas inventadas, nada é enviado.</figcaption>
+  </figure>
+
+  <section>
+    <h2>O gargalo</h2>
+    <p>CRM comum guarda histórico. Quem faz pré-venda precisa saber quem está esperando resposta agora.</p>
+  </section>
+
+  <section>
+    <h2>O que não podia acontecer</h2>
+    <p>Mensagem sair sem a aprovação de uma pessoa. E ação sem registro.</p>
+  </section>
+
+  <section class="larga">
+    <h2>Como funciona, e o que acontece quando dá errado</h2>
+    <ol class="fluxo"><li><b>Mensagem chega</b><span>WhatsApp, e-mail e Instagram caem no mesmo fio.</span></li><li><b>Agente lê e rascunha</b><span>A resposta aparece pronta na fila do dia.</span><p class="desvio">Falta informação sobre a empresa? O dossiê mostra o que ainda precisa ser perguntado.</p></li><li><b>Pessoa decide</b><span>Manda, edita ou deixa pra depois.</span><p class="desvio">O rascunho não serve? Ela toca em "Não é isso" e nada sai.</p></li><li><b>Fica registrado</b><span>A ação entra no histórico da empresa e no funil.</span></li></ol>
+  </section>
+
+  <section>
+    <h2>O que eu fiz</h2>
+    <ul><li>Fila do dia com a resposta já rascunhada pelo agente.</li><li>Funil em colunas e em visão de quadra.</li><li>Dossiê de 36 perguntas por empresa, com o que já se sabe e o que falta perguntar.</li><li>Telas separadas pra celular e computador.</li><li>Banco modelado em SQL, com 32 tabelas.</li></ul>
+  </section>
+
+  <section>
+    <h2>A escolha que eu fiz</h2>
+    <p>O agente rascunha, e só uma pessoa envia. Quem fala com o lead continua sendo gente.</p>
+  </section>
+
+  <section class="fecho-caso">
+    <h2>O que mudou</h2>
+    <p class="mudou">Telas prontas, com testes automáticos. Com 3.000 empresas no simulador de celular, abrir caiu de 494 pra 227 milissegundos.</p>
+    <p><b>O limite:</b> O servidor está em teste e nenhum lead real passou por ele.</p>
+  </section>
+
+  <p class="nota">JavaScript · SQL · Linux em VPS · Claude Code</p>
+  <p class="nota"><a href="https://github.com/furtssz/portfolio-revops/blob/main/casos/07-crm-de-pre-venda.md" rel="noopener">Ler este caso no repositório</a></p>
+</main>
+
+<footer class="rodape">
+  <div>
+    <p>Próximo caso</p>
+    <h2><a href="../sdr-de-ia/">SDR de IA dentro do CRM</a></h2>
+    <div class="acoes">
+      <a class="botao cheio" href="https://www.linkedin.com/in/gabriel-furtado-guarnieri/" rel="noopener">Falar no LinkedIn</a>
+      <a class="botao" href="mailto:gabriel.f.guarnieri1@gmail.com">E-mail</a>
+    </div>
+  </div>
+  <p class="miudo">Nenhum nome ou dado de cliente ou lead aparece nesta página.</p>
+</footer>
+
+<script src="../../assets/tema.js?v=10"></script>
+</body>
+</html>
